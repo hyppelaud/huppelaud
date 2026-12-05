@@ -224,8 +224,8 @@ var TRANSLATIONS = {
     en: "Hüppelaud is a place where young people can pitch their ideas, develop prototypes in teams, and learn from some of the best mentors on Estonia's tech scene. This experience could be exactly what sparks a new career, or the next breakthrough startup."
   },
   "support.p2": {
-    et: "Sinu toetus aitab katta meie hoosloomete asukoha, töötubade, mentorite ja vajalike materjalide kulud, et ükski huvitunud noor ei peaks osalemise võimalusest loobuma rahaliste takistuste tõttu. Iga panus, olgu see 10 või 1000 eurot, võimaldab meil anda noortele julguse ja oskused, mida nad vajavad oma ideede elluviimiseks.",
-    en: "Your support helps cover the venue, workshops, mentors, and materials for our events, so that no interested young person has to pass up the chance to take part because of financial barriers. Every contribution, whether it's 10 or 1,000 euros, helps us give young people the courage and skills they need to bring their ideas to life."
+    et: "Sinu toetus aitab katta meie hoosloomete asukoha, töötubade, mentorite ja vajalike materjalide kulud, et ükski huvitunud noor ei peaks osalemise võimalusest loobuma rahaliste takistuste tõttu. Iga panus, olgu see 10 või 100 eurot, võimaldab meil anda noortele julguse ja oskused, mida nad vajavad oma ideede elluviimiseks.",
+    en: "Your support helps cover the venue, workshops, mentors, and materials for our events, so that no interested young person has to pass up the chance to take part because of financial barriers. Every contribution, whether it's 10 or 100 euros, helps us give young people the courage and skills they need to bring their ideas to life."
   },
   "support.donateHeading": {
     et: "Kasvatame koos Eesti järgmise põlvkonna leiutajaid ja tegijaid",
