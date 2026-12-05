@@ -232,7 +232,7 @@ var TRANSLATIONS = {
     en: "Together, let's grow Estonia's next generation of inventors and doers"
   },
   "support.taxNote": {
-    et: "Sinu annetus on tulumaksusoodustusega — saad selle oma tuludeklaratsioonis maha arvata.",
+    et: "Sinu toetus on tulumaksusoodustusega — saad selle oma tuludeklaratsioonis maha arvata.",
     en: "Your donation is tax-deductible — you can claim it back on your income tax return."
   },
   "support.recommended": { et: "Soovitatud", en: "Recommended" },
@@ -253,13 +253,13 @@ var TRANSLATIONS = {
   },
   "support.testimonialAttribution": { et: "— Hüppelaua osaleja, 2017", en: "— Hüppelaud participant, 2017" },
 
-  "support.recurringTitle": { et: "Sea üles püsiannetus", en: "Set up a recurring donation" },
+  "support.recurringTitle": { et: "Sea üles püsitoetus", en: "Set up a recurring donation" },
   "support.recurringText": {
     et: "Soovid tulumaksusoodustust? Lisa oma isikukood makse selgitusse.",
     en: "Want the tax deduction? Add your Estonian personal ID code (isikukood) to the payment reference."
   },
   "support.perMonth": { et: "/kuus", en: "/month" },
-  "support.recurringCtaShort": { et: "Alusta püsiannetust", en: "Start recurring donation" },
+  "support.recurringCtaShort": { et: "Alusta püsitoetust", en: "Start recurring donation" },
   "support.recurringFineprint": {
     et: "Turvaline makse Stripe kaudu. Tühista igal ajal Stripe kinnituskirjas olevalt lingilt.",
     en: "Secure payment via Stripe. Cancel anytime from the link in your Stripe confirmation email."
@@ -267,7 +267,7 @@ var TRANSLATIONS = {
   "support.altBankSummary": { et: "Eelistad panga püsimakset ise seadistada?", en: "Prefer to set up a standing order yourself?" },
   "support.recurringStep1": { et: "Ava oma internetipank", en: "Open your online bank" },
   "support.recurringStep2": { et: "Loo uus püsimakse (otsekorraldus)", en: "Create a new recurring payment (standing order)" },
-  "support.recurringStep3": { et: "Sisesta meie annetuse andmed", en: "Enter our donation details" },
+  "support.recurringStep3": { et: "Sisesta meie toetuse andmed", en: "Enter our donation details" },
   "support.recurringCta": { et: "Vaata pangaandmeid", en: "View bank details" },
 
   "partners.badge": { et: "Asutused", en: "Organizations" },
