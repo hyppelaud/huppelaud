@@ -7,6 +7,8 @@
 <meta name="description" content="14.12.2026–31.01.2027: iga annetus Hüppelauale läheb Skaala toel kahekordselt arvesse. Aita järgmisel sajal noorel oma esimene hüpe teha.">
 <link rel="canonical" href="https://huppelaud.eu/fundraiser/">
 <link rel="alternate" hreflang="et" href="https://huppelaud.eu/fundraiser/">
+<link rel="alternate" hreflang="en" href="https://huppelaud.eu/en/fundraiser/">
+<link rel="alternate" hreflang="x-default" href="https://huppelaud.eu/en/fundraiser/">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -164,15 +166,27 @@
 <body>
 
 <header class="hero fundraiser-hero" id="top">
+  <div class="hero-carousel" id="heroCarousel" aria-hidden="true">
+    <img src="/assets/images/hero-huppelaud-2026.jpg" alt="" class="active">
+    <img src="/assets/images/hero-huppelaud-2026-2.jpg" alt="">
+    <img src="/assets/images/event-lumelaud-2026.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4612.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4648.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4593.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4698.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4860.jpg" alt="">
+  </div>
+  <div class="hero-scrim" aria-hidden="true"></div>
   <nav class="navbar">
     <a href="/" class="logo" aria-label="Hüppelaud avaleht">
       <img src="/assets/images/logo.svg" alt="Hüppelaud">
     </a>
+    <a class="lang-select" href="/en/fundraiser/" hreflang="en" lang="en">In English</a>
     <a class="btn btn-donate" href="#toeta">Toeta nüüd</a>
   </nav>
 
   <div class="hero-content fr-hero">
-    <span class="badge badge-olive">Jõulukampaania 14.12.2026 – 31.01.2027</span>
+    <span class="badge badge-olive">Talvekampaania 14.12.2026 – 31.01.2027</span>
     <h1>Mis oleks, kui saaksid nelja päevaga oma idee valmis ehitada?</h1>
     <p class="hero-text">Hüppelaual saavad 14–19-aastased just seda teha. Kümne aastaga on osalenud juba üle 700 noore — ja me tahame, et järgmine sada saaksid sama võimaluse.</p>
     <div class="fr-match-banner">
@@ -283,6 +297,7 @@
     <div class="partners-logos" style="text-align:center;">
       <div class="logo-row" style="justify-content:center;">
         <img src="/assets/images/partner-skaala.png" alt="Skaala">
+        <img src="/assets/images/partner-startup-garage.png" alt="Startup Garage">
       </div>
       <p style="margin-top:20px; color: var(--text-soft, rgba(0,0,0,0.6));">Lumelaud 2027 toimub koostöös EBS-i ja TooEarlyga.</p>
     </div>
@@ -345,6 +360,19 @@
         var wrap = document.querySelector(".fr-progress-wrap");
         if (wrap) wrap.style.display = "none";
       });
+
+    var heroCarousel = document.getElementById("heroCarousel");
+    if (heroCarousel) {
+      var heroSlides = Array.prototype.slice.call(heroCarousel.querySelectorAll("img"));
+      var heroSlideIndex = 0;
+      if (heroSlides.length > 1) {
+        setInterval(function () {
+          heroSlides[heroSlideIndex].classList.remove("active");
+          heroSlideIndex = (heroSlideIndex + 1) % heroSlides.length;
+          heroSlides[heroSlideIndex].classList.add("active");
+        }, 5000);
+      }
+    }
   })();
 </script>
 </body>

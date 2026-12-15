@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support Hüppelaud — Skaala matches every euro</title>
+<meta name="description" content="14.12.2026–31.01.2027: every donation to Hüppelaud is matched by Skaala. Help the next hundred young people take their first leap.">
+<link rel="canonical" href="https://huppelaud.eu/en/fundraiser/">
+<link rel="alternate" hreflang="et" href="https://huppelaud.eu/fundraiser/">
+<link rel="alternate" hreflang="en" href="https://huppelaud.eu/en/fundraiser/">
+<link rel="alternate" hreflang="x-default" href="https://huppelaud.eu/en/fundraiser/">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="/assets/images/favicon.png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hüppelaud">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="et_EE">
+<meta property="og:url" content="https://huppelaud.eu/en/fundraiser/">
+<meta property="og:title" content="Support Hüppelaud — Skaala matches every euro">
+<meta property="og:description" content="14.12.2026–31.01.2027: every donation to Hüppelaud is matched by Skaala. Help the next hundred young people take their first leap.">
+<meta property="og:image" content="https://huppelaud.eu/assets/images/hero-huppelaud-2026.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+  .fr-section {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 20px 70px;
+  }
+  .fr-hero {
+    padding-bottom: 50px;
+  }
+  .fr-match-banner {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: var(--radius-lg, 16px);
+    padding: 10px 18px;
+    margin: 22px 0;
+    font-weight: 600;
+  }
+  .fr-deadline {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-top: 4px;
+  }
+  .fr-photo {
+    width: 100%;
+    border-radius: var(--radius-lg, 16px);
+    overflow: hidden;
+    margin: 0 0 60px;
+  }
+  .fr-photo img { width: 100%; display: block; }
+  .fr-two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 70px;
+  }
+  .fr-two-col img {
+    width: 100%;
+    border-radius: var(--radius-lg, 16px);
+  }
+  .fr-two-col h2 { margin-bottom: 14px; }
+  .fr-two-col p { line-height: 1.6; color: var(--text-soft, rgba(0,0,0,0.65)); }
+  @media (max-width: 760px) {
+    .fr-two-col { grid-template-columns: 1fr; }
+  }
+  .fr-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin: 30px 0 60px;
+    text-align: center;
+  }
+  @media (max-width: 760px) {
+    .fr-stats { grid-template-columns: repeat(2, 1fr); }
+  }
+  .fr-stat-number {
+    display: block;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--blue);
+  }
+  .fr-stat-label {
+    display: block;
+    font-size: 14px;
+    color: var(--text-soft, rgba(0,0,0,0.6));
+    margin-top: 6px;
+  }
+  .fr-impact-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px 0 50px;
+  }
+  .fr-impact-card {
+    flex: 1 1 240px;
+    background: var(--surface, #f6f7f9);
+    border-radius: var(--radius-lg, 16px);
+    padding: 24px;
+  }
+  .fr-impact-card .fr-impact-amount {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--blue);
+    display: block;
+    margin-bottom: 8px;
+  }
+  .fr-share-row {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+  }
+  .fr-final-cta {
+    text-align: center;
+    background: var(--surface, #f6f7f9);
+    border-radius: var(--radius-lg, 16px);
+    padding: 50px 30px;
+  }
+  .fr-progress-wrap {
+    margin: 26px 0 10px;
+  }
+  .fr-progress-numbers {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .fr-progress-raised {
+    font-size: 20px;
+  }
+  .fr-progress-goal {
+    font-size: 14px;
+    opacity: 0.8;
+    font-weight: 400;
+  }
+  .fr-progress-bar {
+    width: 100%;
+    height: 12px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.18);
+    overflow: hidden;
+  }
+  .fr-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--olive, #9bbd3f);
+    border-radius: 999px;
+    transition: width 0.6s ease;
+  }
+  .fr-donor-count {
+    font-size: 14px;
+    margin-top: 8px;
+    opacity: 0.9;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero fundraiser-hero" id="top">
+  <div class="hero-carousel" id="heroCarousel" aria-hidden="true">
+    <img src="/assets/images/hero-huppelaud-2026.jpg" alt="" class="active">
+    <img src="/assets/images/hero-huppelaud-2026-2.jpg" alt="">
+    <img src="/assets/images/event-lumelaud-2026.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4612.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4648.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4593.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4698.jpg" alt="">
+    <img src="/assets/images/gallery-2026/g-4860.jpg" alt="">
+  </div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <nav class="navbar">
+    <a href="/" class="logo" aria-label="Hüppelaud homepage">
+      <img src="/assets/images/logo.svg" alt="Hüppelaud">
+    </a>
+    <a class="lang-select" href="/fundraiser/" hreflang="et" lang="et">Eesti keeles</a>
+    <a class="btn btn-donate" href="#donate">Donate now</a>
+  </nav>
+
+  <div class="hero-content fr-hero">
+    <span class="badge badge-olive">Winter campaign 14.12.2026 – 31.01.2027</span>
+    <h1>What if you could build your idea in four days?</h1>
+    <p class="hero-text">At Hüppelaud, 14–19-year-olds get to do exactly that. Over ten years, more than 700 young people have taken part — and we want the next hundred to get the same chance.</p>
+    <div class="fr-match-banner">
+      ❄️ Skaala matches every euro donated until 31 January 2027
+    </div>
+
+    <div class="fr-progress-wrap">
+      <div class="fr-progress-numbers">
+        <span class="fr-progress-raised" id="frRaised">— €</span>
+        <span class="fr-progress-goal">goal <span id="frGoal">25,000 €</span></span>
+      </div>
+      <div class="fr-progress-bar">
+        <div class="fr-progress-fill" id="frProgressFill"></div>
+      </div>
+      <p class="fr-donor-count" id="frDonorCount">Loading donor count&hellip;</p>
+    </div>
+
+    <div>
+      <a href="#donate" class="btn btn-primary">Donate now</a>
+      <a href="#numbers" class="btn btn-ghost-blue">Read more</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="fr-section">
+    <div class="fr-photo">
+      <img src="/assets/images/hero-huppelaud-2026.jpg" alt="Hüppelaud participants building their projects" loading="lazy">
+    </div>
+  </div>
+
+  <section class="fr-section">
+    <div class="fr-two-col">
+      <div>
+        <h2 class="section-title">Three days. No limits.</h2>
+        <p>Lumelaud and Hüppelaud are Estonia's longest-running youth hackathon series — a few days where 14–19-year-old teams build a working idea from scratch: an app, a sensor, a prototype. Mentors from real companies join in, and only the ideas backed by a team willing to give up their weekend make it to the stage.</p>
+        <p>This year's Lumelaud takes place at EBS in partnership with TooEarly. Great partners like Skaala are on board too.</p>
+      </div>
+      <img src="/assets/images/event-lumelaud-2026.jpg" alt="Hüppelaud and Lumelaud teams at work" loading="lazy">
+    </div>
+  </section>
+
+  <section class="fr-section" id="numbers">
+    <h2 class="section-title center">10 years. 700+ young people.</h2>
+    <div class="fr-stats">
+      <div>
+        <span class="fr-stat-number">10th</span>
+        <span class="fr-stat-label">Hüppelaud</span>
+      </div>
+      <div>
+        <span class="fr-stat-number">3rd</span>
+        <span class="fr-stat-label">Lumelaud</span>
+      </div>
+      <div>
+        <span class="fr-stat-number">9.4/10</span>
+        <span class="fr-stat-label">participant feedback 2026</span>
+      </div>
+      <div>
+        <span class="fr-stat-number">45%</span>
+        <span class="fr-stat-label">of participants are girls</span>
+      </div>
+    </div>
+    <p class="stat-source" style="text-align:center;">Source: Hüppelaud alumni survey</p>
+  </section>
+
+  <section class="fr-section">
+    <h2 class="section-title">Where your donation goes</h2>
+    <p>One young person's participation at Hüppelaud or Lumelaud costs us roughly 250–300 euros — food, materials, mentors, venues and prizes. With this campaign we're raising funds for close to a hundred young people: around 30 at Lumelaud and 60 at Hüppelaud. We don't want money to be the reason anyone can't take part.</p>
+    <div class="fr-impact-row">
+      <div class="fr-impact-card">
+        <span class="fr-impact-amount">25 €</span>
+        Worth 50 € with Skaala's match — part of one participant's spot
+      </div>
+      <div class="fr-impact-card">
+        <span class="fr-impact-amount">50 €</span>
+        Worth 100 € with Skaala's match — half of one participant's spot
+      </div>
+      <div class="fr-impact-card">
+        <span class="fr-impact-amount">100 €</span>
+        Worth 200 € with Skaala's match — almost all of one participant's spot
+      </div>
+    </div>
+  </section>
+
+  <section class="fr-section" id="donate">
+    <h2 class="section-title center">Support Hüppelaud</h2>
+    <p style="text-align:center;">Until 31 January 2027, Skaala matches every euro donated.</p>
+    <div class="donate-tiers" style="justify-content:center;">
+      <a class="tier-card" href="https://donate.stripe.com/cNi7sLb5tf2216i1AO7Zu03" target="_blank" rel="noopener noreferrer">
+        <span class="tier-amount">10&nbsp;€</span>
+        <span class="tier-cta">Donate now</span>
+      </a>
+      <a class="tier-card tier-card--featured" href="https://donate.stripe.com/eVqbJ15L9g66bKWa7k7Zu04" target="_blank" rel="noopener noreferrer">
+        <span class="tier-badge">Recommended</span>
+        <span class="tier-amount">25&nbsp;€</span>
+        <span class="tier-cta">Donate now</span>
+      </a>
+      <a class="tier-card" href="https://donate.stripe.com/9B67sLflJaLMbKWfrE7Zu05" target="_blank" rel="noopener noreferrer">
+        <span class="tier-amount">100&nbsp;€</span>
+        <span class="tier-cta">Donate now</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="fr-section">
+    <h2 class="section-title center">Partners</h2>
+    <div class="partners-logos" style="text-align:center;">
+      <div class="logo-row" style="justify-content:center;">
+        <img src="/assets/images/partner-skaala.png" alt="Skaala">
+        <img src="/assets/images/partner-startup-garage.png" alt="Startup Garage">
+      </div>
+      <p style="margin-top:20px; color: var(--text-soft, rgba(0,0,0,0.6));">Lumelaud 2027 is held in partnership with EBS and TooEarly.</p>
+    </div>
+  </section>
+
+  <section class="fr-section">
+    <div class="fr-final-cta">
+      <h2 class="section-title">Help the next inventor take their first leap</h2>
+      <p>Until 31 January 2027, every donation is matched by Skaala.</p>
+      <a href="#donate" class="btn btn-primary">Donate now</a>
+      <div class="fr-share-row" style="justify-content:center;">
+        <a class="btn btn-ghost-blue btn-sm" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhuppelaud.eu%2Fen%2Ffundraiser%2F" target="_blank" rel="noopener noreferrer">Share on Facebook</a>
+        <a class="btn btn-ghost-blue btn-sm" href="mailto:?subject=Support%20H%C3%BCppelaud&body=Until%2031%20January%202027%2C%20Skaala%20matches%20every%20euro%20donated%20to%20H%C3%BCppelaud%3A%20https%3A%2F%2Fhuppelaud.eu%2Fen%2Ffundraiser%2F">Share by email</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <img src="/assets/images/logo.svg" alt="Hüppelaud" class="footer-logo">
+    <div class="footer-address">
+      <p>Hüppelaud MTÜ</p>
+      <p>Narva mnt 26, Tallinn, Estonia</p>
+      <p>Reg nr. 80651415</p>
+      <p><a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a></p>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 Hüppelaud</p>
+</footer>
+
+<div class="cookie-consent" id="cookieConsent" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+  <p>We use Google Analytics to understand how many visitors we get and which pages interest them. Do you allow this?</p>
+  <div class="cookie-consent-actions">
+    <button type="button" class="btn btn-ghost-blue" id="cookieDecline">Decline</button>
+    <button type="button" class="btn btn-primary" id="cookieAccept">Accept</button>
+  </div>
+</div>
+
+<script src="/analytics.js?v=20261025"></script>
+<script>
+  (function () {
+    // Set this to the deployed worker's URL — see workers/fundraiser-stats/README.md.
+    var STATS_URL = "https://huppelaud-fundraiser-stats.h-ppelaud.workers.dev/stats";
+    var GOAL_EUR = 25000;
+
+    fetch(STATS_URL)
+      .then(function (r) { return r.json(); })
+      .then(function (stats) {
+        var raisedEur = Math.round((stats.totalCents || 0) / 100);
+        var pct = Math.min(100, Math.round((raisedEur / GOAL_EUR) * 100));
+        document.getElementById("frRaised").textContent = raisedEur.toLocaleString("en-GB") + " €";
+        document.getElementById("frProgressFill").style.width = pct + "%";
+        document.getElementById("frDonorCount").textContent =
+          stats.donorCount + " " + (stats.donorCount === 1 ? "person has already donated" : "people have already donated");
+      })
+      .catch(function () {
+        document.getElementById("frDonorCount").textContent = "";
+        var wrap = document.querySelector(".fr-progress-wrap");
+        if (wrap) wrap.style.display = "none";
+      });
+
+    var heroCarousel = document.getElementById("heroCarousel");
+    if (heroCarousel) {
+      var heroSlides = Array.prototype.slice.call(heroCarousel.querySelectorAll("img"));
+      var heroSlideIndex = 0;
+      if (heroSlides.length > 1) {
+        setInterval(function () {
+          heroSlides[heroSlideIndex].classList.remove("active");
+          heroSlideIndex = (heroSlideIndex + 1) % heroSlides.length;
+          heroSlides[heroSlideIndex].classList.add("active");
+        }, 5000);
+      }
+    }
+  })();
+</script>
+</body>
+</html>
