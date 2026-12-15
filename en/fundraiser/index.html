@@ -251,7 +251,7 @@
     <div class="fr-progress-wrap">
       <div class="fr-progress-numbers">
         <span class="fr-progress-raised" id="frRaised">— €</span>
-        <span class="fr-progress-goal">goal <span id="frGoal">25,000 €</span></span>
+        <span class="fr-progress-goal">goal <span id="frGoal">22,500 €</span></span>
       </div>
       <div class="fr-progress-bar">
         <div class="fr-progress-fill" id="frProgressFill"></div>
@@ -333,7 +333,7 @@
   </section>
 
   <section class="fr-section" id="donate">
-    <h2 class="section-title center">One participant's spot costs 300 euros</h2>
+    <h2 class="section-title center">One participant's spot costs 250 euros</h2>
     <p style="text-align:center;">Food, materials, mentors, venues and prizes — that's what goes into one young person's spot at Hüppelaud or Lumelaud. With this campaign we're raising funds for close to a hundred young people. Until 31 January 2027, Skaala matches your donation.</p>
     <div class="donate-tiers" style="justify-content:center;">
       <div class="tier-wrap">
@@ -341,7 +341,7 @@
           <span class="tier-amount">10&nbsp;€</span>
           <span class="tier-cta">Donate now</span>
         </a>
-        <p class="tier-caption">20 € with Skaala's match — about 1/15 of one spot</p>
+        <p class="tier-caption">Your 10 € becomes 20 € with Skaala's match</p>
       </div>
       <div class="tier-wrap">
         <a class="tier-card tier-card--featured" href="https://donate.stripe.com/eVqbJ15L9g66bKWa7k7Zu04" target="_blank" rel="noopener noreferrer">
@@ -349,14 +349,14 @@
           <span class="tier-amount">25&nbsp;€</span>
           <span class="tier-cta">Donate now</span>
         </a>
-        <p class="tier-caption">50 € with Skaala's match — about 1/6 of one spot</p>
+        <p class="tier-caption">Your 25 € becomes 50 € with Skaala's match</p>
       </div>
       <div class="tier-wrap">
         <a class="tier-card" href="https://donate.stripe.com/9B67sLflJaLMbKWfrE7Zu05" target="_blank" rel="noopener noreferrer">
           <span class="tier-amount">100&nbsp;€</span>
           <span class="tier-cta">Donate now</span>
         </a>
-        <p class="tier-caption">200 € with Skaala's match — about 2/3 of one spot</p>
+        <p class="tier-caption">Your 100 € becomes 200 € with Skaala's match — most of one spot</p>
       </div>
     </div>
   </section>
@@ -420,7 +420,7 @@
   (function () {
     // Set this to the deployed worker's URL — see workers/fundraiser-stats/README.md.
     var STATS_URL = "https://huppelaud-fundraiser-stats.h-ppelaud.workers.dev/stats";
-    var GOAL_EUR = 25000;
+    var GOAL_EUR = 22500;
 
     fetch(STATS_URL)
       .then(function (r) { return r.json(); })
