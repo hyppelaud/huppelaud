@@ -4,7 +4,7 @@ compatibility_date = "2026-01-01"
 
 [[kv_namespaces]]
 binding = "FUNDRAISER_KV"
-id = "9f4cb579c47b4c1b9db4dadbf71bf12e"
+id = "1e809aaa4a9843ed9c37db30f3996cce"
 
 # After deploying, set the Stripe webhook signing secret with:
 #   npx wrangler secret put STRIPE_WEBHOOK_SECRET
