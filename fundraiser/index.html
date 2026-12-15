@@ -175,6 +175,20 @@
   @media (max-width: 760px) {
     .reels-grid { grid-template-columns: 1fr 1fr; }
   }
+  @media (max-width: 480px) {
+    .reels-grid { grid-template-columns: 1fr; max-width: 320px; margin: 0 auto; }
+  }
+  @media (max-width: 600px) {
+    #toeta .donate-tiers {
+      grid-template-columns: 1fr;
+      max-width: 280px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    #toeta .tier-wrap { flex-direction: row; align-items: center; gap: 16px; text-align: left; }
+    #toeta .tier-card { flex: none; width: 92px; padding: 16px 8px; }
+    #toeta .tier-caption { text-align: left; flex: 1; }
+  }
   .reel-card {
     position: relative;
     aspect-ratio: 9 / 16;
