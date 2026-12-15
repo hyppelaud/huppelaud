@@ -33,21 +33,24 @@
   .fr-hero {
     padding-bottom: 50px;
   }
+  .fr-hero-card {
+    background: #fff;
+    border-radius: var(--radius-lg, 16px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    padding: 22px 24px;
+    margin: 22px auto 0;
+    max-width: 460px;
+  }
   .fr-match-banner {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.25);
-    border-radius: var(--radius-lg, 16px);
-    padding: 10px 18px;
-    margin: 22px 0;
+    background: var(--olive-bg, rgba(220, 247, 99, 0.4));
+    border-radius: 100px;
+    padding: 8px 16px;
     font-weight: 600;
-  }
-  .fr-deadline {
     font-size: 14px;
-    opacity: 0.85;
-    margin-top: 4px;
+    text-align: left;
   }
   .fr-photo {
     width: 100%;
@@ -114,12 +117,13 @@
   }
   .fr-final-cta {
     text-align: center;
-    background: var(--surface, #f6f7f9);
+    background: var(--card-bg, #EDF1EB);
     border-radius: var(--radius-lg, 16px);
     padding: 50px 30px;
   }
   .fr-progress-wrap {
-    margin: 26px 0 10px;
+    margin: 18px 0 0;
+    text-align: left;
   }
   .fr-progress-numbers {
     display: flex;
@@ -133,35 +137,36 @@
   }
   .fr-progress-goal {
     font-size: 14px;
-    opacity: 0.8;
+    color: var(--text-soft, rgba(0,0,0,0.6));
     font-weight: 400;
   }
   .fr-progress-bar {
     width: 100%;
     height: 12px;
     border-radius: 999px;
-    background: rgba(255,255,255,0.18);
+    background: var(--card-bg, #EDF1EB);
     overflow: hidden;
   }
   .fr-progress-fill {
     height: 100%;
     width: 0%;
-    background: var(--olive, #9bbd3f);
+    background: var(--olive-badge, #8EA604);
     border-radius: 999px;
     transition: width 0.6s ease;
   }
   .fr-donor-count {
     font-size: 14px;
     margin-top: 8px;
-    opacity: 0.9;
+    color: var(--text-soft, rgba(0,0,0,0.6));
   }
   .fr-countdown {
     font-size: 15px;
     font-weight: 600;
-    margin: 0 0 6px;
+    margin: 14px 0 0;
+    text-align: left;
   }
   .fr-countdown .fr-countdown-num {
-    color: var(--olive, #9bbd3f);
+    color: var(--olive-badge, #8EA604);
   }
   .reels-grid {
     display: grid;
@@ -243,20 +248,22 @@
     <span class="badge badge-olive">Winter campaign 14.12.2026 – 31.01.2027</span>
     <h1>What if you could build your idea in four days?</h1>
     <p class="hero-text">At Hüppelaud, 14–19-year-olds get to do exactly that. Over ten years, more than 700 young people have taken part — and we want the next hundred to get the same chance.</p>
-    <div class="fr-match-banner">
-      ❄️ Skaala matches every euro donated until 31 January 2027
-    </div>
-    <p class="fr-countdown" id="frCountdown"></p>
+    <div class="fr-hero-card">
+      <div class="fr-match-banner">
+        ❄️ Skaala matches every euro donated until 31 January 2027
+      </div>
+      <p class="fr-countdown" id="frCountdown"></p>
 
-    <div class="fr-progress-wrap">
-      <div class="fr-progress-numbers">
-        <span class="fr-progress-raised" id="frRaised">— €</span>
-        <span class="fr-progress-goal">goal <span id="frGoal">22,500 €</span></span>
+      <div class="fr-progress-wrap">
+        <div class="fr-progress-numbers">
+          <span class="fr-progress-raised" id="frRaised">— €</span>
+          <span class="fr-progress-goal">goal <span id="frGoal">22,500 €</span></span>
+        </div>
+        <div class="fr-progress-bar">
+          <div class="fr-progress-fill" id="frProgressFill"></div>
+        </div>
+        <p class="fr-donor-count" id="frDonorCount">Loading donor count&hellip;</p>
       </div>
-      <div class="fr-progress-bar">
-        <div class="fr-progress-fill" id="frProgressFill"></div>
-      </div>
-      <p class="fr-donor-count" id="frDonorCount">Loading donor count&hellip;</p>
     </div>
 
     <div>
@@ -270,7 +277,7 @@
 
   <div class="fr-section">
     <div class="fr-photo">
-      <img src="/assets/images/hero-huppelaud-2026.jpg" alt="Hüppelaud participants building their projects" loading="lazy">
+      <img src="/assets/images/gallery-2026/g-4789.jpg" alt="Hüppelaud participants building their projects" loading="lazy">
     </div>
   </div>
 
@@ -306,6 +313,20 @@
         <p>This year's Lumelaud takes place at EBS in partnership with TooEarly. Great partners like Skaala are on board too.</p>
       </div>
       <img src="/assets/images/event-lumelaud-2026.jpg" alt="Hüppelaud and Lumelaud teams at work" loading="lazy">
+    </div>
+  </section>
+
+  <section class="fr-section">
+    <h2 class="section-title center">Summer 2026 in photos</h2>
+    <div class="gallery-grid">
+      <img src="/assets/images/gallery-2026/g-4584.jpg" alt="Hüppelaud 2026 – youth technology and entrepreneurship summer school in Tallinn" loading="lazy" class="gallery-2x2">
+      <img src="/assets/images/gallery-2026/g-4621.jpg" alt="Hüppelaud 2026 – youth technology and entrepreneurship summer school in Tallinn" loading="lazy">
+      <img src="/assets/images/gallery-2026/g-4625.jpg" alt="Hüppelaud 2026 – youth technology and entrepreneurship summer school in Tallinn" loading="lazy">
+      <img src="/assets/images/gallery-2026/g-4638.jpg" alt="Hüppelaud 2026 – youth technology and entrepreneurship summer school in Tallinn" loading="lazy">
+      <img src="/assets/images/gallery-2026/g-4639.jpg" alt="Hüppelaud 2026 – youth technology and entrepreneurship summer school in Tallinn" loading="lazy" class="gallery-2x2">
+      <img src="/assets/images/gallery-2026/g-4652.jpg" alt="Hüppelaud 2026 – youth technology and entrepreneurship summer school in Tallinn" loading="lazy">
+      <img src="/assets/images/gallery-2026/g-4654.jpg" alt="Hüppelaud 2026 – youth technology and entrepreneurship summer school in Tallinn" loading="lazy">
+      <img src="/assets/images/gallery-2026/g-4655.jpg" alt="Hüppelaud 2026 – youth technology and entrepreneurship summer school in Tallinn" loading="lazy">
     </div>
   </section>
 
