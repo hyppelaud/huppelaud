@@ -1,0 +1,10 @@
+name = "huppelaud-fundraiser-stats"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "FUNDRAISER_KV"
+id = "9f4cb579c47b4c1b9db4dadbf71bf12e"
+
+# After deploying, set the Stripe webhook signing secret with:
+#   npx wrangler secret put STRIPE_WEBHOOK_SECRET
