@@ -27,6 +27,7 @@ var TRANSLATIONS = {
   "nav.langCode": { et: "en", en: "et" },
   "nav.openMenu": { et: "Ava menüü", en: "Open menu" },
   "nav.events": { et: "Häkatonid", en: "Hackathons" },
+  "hero.donateUntil": { et: "Toeta kuni 31. jaanuarini", en: "Donate until 31 January" },
   "fund.badge": { et: "Talvekampaania 14.12.2026 – 31.01.2027", en: "Winter campaign 14.12.2026 – 31.01.2027" },
   "fund.title": { et: "Skaala kahekordistab iga annetatud euro", en: "Skaala matches every euro donated" },
   "fund.text": {
