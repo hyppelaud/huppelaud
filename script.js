@@ -27,6 +27,7 @@ var TRANSLATIONS = {
   "nav.langCode": { et: "en", en: "et" },
   "nav.openMenu": { et: "Ava menüü", en: "Open menu" },
   "nav.events": { et: "Üritused", en: "Events" },
+  "events.title": { et: "Häkatonid", en: "Hackathons" },
   "nav.team": { et: "Meist", en: "About us" },
   "nav.support": { et: "Toeta meid", en: "Support us" },
   "nav.cta": { et: "Osale", en: "Join" },
