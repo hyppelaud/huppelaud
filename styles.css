@@ -1655,3 +1655,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 }
 
 .fund-logo { display: block; width: 44px; height: auto; margin: 0 0 14px; }
+.about-card { max-width: 760px; margin: 0 auto 56px; padding: 0 4px; }
+.about-card .section-title { margin-bottom: 24px; text-align: left; }
+.about-card p { font-size: 17px; line-height: 1.65; color: var(--text); margin: 0 0 18px; }
+.about-card p:first-of-type { font-size: 19px; font-weight: 500; }
