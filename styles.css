@@ -815,7 +815,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 .logo-row img.logo-lg { height: 60px; }
 .logo-row img.logo-md { height: 42px; }
 
-.mentors { margin: 8px 0 28px; text-align: center; overflow: hidden; }
+.mentors { margin: 56px 0 28px; text-align: center; overflow: hidden; }
 .mentors .partners-label { margin-bottom: 18px; }
 .mentors-marquee {
   width: 100%;
@@ -899,9 +899,6 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   padding: 0 20px;
   text-align: center;
 }
-
-.partner-strip { max-width: var(--container); margin: 56px auto 0; padding: 0 20px; }
-.press-partners { justify-content: center; margin-bottom: 32px; }
 
 .press-outlets {
   display: flex;
