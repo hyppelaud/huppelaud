@@ -1705,3 +1705,4 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   .fund-copy { padding-top: 62px; }
   .fund-side { align-self: start; }
 }
+.related-card img.related-brand { object-fit: contain; background: #99CCFF; }

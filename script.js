@@ -51,7 +51,8 @@ var TRANSLATIONS = {
   },
   "fund.donate": { et: "Toeta nüüd", en: "Donate now" },
   "fund.more": { et: "Meist lähemalt", en: "More about us" },
-  "fund.donateHref": { et: "/fundraiser/#toeta", en: "/en/fundraiser/#donate" },
+  "fund.donateHref": { et: "#toeta", en: "#toeta" },
+  "fund.amountHref": { et: "#donate", en: "#donate" },
   "fund.moreHref": { et: "#team", en: "#team" },
   "fund.goal": { et: "eesmärk", en: "goal" },
   "events.title": { et: "Häkatonid", en: "Hackathons" },
@@ -642,4 +643,10 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   }
+  document.querySelectorAll('a[href="#toeta"]').forEach(function (a) {
+    a.addEventListener("click", function () {
+      var p = document.getElementById("fundPanel"), t = document.getElementById("fundToggle");
+      if (p && t && !p.classList.contains("open")) { p.classList.add("open"); t.setAttribute("aria-expanded", "true"); }
+    });
+  });
 });
