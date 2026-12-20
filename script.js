@@ -28,7 +28,7 @@ var TRANSLATIONS = {
   "nav.openMenu": { et: "Ava menüü", en: "Open menu" },
   "nav.events": { et: "Häkatonid", en: "Hackathons" },
   "hero.donateUntil": { et: "Toeta kuni 31. jaanuarini", en: "Donate until 31 January" },
-  "fund.badge": { et: "Talvekampaania 14.12.2026 – 31.01.2027", en: "Winter campaign 14.12.2026 – 31.01.2027" },
+  "fund.badge": { et: "Talvekampaania kuni 31.01.2027", en: "Winter campaign until 31.01.2027" },
   "fund.title": { et: "Aita järgmisel noorel teha oma suur hüpe", en: "Help the next young person take their big leap" },
   "fund.text": {
     et: "Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud pea 1000 noort ja 100 mentorit. Pane õlg alla ja toeta 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.",
