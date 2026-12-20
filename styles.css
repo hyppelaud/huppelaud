@@ -335,6 +335,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   aspect-ratio: 16 / 10;
 }
 .event-photo img { width: 100%; height: 100%; object-fit: cover; }
+.event-photo img.event-photo-brand { object-fit: contain; background: #99CCFF; }
 
 .event-list .event-card--compact { padding: 18px 22px; }
 .event-list .event-card--compact .event-info { padding: 0; }
