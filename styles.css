@@ -1238,9 +1238,9 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   .cookie-consent { left: auto; right: 24px; bottom: 24px; }
 }
 
-/* ---------- Dark mode (follows the OS setting) ---------- */
+/* ---------- Dark mode: follows the OS unless the visitor picked a theme ---------- */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     color-scheme: dark;
     --blue: #7E9DFF;
     --blue-bright: #4DA3FF;
@@ -1261,37 +1261,145 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
     --scrim: rgba(14, 19, 25, 0.8);
   }
 
-  .event-card {
+  :root:not([data-theme="light"]) .event-card {
     background: color-mix(in srgb, var(--card-title, var(--blue)) 14%, #131920);
   }
-  .event-info h3,
-  .edition-tag { color: color-mix(in srgb, var(--card-title, var(--blue)) 55%, #fff); }
-  .edition-tag { background: color-mix(in srgb, var(--card-title, var(--blue)) 28%, var(--surface)); }
 
-  .team-card { background: rgba(126, 157, 255, 0.08); }
-  .team-card-head { border-bottom-color: rgba(126, 157, 255, 0.22); }
-  .team-tag { border-color: rgba(126, 157, 255, 0.35); }
-  .intro-item { border-left-color: rgba(126, 157, 255, 0.22); }
-  .press-dot { background: rgba(126, 157, 255, 0.3); }
-  .gallery-close { background: rgba(126, 157, 255, 0.16); }
-  .gallery-close:hover { background: rgba(126, 157, 255, 0.26); }
-  .gallery-instagram-plug { background: rgba(126, 157, 255, 0.1); }
-  .gallery-instagram-plug:hover { background: rgba(126, 157, 255, 0.18); }
+  :root:not([data-theme="light"]) .event-info h3,
+  :root:not([data-theme="light"]) .edition-tag { color: color-mix(in srgb, var(--card-title, var(--blue)) 55%, #fff); }
 
-  .tier-badge { background: var(--surface); }
-  .cookie-consent { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+  :root:not([data-theme="light"]) .edition-tag { background: color-mix(in srgb, var(--card-title, var(--blue)) 28%, var(--surface)); }
 
-  .logo img,
-  .footer-logo,
-  .press-outlets-logo { filter: invert(1) hue-rotate(180deg); }
-  .logo-row img {
+  :root:not([data-theme="light"]) .team-card { background: rgba(126, 157, 255, 0.08); }
+
+  :root:not([data-theme="light"]) .team-card-head { border-bottom-color: rgba(126, 157, 255, 0.22); }
+
+  :root:not([data-theme="light"]) .team-tag { border-color: rgba(126, 157, 255, 0.35); }
+
+  :root:not([data-theme="light"]) .intro-item { border-left-color: rgba(126, 157, 255, 0.22); }
+
+  :root:not([data-theme="light"]) .press-dot { background: rgba(126, 157, 255, 0.3); }
+
+  :root:not([data-theme="light"]) .gallery-close { background: rgba(126, 157, 255, 0.16); }
+
+  :root:not([data-theme="light"]) .gallery-close:hover { background: rgba(126, 157, 255, 0.26); }
+
+  :root:not([data-theme="light"]) .gallery-instagram-plug { background: rgba(126, 157, 255, 0.1); }
+
+  :root:not([data-theme="light"]) .gallery-instagram-plug:hover { background: rgba(126, 157, 255, 0.18); }
+
+  :root:not([data-theme="light"]) .tier-badge { background: var(--surface); }
+
+  :root:not([data-theme="light"]) .cookie-consent { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+
+  :root:not([data-theme="light"]) .logo img,
+  :root:not([data-theme="light"]) .footer-logo,
+  :root:not([data-theme="light"]) .press-outlets-logo { filter: invert(1) hue-rotate(180deg); }
+
+  :root:not([data-theme="light"]) .logo-row img {
     box-sizing: content-box;
     background: #fff;
     padding: 6px 12px;
     border-radius: 10px;
   }
-  .gallery-grid img,
-  .event-photo img,
-  .press-card-photo img,
-  .team-avatar { filter: brightness(0.92); }
+
+  :root:not([data-theme="light"]) .gallery-grid img,
+  :root:not([data-theme="light"]) .event-photo img,
+  :root:not([data-theme="light"]) .press-card-photo img,
+  :root:not([data-theme="light"]) .team-avatar { filter: brightness(0.92); }
+}
+
+/* Manual choice from the theme toggle */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --blue: #7E9DFF;
+  --blue-bright: #4DA3FF;
+  --bg: #0E1319;
+  --hero-bg: #17212F;
+  --text: #ECEFF3;
+  --text-soft: rgba(236, 239, 243, 0.68);
+  --green-bg: #14231A;
+  --green-text: #8FD39B;
+  --olive-bg: rgba(220, 247, 99, 0.09);
+  --olive-text: #BAD43C;
+  --ink: 255, 255, 255;
+  --surface: #1A212B;
+  --card-bg: #1A212B;
+  --glass-lo: rgba(255, 255, 255, 0.07);
+  --glass: rgba(255, 255, 255, 0.08);
+  --glass-hi: rgba(255, 255, 255, 0.11);
+  --scrim: rgba(14, 19, 25, 0.8);
+}
+
+:root[data-theme="dark"] .event-card {
+  background: color-mix(in srgb, var(--card-title, var(--blue)) 14%, #131920);
+}
+
+:root[data-theme="dark"] .event-info h3,
+:root[data-theme="dark"] .edition-tag { color: color-mix(in srgb, var(--card-title, var(--blue)) 55%, #fff); }
+
+:root[data-theme="dark"] .edition-tag { background: color-mix(in srgb, var(--card-title, var(--blue)) 28%, var(--surface)); }
+
+:root[data-theme="dark"] .team-card { background: rgba(126, 157, 255, 0.08); }
+
+:root[data-theme="dark"] .team-card-head { border-bottom-color: rgba(126, 157, 255, 0.22); }
+
+:root[data-theme="dark"] .team-tag { border-color: rgba(126, 157, 255, 0.35); }
+
+:root[data-theme="dark"] .intro-item { border-left-color: rgba(126, 157, 255, 0.22); }
+
+:root[data-theme="dark"] .press-dot { background: rgba(126, 157, 255, 0.3); }
+
+:root[data-theme="dark"] .gallery-close { background: rgba(126, 157, 255, 0.16); }
+
+:root[data-theme="dark"] .gallery-close:hover { background: rgba(126, 157, 255, 0.26); }
+
+:root[data-theme="dark"] .gallery-instagram-plug { background: rgba(126, 157, 255, 0.1); }
+
+:root[data-theme="dark"] .gallery-instagram-plug:hover { background: rgba(126, 157, 255, 0.18); }
+
+:root[data-theme="dark"] .tier-badge { background: var(--surface); }
+
+:root[data-theme="dark"] .cookie-consent { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+
+:root[data-theme="dark"] .logo img,
+:root[data-theme="dark"] .footer-logo,
+:root[data-theme="dark"] .press-outlets-logo { filter: invert(1) hue-rotate(180deg); }
+
+:root[data-theme="dark"] .logo-row img {
+  box-sizing: content-box;
+  background: #fff;
+  padding: 6px 12px;
+  border-radius: 10px;
+}
+
+:root[data-theme="dark"] .gallery-grid img,
+:root[data-theme="dark"] .event-photo img,
+:root[data-theme="dark"] .press-card-photo img,
+:root[data-theme="dark"] .team-avatar { filter: brightness(0.92); }
+
+/* ---------- Theme toggle ---------- */
+.theme-toggle {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 90;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid rgba(var(--ink), 0.15);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.theme-toggle:hover { transform: translateY(-2px); }
+.theme-toggle svg { width: 20px; height: 20px; }
+@media (max-width: 599px) {
+  .cookie-consent:not([hidden]) ~ .theme-toggle { bottom: 170px; }
 }
