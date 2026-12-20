@@ -32,13 +32,7 @@ def body_meist(l):
             '<p><a href="/en/hakatonid/">See all hackathons</a> · <a href="/en/osale/">How to take part</a> · <a href="/en/toeta/">Support Hüppelaud</a></p>')
     contact = ('<h2>Võta ühendust</h2><p>Hüppelaud MTÜ, Narva mnt 26, Tallinn. Peakorraldaja Mihkel Annus: <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a></p>' if l == 'et' else
                '<h2>Get in touch</h2><p>Hüppelaud MTÜ, Narva mnt 26, Tallinn. Head organizer Mihkel Annus: <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a></p>')
-    q = 'Narva+mnt+26,+Tallinn,+Estonia'
-    maphead = 'Asukoht' if l == 'et' else 'Location'
-    openmap = 'Ava Google Mapsis' if l == 'et' else 'Open in Google Maps'
-    mapblk = ('<h2>%s</h2><p>Hüppelaud MTÜ, Narva mnt 26, Tallinn</p>' % maphead +
-              '<div class="map-embed"><iframe title="Hüppelaud MTÜ – Google Maps" src="https://www.google.com/maps?q=%s&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>' % q +
-              '<p><a href="https://www.google.com/maps/search/?api=1&query=%s" target="_blank" rel="noopener">%s</a></p>' % (q, openmap))
-    return ps + more + '\n    ' + contact + '\n    ' + mapblk
+    return ps + more + '\n    ' + contact
 def body_hakatonid(l):
     i = 0 if l == 'et' else 1
     intro = ('<p>Hüppelaud on alates 2017. aastast toimuv noorte tehnoloogia- ja ettevõtlushäkaton. Suvine Hüppelaud kestab mitu päeva, talvine Lumelaud on lühem häkatoni-formaat. Allpool on kõik senised ja tulevased häkatonid.</p>' if l == 'et' else
@@ -99,8 +93,6 @@ STYLE = '''<style>
   .page-tier strong { font-size: 24px; }
   .page-tier span { font-size: 12px; opacity: .9; }
   .page-tier em { font-style: normal; font-weight: 700; font-size: 13px; margin-top: 4px; }
-  .map-embed { border-radius: 20px; overflow: hidden; margin: 0 0 16px; border: 1px solid rgba(var(--ink, 0, 0, 0), 0.1); }
-  .map-embed iframe { display: block; width: 100%; height: 320px; border: 0; }
   .site-links { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 18px 0 8px; }
   .site-links a { color: inherit; font-weight: 600; font-size: 14px; }
   @media (max-width: 480px) { .page-tiers { grid-template-columns: minmax(0, 1fr); } }
