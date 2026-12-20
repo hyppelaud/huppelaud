@@ -93,14 +93,14 @@
     <p class="hero-text" data-i18n="hero.text">Come discover the world of technology and entrepreneurship, and learn how to build a working product in just a few days.</p>
     <div class="hero-buttons">
       <a href="https://nova.vabamu.ee/study-bites/huppelaud-2026/" target="_blank" rel="noopener" class="btn btn-primary">Hüppelaud 2026</a>
-      <a href="/en/fundraiser/#donate" data-i18n-href="fund.donateHref" class="btn btn-donate" data-i18n="hero.donateUntil">Donate until 31 January</a>
+      <a href="#toeta" data-i18n-href="fund.donateHref" class="btn btn-donate" data-i18n="hero.donateUntil">Donate until 31 January</a>
     </div>
   </div>
 </header>
 
 <main>
 
-  <section class="fund" data-track-section="fundraiser">
+  <section class="fund" id="toeta" data-track-section="fundraiser">
     <div class="fund-card">
       <div class="fund-sticker" id="fundSticker" aria-hidden="true"><strong id="fundStickerNum"></strong><span id="fundStickerLabel"></span></div>
       <div class="fund-copy">
@@ -123,7 +123,7 @@
                   <span class="fund-amount-match" data-i18n="fund.match25">= €50 with Skaala's match</span>
                 </a>
                 <!-- TODO: replace with a dedicated 50 € Stripe Payment Link once created -->
-                <a class="fund-amount" href="/en/fundraiser/#donate" data-i18n-href="fund.donateHref">
+                <a class="fund-amount" href="#donate" data-i18n-href="fund.amountHref">
                   <span class="fund-amount-num">50&nbsp;€</span>
                   <span class="fund-amount-match" data-i18n="fund.match50">= €100 with Skaala's match</span>
                 </a>
@@ -745,6 +745,6 @@
 <!-- Cloudflare lets browsers cache CSS/JS for 4 hours: bump ?v= whenever
      styles.css, analytics.js or script.js change, then run tools/build_i18n.py. -->
 <script src="/analytics.js?v=20261025"></script>
-<script src="/script.js?v=20270137"></script>
+<script src="/script.js?v=20270143"></script>
 </body>
 </html>
