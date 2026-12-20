@@ -31,8 +31,8 @@ var TRANSLATIONS = {
   "fund.badge": { et: "Talvekampaania kuni 31.01.2027", en: "Winter campaign until 31.01.2027" },
   "fund.title": { et: "Aita järgmisel noorel teha oma suur hüpe", en: "Help the next young person take their big leap" },
   "fund.text": {
-    et: "Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud pea 1000 noort ja 100 mentorit. Pane õlg alla ja toeta 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.",
-    en: "Hüppelaud has been empowering Estonia's future for 10 years. In that time, nearly 1,000 young people and 100 mentors have been through the youth hackathon. Lend a hand and donate by 31.01.2027, because Skaala's investment fund doubles every donation made."
+    et: "Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud pea 1000 noort ja 100 mentorit. Meie osalejatest on välja kasvanud insenerid, ettevõtjad, teadlased kui ka paljud teised Eesti tulevikku igapäevaselt vormivad noored. Pane õlg alla ja toeta 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.",
+    en: "Hüppelaud has been empowering Estonia's future for 10 years. In that time, nearly 1,000 young people and 100 mentors have been through the youth hackathon. Our participants have grown into engineers, entrepreneurs, scientists and many other young people who shape Estonia's future every day. Lend a hand and donate by 31.01.2027, because Skaala's investment fund doubles every donation made."
   },
   "fund.donate": { et: "Toeta nüüd", en: "Donate now" },
   "fund.more": { et: "Loe kampaaniast", en: "About the campaign" },
