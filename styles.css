@@ -1385,6 +1385,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 
 /* ---------- Small phones ---------- */
 @media (max-width: 480px) {
+  .section-title { font-size: 24px; overflow-wrap: break-word; }
   .support, .partners, .buyout { padding: 36px 20px; }
   .tier-amount { font-size: 26px; }
   .donate-tiers { gap: 8px; }
