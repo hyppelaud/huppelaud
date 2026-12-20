@@ -1659,3 +1659,25 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 .about-card .section-title { margin-bottom: 24px; text-align: left; }
 .about-card p { font-size: 17px; line-height: 1.65; color: var(--text); margin: 0 0 18px; }
 .about-card p:first-of-type { font-size: 19px; font-weight: 500; }
+.fund-photo-wrap { position: relative; display: block; border-radius: var(--radius-md); }
+.fund-photo-wrap .fund-photo { display: block; }
+.photo-sticker {
+  position: absolute;
+  left: 12px;
+  bottom: 14px;
+  max-width: 62%;
+  padding: 10px 14px;
+  background: #fff;
+  color: #2F5ADE;
+  border: 2px solid #2F5ADE;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(36,32,30,.22);
+  transform: rotate(-3deg);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+  transition: transform 0.2s ease;
+}
+.photo-sticker::after { content: " →"; }
+.fund-photo-wrap:hover .photo-sticker { transform: rotate(-1deg) scale(1.04); }
+@media (max-width: 480px) { .photo-sticker { font-size: 12px; max-width: 70%; } }
