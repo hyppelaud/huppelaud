@@ -29,7 +29,7 @@ var TRANSLATIONS = {
   "nav.events": { et: "Häkatonid", en: "Hackathons" },
   "hero.donateUntil": { et: "Toeta kuni 31. jaanuarini", en: "Donate until 31 January" },
   "fund.imgAlt": { et: "Hüppelaua osaleja Microsofti häkatonil", en: "A Hüppelaud participant at the Microsoft hackathon" },
-  "fund.costText": { et: "maksab ühe noore osalus Hüppelaual", en: "is the cost of one participant's spot at Hüppelaud" },
+  "fund.costText": { et: "maksab ühe noore osalemine Hüppelaual", en: "is the cost of one participant's spot at Hüppelaud" },
   "fund.match25": { et: "= 50 € Skaala toel", en: "= €50 with Skaala's match" },
   "fund.match50": { et: "= 100 € Skaala toel", en: "= €100 with Skaala's match" },
   "fund.match100": { et: "= 200 € Skaala toel", en: "= €200 with Skaala's match" },
