@@ -50,7 +50,7 @@ var TRANSLATIONS = {
   "fund.donate": { et: "Toeta nüüd", en: "Donate now" },
   "fund.more": { et: "Hüppelauast lähemalt", en: "More about Hüppelaud" },
   "fund.donateHref": { et: "/fundraiser/#toeta", en: "/en/fundraiser/#donate" },
-  "fund.moreHref": { et: "/fundraiser/", en: "/en/fundraiser/" },
+  "fund.moreHref": { et: "#team", en: "#team" },
   "fund.goal": { et: "eesmärk", en: "goal" },
   "events.title": { et: "Häkatonid", en: "Hackathons" },
   "nav.team": { et: "Meist", en: "About us" },
