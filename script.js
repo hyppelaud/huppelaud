@@ -27,6 +27,17 @@ var TRANSLATIONS = {
   "nav.langCode": { et: "en", en: "et" },
   "nav.openMenu": { et: "Ava menüü", en: "Open menu" },
   "nav.events": { et: "Häkatonid", en: "Hackathons" },
+  "fund.badge": { et: "Talvekampaania 14.12.2026 – 31.01.2027", en: "Winter campaign 14.12.2026 – 31.01.2027" },
+  "fund.title": { et: "Skaala kahekordistab iga annetatud euro", en: "Skaala matches every euro donated" },
+  "fund.text": {
+    et: "Aita järgmisel leiutajal oma esimene hüpe teha. Kuni 31. jaanuarini 2027 kahekordistab Skaala sinu annetuse.",
+    en: "Help the next inventor take their first leap. Until 31 January 2027, Skaala doubles your donation."
+  },
+  "fund.donate": { et: "Toeta nüüd", en: "Donate now" },
+  "fund.more": { et: "Loe kampaaniast", en: "About the campaign" },
+  "fund.donateHref": { et: "/fundraiser/#toeta", en: "/en/fundraiser/#donate" },
+  "fund.moreHref": { et: "/fundraiser/", en: "/en/fundraiser/" },
+  "fund.goal": { et: "eesmärk", en: "goal" },
   "events.title": { et: "Häkatonid", en: "Hackathons" },
   "nav.team": { et: "Meist", en: "About us" },
   "nav.support": { et: "Toeta meid", en: "Support us" },
@@ -527,4 +538,36 @@ document.addEventListener("DOMContentLoaded", function () {
       closeGalleryModal();
     }
   });
+  var fundRaised = document.getElementById("fundRaised");
+  if (fundRaised) {
+    var fLang = document.documentElement.lang === "en" ? "en" : "et";
+    var fund = {
+      et: { donor1: "inimene on juba toetanud", donorN: "inimest on juba toetanud", day1: "päev", dayN: "päeva", hr1: "tund", hrN: "tundi", tail: "kahekordistuseni", over: "Kampaania on lõppenud", locale: "et-EE" },
+      en: { donor1: "person has already donated", donorN: "people have already donated", day1: "day", dayN: "days", hr1: "hour", hrN: "hours", tail: "until the match ends", over: "The campaign has ended", locale: "en-GB" }
+    }[fLang];
+    var FUND_GOAL = 22500;
+    fetch("https://huppelaud-fundraiser-stats.h-ppelaud.workers.dev/stats")
+      .then(function (r) { return r.json(); })
+      .then(function (stats) {
+        var eur = Math.round((stats.totalCents || 0) / 100);
+        fundRaised.textContent = eur.toLocaleString(fund.locale) + " €";
+        document.getElementById("fundFill").style.width = Math.min(100, Math.round(eur / FUND_GOAL * 100)) + "%";
+        document.getElementById("fundDonors").textContent = stats.donorCount + " " + (stats.donorCount === 1 ? fund.donor1 : fund.donorN);
+      })
+      .catch(function () {
+        document.getElementById("fundProgress").classList.add("fund-progress--no-stats");
+      });
+    var fundDeadline = new Date("2027-01-31T23:59:59+02:00");
+    var fundCountdown = document.getElementById("fundCountdown");
+    var tickFund = function () {
+      var diff = fundDeadline.getTime() - Date.now();
+      if (diff <= 0) { fundCountdown.textContent = fund.over; return; }
+      var hours = Math.floor(diff / 3600000);
+      var d = Math.floor(hours / 24), h = hours % 24;
+      fundCountdown.innerHTML = '<strong>' + d + '</strong> ' + (d === 1 ? fund.day1 : fund.dayN) +
+        ' <strong>' + h + '</strong> ' + (h === 1 ? fund.hr1 : fund.hrN) + ' ' + fund.tail;
+    };
+    tickFund();
+    setInterval(tickFund, 60000);
+  }
 });
