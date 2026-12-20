@@ -865,6 +865,8 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   text-align: center;
 }
 
+.press-partners { justify-content: center; margin-bottom: 40px; }
+
 .press-outlets {
   display: flex;
   justify-content: center;
