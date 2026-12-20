@@ -29,10 +29,10 @@ var TRANSLATIONS = {
   "nav.events": { et: "Häkatonid", en: "Hackathons" },
   "hero.donateUntil": { et: "Toeta kuni 31. jaanuarini", en: "Donate until 31 January" },
   "fund.badge": { et: "Talvekampaania 14.12.2026 – 31.01.2027", en: "Winter campaign 14.12.2026 – 31.01.2027" },
-  "fund.title": { et: "Skaala kahekordistab iga annetatud euro", en: "Skaala matches every euro donated" },
+  "fund.title": { et: "Aita järgmisel noorel teha oma suur hüpe", en: "Help the next young person take their big leap" },
   "fund.text": {
-    et: "Aita järgmisel leiutajal oma esimene hüpe teha. Kuni 31. jaanuarini 2027 kahekordistab Skaala sinu annetuse.",
-    en: "Help the next inventor take their first leap. Until 31 January 2027, Skaala doubles your donation."
+    et: "Kuni 31. jaanuarini 2027 kahekordistab Skaala iga annetatud euro.",
+    en: "Until 31 January 2027, Skaala doubles every euro donated."
   },
   "fund.donate": { et: "Toeta nüüd", en: "Donate now" },
   "fund.more": { et: "Loe kampaaniast", en: "About the campaign" },
