@@ -913,13 +913,16 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 28px;
-  background: var(--olive-bg);
+  background: #F59A23;
   border-radius: var(--radius-lg);
   padding: 40px 28px;
 }
 .fund-copy { min-width: 0; }
 .fund-title { margin-bottom: 14px; font-size: clamp(26px, 3.4vw, 36px); }
-.fund-text { color: var(--text-soft); font-size: 16px; max-width: 520px; }
+.fund-card .fund-title { color: #1A38A8; }
+.fund-card .fund-text { color: #24201E; font-size: 16px; max-width: 520px; }
+.fund-card .btn-ghost-blue { color: #24201E; border-color: #24201E; }
+.fund-card .btn-ghost-blue:hover { background: #24201E; color: #fff; }
 .fund-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 .fund-progress {
   min-width: 0;
@@ -938,7 +941,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 }
 .fund-goal { font-size: 14px; color: var(--text-soft); }
 .fund-bar { height: 12px; border-radius: 999px; background: rgba(var(--ink), 0.08); overflow: hidden; }
-.fund-fill { height: 100%; width: 0; background: var(--olive-badge); border-radius: 999px; transition: width 0.6s ease; }
+.fund-fill { height: 100%; width: 0; background: #F59A23; border-radius: 999px; transition: width 0.6s ease; }
 .fund-donors { margin: 12px 0 0; font-size: 14px; font-weight: 600; color: var(--text); }
 .fund-donors:empty { display: none; }
 .fund-countdown { margin: 6px 0 0; font-size: 14px; color: var(--text-soft); }
