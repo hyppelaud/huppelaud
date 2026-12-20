@@ -4,6 +4,14 @@
 //   python3 tools/build_i18n.py
 var TRANSLATIONS = {
   "hero.alt": { et: "Hüppelaua noortehäkatoni osalejad töötamas oma tehnoloogiaprojektide kallal", en: "Hüppelaud hackathon participants working on their technology projects" },
+  "footer.l1": { et: "Meist", en: "About us" },
+  "footer.l1h": { et: "/meist/", en: "/en/meist/" },
+  "footer.l2": { et: "Häkatonid", en: "Hackathons" },
+  "footer.l2h": { et: "/hakatonid/", en: "/en/hakatonid/" },
+  "footer.l3": { et: "Osale", en: "Take part" },
+  "footer.l3h": { et: "/osale/", en: "/en/osale/" },
+  "footer.l4": { et: "Toeta", en: "Donate" },
+  "footer.l4h": { et: "/toeta/", en: "/en/toeta/" },
   "meta.title": {
     et: "Hüppelaud – noorte tehnoloogia- ja ettevõtlushäkaton Eestis",
     en: "Hüppelaud – Youth Technology & Entrepreneurship Hackathon in Estonia"
