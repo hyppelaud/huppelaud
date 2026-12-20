@@ -37,6 +37,8 @@ var TRANSLATIONS = {
   "fund.panelNote": { et: "Skaala kahekordistab iga annetuse — 100 € katab seega terve noore osaluse.", en: "Skaala doubles every donation — so €100 covers a whole participant's spot." },
   "fund.customLabel": { et: "Või vali ise summa", en: "Or choose your own amount" },
   "fund.customCta": { et: "Jätka", en: "Continue" },
+  "fund.storyHref": { et: "/microsoft-hakaton-2026/", en: "/en/microsoft-hakaton-2026/" },
+  "fund.story": { et: "Loe, kuidas meie noored Microsofti häkatonil puhta töö tegid", en: "Read how our young people nailed it at the Microsoft hackathon" },
   "fund.badge": { et: "Talvekampaania kuni 31.01.2027", en: "Winter campaign until 31.01.2027" },
   "fund.title": { et: "Aita järgmisel noorel teha oma suur hüpe", en: "Help the next young person take their big leap" },
   "fund.text": {
