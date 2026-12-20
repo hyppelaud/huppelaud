@@ -924,12 +924,19 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 .fund-card .btn-ghost-blue { color: #24201E; border-color: #24201E; }
 .fund-card .btn-ghost-blue:hover { background: #24201E; color: #fff; }
 .fund-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.fund-side { display: grid; gap: 16px; min-width: 0; align-self: center; }
+.fund-photo {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: 50% 28%;
+  border-radius: var(--radius-md);
+}
 .fund-progress {
   min-width: 0;
   background: var(--surface);
   border-radius: var(--radius-md);
   padding: 24px;
-  align-self: center;
 }
 .fund-numbers { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px; }
 .fund-raised {

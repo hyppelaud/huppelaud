@@ -28,6 +28,7 @@ var TRANSLATIONS = {
   "nav.openMenu": { et: "Ava menüü", en: "Open menu" },
   "nav.events": { et: "Häkatonid", en: "Hackathons" },
   "hero.donateUntil": { et: "Toeta kuni 31. jaanuarini", en: "Donate until 31 January" },
+  "fund.imgAlt": { et: "Hüppelaua osaleja Microsofti häkatonil", en: "A Hüppelaud participant at the Microsoft hackathon" },
   "fund.badge": { et: "Talvekampaania kuni 31.01.2027", en: "Winter campaign until 31.01.2027" },
   "fund.title": { et: "Aita järgmisel noorel teha oma suur hüpe", en: "Help the next young person take their big leap" },
   "fund.text": {
