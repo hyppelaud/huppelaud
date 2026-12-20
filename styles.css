@@ -337,6 +337,11 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 }
 .event-photo img { width: 100%; height: 100%; object-fit: cover; }
 .event-photo img.event-photo-brand { object-fit: contain; background: #99CCFF; }
+.event-card--winter { background: #99CCFF !important; }
+.event-card--winter .event-info h3 { color: #2F5ADE !important; }
+.event-card--winter .event-meta,
+.event-card--winter .event-desc { color: rgba(36, 32, 30, 0.78) !important; }
+.event-card--winter .event-photo img { filter: none !important; }
 
 .event-list .event-card--compact { padding: 18px 22px; }
 .event-list .event-card--compact .event-info { padding: 0; }
