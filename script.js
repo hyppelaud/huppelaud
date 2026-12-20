@@ -80,7 +80,7 @@ var TRANSLATIONS = {
 
   "hero.title": { et: "Hoosloomed noortele", en: "Build sprints for young talent" },
   "hero.text": {
-    et: "Tule avasta tehnoloogia- ja ettevõtlusmaailma ning õpi, kuidas ehitada mõne päevaga töötav toode.",
+    et: "Tule avasta tehnoloogia- ja ettevõtlusmaailm ning õpi, kuidas ehitada mõne päevaga töötav toode.",
     en: "Come discover the world of technology and entrepreneurship, and learn how to build a working product in just a few days."
   },
   "hero.discord": { et: "Liitu Hüppelaua Discordiga", en: "Join the Hüppelaud Discord" },
