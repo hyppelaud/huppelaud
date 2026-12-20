@@ -13,7 +13,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
-<link rel="stylesheet" href="/styles.css?v=20270118">
+<link rel="stylesheet" href="/styles.css?v=20270119">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script src="/theme.js" defer></script>
 
@@ -108,8 +108,32 @@
         <p class="fund-text" data-i18n="fund.text">Hüppelaud has been empowering Estonia's future for 10 years. In that time, nearly 1,000 young people and 100 mentors have been through the youth hackathon. Our participants have grown into engineers, entrepreneurs, scientists and many other young people who shape Estonia's future every day.</p>
         <p class="fund-text" data-i18n="fund.text2">Lend a hand and donate by 31.01.2027, because Skaala's investment fund doubles every donation made.</p>
         <div class="fund-buttons">
-          <a href="/en/fundraiser/#donate" data-i18n-href="fund.donateHref" class="btn btn-primary" data-i18n="fund.donate">Donate now</a>
+          <button type="button" class="btn btn-primary fund-toggle" id="fundToggle" aria-expanded="false" aria-controls="fundPanel" data-i18n="fund.donate">Donate now</button>
           <a href="/en/fundraiser/" data-i18n-href="fund.moreHref" class="btn btn-ghost-blue" data-i18n="fund.more">More about the campaign</a>
+        </div>
+        <div class="fund-panel" id="fundPanel">
+          <div class="fund-panel-inner">
+            <div class="fund-panel-card">
+              <p class="fund-cost"><strong>200&nbsp;€</strong> <span data-i18n="fund.costText">is the cost of one participant's spot at Hüppelaud</span></p>
+              <div class="fund-amounts">
+                <a class="fund-amount" href="https://donate.stripe.com/eVqbJ15L9g66bKWa7k7Zu04" target="_blank" rel="noopener noreferrer">
+                  <span class="fund-amount-num">25&nbsp;€</span>
+                  <span class="fund-amount-match" data-i18n="fund.match25">= €50 with Skaala's match</span>
+                </a>
+                <!-- TODO: replace with a dedicated 50 € Stripe Payment Link once created -->
+                <a class="fund-amount" href="/en/fundraiser/#donate" data-i18n-href="fund.donateHref">
+                  <span class="fund-amount-num">50&nbsp;€</span>
+                  <span class="fund-amount-match" data-i18n="fund.match50">= €100 with Skaala's match</span>
+                </a>
+                <a class="fund-amount fund-amount--full" href="https://donate.stripe.com/9B67sLflJaLMbKWfrE7Zu05" target="_blank" rel="noopener noreferrer">
+                  <span class="fund-amount-tag" data-i18n="fund.fullTag">A full spot</span>
+                  <span class="fund-amount-num">100&nbsp;€</span>
+                  <span class="fund-amount-match" data-i18n="fund.match100">= €200 with Skaala's match</span>
+                </a>
+              </div>
+              <p class="fund-panel-note" data-i18n="fund.panelNote">Skaala doubles every donation — so €100 covers a whole participant's spot.</p>
+            </div>
+          </div>
         </div>
       </div>
       <div class="fund-side">

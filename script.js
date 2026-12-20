@@ -29,6 +29,12 @@ var TRANSLATIONS = {
   "nav.events": { et: "Häkatonid", en: "Hackathons" },
   "hero.donateUntil": { et: "Toeta kuni 31. jaanuarini", en: "Donate until 31 January" },
   "fund.imgAlt": { et: "Hüppelaua osaleja Microsofti häkatonil", en: "A Hüppelaud participant at the Microsoft hackathon" },
+  "fund.costText": { et: "maksab ühe noore osalus Hüppelaual", en: "is the cost of one participant's spot at Hüppelaud" },
+  "fund.match25": { et: "= 50 € Skaala toel", en: "= €50 with Skaala's match" },
+  "fund.match50": { et: "= 100 € Skaala toel", en: "= €100 with Skaala's match" },
+  "fund.match100": { et: "= 200 € Skaala toel", en: "= €200 with Skaala's match" },
+  "fund.fullTag": { et: "Terve noore osalus", en: "A full spot" },
+  "fund.panelNote": { et: "Skaala kahekordistab iga annetuse — 100 € katab seega terve noore osaluse.", en: "Skaala doubles every donation — so €100 covers a whole participant's spot." },
   "fund.badge": { et: "Talvekampaania kuni 31.01.2027", en: "Winter campaign until 31.01.2027" },
   "fund.title": { et: "Aita järgmisel noorel teha oma suur hüpe", en: "Help the next young person take their big leap" },
   "fund.text": {
@@ -577,5 +583,13 @@ document.addEventListener("DOMContentLoaded", function () {
     };
     tickFund();
     setInterval(tickFund, 60000);
+  }
+  var fundToggle = document.getElementById("fundToggle");
+  var fundPanel = document.getElementById("fundPanel");
+  if (fundToggle && fundPanel) {
+    fundToggle.addEventListener("click", function () {
+      var open = fundPanel.classList.toggle("open");
+      fundToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
   }
 });
