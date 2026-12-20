@@ -1705,3 +1705,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   .fund-copy { padding-top: 62px; }
   .fund-side { align-self: start; }
 }
+@media (max-width: 899px) {
+  .fund-logo { display: inline-block; width: 22px; margin: 0 8px 14px 0; vertical-align: middle; }
+  .fund-copy .badge { vertical-align: middle; margin-bottom: 14px; }
+}
