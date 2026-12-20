@@ -1741,3 +1741,13 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   .fund-copy .badge { font-size: 12.5px; padding: 7px 13px; white-space: nowrap; }
 }
 .related-card img.related-brand { object-fit: contain; background: #99CCFF; }
+@media (max-width: 480px) {
+  .fund-panel-card { padding: 16px 14px; }
+  .fund-amounts { gap: 8px; }
+  .fund-amount { padding: 14px 4px; min-width: 0; }
+  .fund-amount--full { padding-top: 20px; }
+  .fund-amount-num { font-size: 16px; font-variation-settings: "wght" 800, "wdth" 110; white-space: nowrap; }
+  .fund-amount-match { font-size: 11px; overflow-wrap: anywhere; }
+  .fund-amount-tag { font-size: 9px; padding: 3px 7px; max-width: calc(100% + 8px); white-space: nowrap; }
+  .fund-cost strong { font-size: 22px; }
+}
