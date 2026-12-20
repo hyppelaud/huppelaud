@@ -812,6 +812,8 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 .logo-row img.logo-lg { height: 60px; }
 .logo-row img.logo-md { height: 42px; }
 
+.mentor-orgs { gap: 10px; }
+
 .text-logo {
   font-family: "Open Sauce Sans", sans-serif;
   font-weight: 400;
