@@ -570,7 +570,7 @@ document.addEventListener("DOMContentLoaded", function () {
       et: { donor1: "inimene on juba toetanud", donorN: "inimest on juba toetanud", day1: "päev", dayN: "päeva", hr1: "tund", hrN: "tundi", tail: "kahekordistuseni", left: "jäänud", over: "Kampaania on lõppenud", locale: "et-EE" },
       en: { donor1: "person has already donated", donorN: "people have already donated", day1: "day", dayN: "days", hr1: "hour", hrN: "hours", tail: "until the match ends", left: "left", over: "The campaign has ended", locale: "en-GB" }
     }[fLang];
-    var FUND_GOAL = 22500;
+    var FUND_GOAL = 25000;
     fetch("https://huppelaud-fundraiser-stats.h-ppelaud.workers.dev/stats")
       .then(function (r) { return r.json(); })
       .then(function (stats) {
