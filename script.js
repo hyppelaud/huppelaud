@@ -48,7 +48,7 @@ var TRANSLATIONS = {
     en: "Lend a hand and donate until 31.01.2027, because Skaala's investment fund doubles every donation made."
   },
   "fund.donate": { et: "Toeta nüüd", en: "Donate now" },
-  "fund.more": { et: "Hüppelauast lähemalt", en: "More about Hüppelaud" },
+  "fund.more": { et: "Meist lähemalt", en: "More about us" },
   "fund.donateHref": { et: "/fundraiser/#toeta", en: "/en/fundraiser/#donate" },
   "fund.moreHref": { et: "#team", en: "#team" },
   "fund.goal": { et: "eesmärk", en: "goal" },
