@@ -891,7 +891,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 .buyout-features li:last-child { margin-bottom: 0; }
 
 /* ---------- Fundraiser card ---------- */
-.fund { max-width: var(--container); margin: 56px auto 0; padding: 0 20px; }
+.fund { max-width: var(--container); margin: 40px auto 0; padding: 0 20px; }
 .fund-card {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -1457,6 +1457,8 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 /* ---------- Small phones ---------- */
 @media (max-width: 480px) {
   .section-title { font-size: 24px; overflow-wrap: break-word; }
+  .hero-content { padding: 0 4px; }
+  .hero-content h1 { font-size: 30px; overflow-wrap: break-word; }
   .support, .partners, .buyout { padding: 36px 20px; }
   .tier-amount { font-size: 26px; }
   .donate-tiers { gap: 8px; }
