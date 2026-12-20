@@ -87,7 +87,7 @@ var TRANSLATIONS = {
   "events.lumelaud2027.tag": { et: "Registreerimine algab varsti", en: "Registration opens soon" },
   "events.lumelaud2027.badge": { et: "Järgmine Hüppelaud", en: "Next Hüppelaud" },
   "events.lumelaud2027.alt": { et: "Lumelaud talvine hoosloome", en: "Lumelaud winter hackathon" },
-  "events.lumelaud2027.meta": { et: "25.–27. veebruar  ✳  Tallinn", en: "25–27 February  ✳  Tallinn" },
+  "events.lumelaud2027.meta": { et: "25.–27. veebruar  ✳  Estonian Business School", en: "25–27 February  ✳  Estonian Business School" },
   "events.lumelaud2027.desc": {
     et: "Järgmine Hüppelaud toimub 25.–27. veebruaril 2027 Tallinnas. Kolm päeva ajurünnakuid, meeskonnatööd ja prototüüpimist noortele, kes tahavad proovile panna oma esimese idee.",
     en: "The next Hüppelaud takes place 25–27 February 2027 in Tallinn. Three days of brainstorming, teamwork and prototyping for young people who want to try out their first idea."
