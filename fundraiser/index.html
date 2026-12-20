@@ -467,7 +467,7 @@
         var pct = Math.min(100, Math.round((raisedEur / GOAL_EUR) * 100));
         document.getElementById("frRaised").textContent = raisedEur.toLocaleString("et-EE") + " €";
         document.getElementById("frProgressFill").style.width = pct + "%";
-        document.getElementById("frDonorCount").textContent =
+        document.getElementById("frDonorCount").textContent = raisedEur < 200 ? "" :
           stats.donorCount + " " + (stats.donorCount === 1 ? "inimene on juba toetanud" : "inimest on juba toetanud");
       })
       .catch(function () {

@@ -577,7 +577,7 @@ document.addEventListener("DOMContentLoaded", function () {
         var eur = Math.round((stats.totalCents || 0) / 100);
         fundRaised.textContent = eur.toLocaleString(fund.locale) + " €";
         document.getElementById("fundFill").style.width = Math.min(100, Math.round(eur / FUND_GOAL * 100)) + "%";
-        document.getElementById("fundDonors").textContent = stats.donorCount + " " + (stats.donorCount === 1 ? fund.donor1 : fund.donorN);
+        document.getElementById("fundDonors").textContent = eur >= 200 ? stats.donorCount + " " + (stats.donorCount === 1 ? fund.donor1 : fund.donorN) : "";
       })
       .catch(function () {
         document.getElementById("fundProgress").classList.add("fund-progress--no-stats");
