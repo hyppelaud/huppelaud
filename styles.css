@@ -900,7 +900,8 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   text-align: center;
 }
 
-.press-partners { justify-content: center; margin-bottom: 40px; }
+.partner-strip { max-width: var(--container); margin: 56px auto 0; padding: 0 20px; }
+.press-partners { justify-content: center; margin-bottom: 32px; }
 
 .press-outlets {
   display: flex;
