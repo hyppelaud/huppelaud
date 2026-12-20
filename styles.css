@@ -519,6 +519,8 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   margin: 20px 0 8px;
 }
 
+.impact-stats--single { grid-template-columns: minmax(0, 1fr); margin-top: 0; }
+
 .stat {
   background: var(--glass);
   border-radius: 16px;

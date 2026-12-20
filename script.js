@@ -255,6 +255,8 @@ var TRANSLATIONS = {
   "support.stat2": { et: "töötab või on töötanud tehnilisel ametikohal", en: "work or have worked in a technical role" },
   "support.stat3": { et: "jätkab õpinguid IT, STEM-i või ärinduse erialal", en: "go on to study IT, STEM, or business" },
   "support.statSource": { et: "Allikas: Hüppelaua vilistlasuuring", en: "Source: Hüppelaud alumni survey" },
+  "support.statGirls": { et: "osalejatest on tüdrukud", en: "of participants are girls" },
+  "support.statGirlsSource": { et: "Allikas: Hüppelaud 2026", en: "Source: Hüppelaud 2026" },
 
   "support.testimonialQuote": {
     et: "Hüppelaud oli koht, kus ma sain aru põhimõttest „You can just do things“. See on siiani olnud minu jaoks üks kõige väärtuslikumaid teadmisi ja kogemusi.",
