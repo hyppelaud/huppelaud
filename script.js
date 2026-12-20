@@ -603,17 +603,17 @@ document.addEventListener("DOMContentLoaded", function () {
       et: {
         match: function (n) { return "= " + (n * 2) + " € Skaala toel" + (n >= 100 ? " — katab vähemalt ühe noore osaluse" : ""); },
         go: function (n) { return "Jätkamiseks tee ülekanne " + n + " € — pangaandmed leiad allpool."; },
-        bad: "Sisesta summa vähemalt 1 €."
+        bad: "Minimaalne summa on 5 €."
       },
       en: {
         match: function (n) { return "= €" + (n * 2) + " with Skaala's match" + (n >= 100 ? " — covers at least one participant's spot" : ""); },
         go: function (n) { return "To continue, transfer €" + n + " — bank details are shown below."; },
-        bad: "Enter an amount of at least €1."
+        bad: "The minimum amount is €5."
       }
     }[fcLang];
     var fcAmount = function () {
       var n = Math.floor(Number(fcInput.value));
-      return n >= 1 ? n : 0;
+      return n >= 5 ? n : 0;
     };
     fcInput.addEventListener("input", function () {
       var n = fcAmount();
