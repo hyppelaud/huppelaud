@@ -3,21 +3,22 @@
 // after changing text here or markup in index.html, run
 //   python3 tools/build_i18n.py
 var TRANSLATIONS = {
+  "hero.alt": { et: "Hüppelaua noortehäkatoni osalejad töötamas oma tehnoloogiaprojektide kallal", en: "Hüppelaud hackathon participants working on their technology projects" },
   "meta.title": {
-    et: "Hüppelaud – Hoosloomed noortele",
-    en: "Hüppelaud - Hackathons for Young People"
+    et: "Hüppelaud – noorte tehnoloogia- ja ettevõtlushäkaton Eestis",
+    en: "Hüppelaud – Youth Technology & Entrepreneurship Hackathon in Estonia"
   },
   "meta.description": {
-    et: "Hüppelaud on ainulaadne tehnoloogia- ja ettevõtluse suvekool, kuhu tulevad kokku noored üle Eesti, et ehitada nelja päeva jooksul ideedest esimesed töötavad prototüübid.",
-    en: "Hüppelaud is a unique technology and entrepreneurship summer school where young people from all over Estonia come together to build their first working prototypes from ideas in four days."
+    et: "Hüppelaud on alates 2017 toimuv noorte tehnoloogia- ja ettevõtlushäkaton Eestis. 14–19-aastased ehitavad mentorite toel ideedest töötavad prototüübid. Järgmine: Talvine Hüppelaud 25.–27.02.2027.",
+    en: "Hüppelaud is Estonia's youth technology and entrepreneurship hackathon, running since 2017. Teens aged 14–19 build working prototypes with mentors. Next: Winter Hüppelaud, 25–27 Feb 2027."
   },
   "meta.lang": { et: "et", en: "en" },
   "meta.url": { et: "https://huppelaud.eu/", en: "https://huppelaud.eu/en/" },
   "meta.ogLocale": { et: "et_EE", en: "en_GB" },
   "meta.ogLocaleAlternate": { et: "en_GB", en: "et_EE" },
   "meta.ogDescription": {
-    et: "Tehnoloogia- ja ettevõtluse suvekool 14–19-aastastele: noored üle Eesti ehitavad nelja päevaga ideedest töötavad prototüübid. Toeta või osale.",
-    en: "A technology and entrepreneurship summer school for 14–19 year-olds: young people from across Estonia turn their ideas into working prototypes in four days. Support us or take part."
+    et: "Eesti noorte tehnoloogia- ja ettevõtlushäkaton 14–19-aastastele: mentorid, meeskonnad ja töötavad prototüübid. Toeta või osale.",
+    en: "Estonia's youth technology and entrepreneurship hackathon for 14–19 year-olds: mentors, teams and working prototypes. Support us or take part."
   },
   "meta.ogImageAlt": { et: "Hüppelaud 2026 osalejad ja mentorid Hüppelaua logo ees", en: "Hüppelaud 2026 participants and mentors in front of the Hüppelaud logo" },
 
@@ -85,7 +86,7 @@ var TRANSLATIONS = {
 
   "events.viewPhotos": { et: "Vaata pilte", en: "View photos" },
   "events.viewPhotosTitle": { et: "Hüppelaud 2026 pildid", en: "Hüppelaud 2026 photos" },
-  "events.galleryAlt": { et: "Hüppelaud 2026 – noorte tehnoloogia- ja ettevõtluse suvekool Tallinnas", en: "Hüppelaud 2026 – youth technology and entrepreneurship summer school in Tallinn" },
+  "events.galleryAlt": { et: "Hüppelaud 2026 noortehäkaton Tallinnas – osalejad ja mentorid ehitamas prototüüpe", en: "Hüppelaud 2026 youth hackathon in Tallinn – participants and mentors building prototypes" },
   "events.closeAria": { et: "Sulge", en: "Close" },
   "events.prevAria": { et: "Eelmine pilt", en: "Previous photo" },
   "events.nextAria": { et: "Järgmine pilt", en: "Next photo" },

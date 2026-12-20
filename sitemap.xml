@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://huppelaud.eu/</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="et" href="https://huppelaud.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://huppelaud.eu/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://huppelaud.eu/en/"/>
@@ -41,10 +41,12 @@
     <image:image><image:loc>https://huppelaud.eu/assets/images/gallery-2026/g-9507.jpg</image:loc></image:image>
     <image:image><image:loc>https://huppelaud.eu/assets/images/gallery-2026/g-9516.jpg</image:loc></image:image>
     <image:image><image:loc>https://huppelaud.eu/assets/images/logo.png</image:loc></image:image>
+    <image:image><image:loc>https://huppelaud.eu/assets/images/lumelaud-2027-mark.png</image:loc></image:image>
+    <image:image><image:loc>https://huppelaud.eu/assets/images/fundraiser-card.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://huppelaud.eu/en/</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="et" href="https://huppelaud.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://huppelaud.eu/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://huppelaud.eu/en/"/>
@@ -67,5 +69,23 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://huppelaud.eu/en/microsoft-hakaton-2026/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://huppelaud.eu/en/microsoft-hakaton-2026/"/>
     <image:image><image:loc>https://huppelaud.eu/assets/images/microsoft-hakaton-2026-awards.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://huppelaud.eu/huppelaua-ohtusook/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="et" href="https://huppelaud.eu/huppelaua-ohtusook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://huppelaud.eu/en/huppelaua-ohtusook/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://huppelaud.eu/en/huppelaua-ohtusook/"/>
+    <image:image><image:loc>https://huppelaud.eu/assets/images/event-dinner-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://huppelaud.eu/assets/images/event-dinner-2026-candid.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://huppelaud.eu/en/huppelaua-ohtusook/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="et" href="https://huppelaud.eu/huppelaua-ohtusook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://huppelaud.eu/en/huppelaua-ohtusook/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://huppelaud.eu/en/huppelaua-ohtusook/"/>
+    <image:image><image:loc>https://huppelaud.eu/assets/images/event-dinner-2026.jpg</image:loc></image:image>
+    <image:image><image:loc>https://huppelaud.eu/assets/images/event-dinner-2026-candid.jpg</image:loc></image:image>
   </url>
 </urlset>
