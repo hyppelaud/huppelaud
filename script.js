@@ -558,8 +558,8 @@ document.addEventListener("DOMContentLoaded", function () {
   if (fundRaised) {
     var fLang = document.documentElement.lang === "en" ? "en" : "et";
     var fund = {
-      et: { donor1: "inimene on juba toetanud", donorN: "inimest on juba toetanud", day1: "päev", dayN: "päeva", hr1: "tund", hrN: "tundi", tail: "kahekordistuseni", over: "Kampaania on lõppenud", locale: "et-EE" },
-      en: { donor1: "person has already donated", donorN: "people have already donated", day1: "day", dayN: "days", hr1: "hour", hrN: "hours", tail: "until the match ends", over: "The campaign has ended", locale: "en-GB" }
+      et: { donor1: "inimene on juba toetanud", donorN: "inimest on juba toetanud", day1: "päev", dayN: "päeva", hr1: "tund", hrN: "tundi", tail: "kahekordistuseni", left: "jäänud", over: "Kampaania on lõppenud", locale: "et-EE" },
+      en: { donor1: "person has already donated", donorN: "people have already donated", day1: "day", dayN: "days", hr1: "hour", hrN: "hours", tail: "until the match ends", left: "left", over: "The campaign has ended", locale: "en-GB" }
     }[fLang];
     var FUND_GOAL = 22500;
     fetch("https://huppelaud-fundraiser-stats.h-ppelaud.workers.dev/stats")
@@ -577,9 +577,11 @@ document.addEventListener("DOMContentLoaded", function () {
     var fundCountdown = document.getElementById("fundCountdown");
     var tickFund = function () {
       var diff = fundDeadline.getTime() - Date.now();
-      if (diff <= 0) { fundCountdown.textContent = fund.over; return; }
+      if (diff <= 0) { fundCountdown.textContent = fund.over; var st = document.getElementById("fundSticker"); if (st) st.hidden = true; return; }
       var hours = Math.floor(diff / 3600000);
       var d = Math.floor(hours / 24), h = hours % 24;
+      var stNum = document.getElementById("fundStickerNum"), stLbl = document.getElementById("fundStickerLabel");
+      if (stNum) { stNum.textContent = d; stLbl.textContent = (d === 1 ? fund.day1 : fund.dayN) + " " + fund.left; }
       fundCountdown.innerHTML = '<strong>' + d + '</strong> ' + (d === 1 ? fund.day1 : fund.dayN) +
         ' <strong>' + h + '</strong> ' + (h === 1 ? fund.hr1 : fund.hrN) + ' ' + fund.tail;
     };
