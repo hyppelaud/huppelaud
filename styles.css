@@ -1653,3 +1653,5 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 @media (max-width: 599px) {
   .cookie-consent:not([hidden]) ~ .theme-toggle { bottom: 170px; }
 }
+
+.fund-logo { display: block; width: 44px; height: auto; margin: 0 0 14px; }
