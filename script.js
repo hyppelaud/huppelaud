@@ -4,7 +4,7 @@
 //   python3 tools/build_i18n.py
 var TRANSLATIONS = {
   "meta.title": {
-    et: "Hüppelaud - Nutitalgud noortele",
+    et: "Hüppelaud – Hoosloomed noortele",
     en: "Hüppelaud - Hackathons for Young People"
   },
   "meta.description": {
