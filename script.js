@@ -33,7 +33,7 @@ var TRANSLATIONS = {
   "fund.match25": { et: "= 50 € Skaala toel", en: "= €50 with Skaala's match" },
   "fund.match50": { et: "= 100 € Skaala toel", en: "= €100 with Skaala's match" },
   "fund.match100": { et: "= 200 € Skaala toel", en: "= €200 with Skaala's match" },
-  "fund.fullTag": { et: "Terve noore osalus", en: "A full spot" },
+  "fund.fullTag": { et: "Ühe noore osalemine", en: "One participant" },
   "fund.panelNote": { et: "Skaala kahekordistab iga annetuse — 100 € katab seega terve noore osaluse.", en: "Skaala doubles every donation — so €100 covers a whole participant's spot." },
   "fund.customLabel": { et: "Või vali ise summa", en: "Or choose your own amount" },
   "fund.customCta": { et: "Jätka", en: "Continue" },
