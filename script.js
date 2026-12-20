@@ -35,6 +35,8 @@ var TRANSLATIONS = {
   "fund.match100": { et: "= 200 € Skaala toel", en: "= €200 with Skaala's match" },
   "fund.fullTag": { et: "Terve noore osalus", en: "A full spot" },
   "fund.panelNote": { et: "Skaala kahekordistab iga annetuse — 100 € katab seega terve noore osaluse.", en: "Skaala doubles every donation — so €100 covers a whole participant's spot." },
+  "fund.customLabel": { et: "Või vali ise summa", en: "Or choose your own amount" },
+  "fund.customCta": { et: "Jätka", en: "Continue" },
   "fund.badge": { et: "Talvekampaania kuni 31.01.2027", en: "Winter campaign until 31.01.2027" },
   "fund.title": { et: "Aita järgmisel noorel teha oma suur hüpe", en: "Help the next young person take their big leap" },
   "fund.text": {
@@ -590,6 +592,43 @@ document.addEventListener("DOMContentLoaded", function () {
     fundToggle.addEventListener("click", function () {
       var open = fundPanel.classList.toggle("open");
       fundToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+  var fundCustom = document.getElementById("fundCustom");
+  if (fundCustom) {
+    var fcLang = document.documentElement.lang === "en" ? "en" : "et";
+    var fcInput = document.getElementById("fundCustomAmount");
+    var fcMatch = document.getElementById("fundCustomMatch");
+    var fcText = {
+      et: {
+        match: function (n) { return "= " + (n * 2) + " € Skaala toel" + (n >= 100 ? " — katab vähemalt ühe noore osaluse" : ""); },
+        go: function (n) { return "Jätkamiseks tee ülekanne " + n + " € — pangaandmed leiad allpool."; },
+        bad: "Sisesta summa vähemalt 1 €."
+      },
+      en: {
+        match: function (n) { return "= €" + (n * 2) + " with Skaala's match" + (n >= 100 ? " — covers at least one participant's spot" : ""); },
+        go: function (n) { return "To continue, transfer €" + n + " — bank details are shown below."; },
+        bad: "Enter an amount of at least €1."
+      }
+    }[fcLang];
+    var fcAmount = function () {
+      var n = Math.floor(Number(fcInput.value));
+      return n >= 1 ? n : 0;
+    };
+    fcInput.addEventListener("input", function () {
+      var n = fcAmount();
+      fcMatch.textContent = n ? fcText.match(n) : "";
+    });
+    fundCustom.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var n = fcAmount();
+      if (!n) { fcMatch.textContent = fcText.bad; return; }
+      fcMatch.textContent = fcText.go(n);
+      var alt = document.getElementById("donateAlt");
+      if (alt) {
+        alt.open = true;
+        alt.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
     });
   }
 });

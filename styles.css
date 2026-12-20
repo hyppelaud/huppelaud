@@ -998,6 +998,39 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   border-radius: 100px;
   white-space: nowrap;
 }
+.fund-custom { margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(var(--ink), 0.1); }
+.fund-custom-label { display: block; font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+.fund-custom-row { display: flex; gap: 10px; align-items: center; }
+.fund-input {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+  padding: 0 14px;
+  border: 2px solid rgba(var(--ink), 0.12);
+  border-radius: 100px;
+  background: var(--bg);
+}
+.fund-input:focus-within { border-color: var(--blue); }
+.fund-input input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 10px 0;
+  -moz-appearance: textfield;
+}
+.fund-input input::-webkit-outer-spin-button,
+.fund-input input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.fund-input span { font-weight: 700; color: var(--text-soft); }
+.fund-custom-match { margin: 8px 0 0; font-size: 13px; color: var(--olive-text); font-weight: 600; min-height: 0; }
+.fund-custom-match:empty { display: none; }
 .fund-panel-note { margin: 14px 0 0; font-size: 13px; color: var(--text-soft); }
 @media (prefers-reduced-motion: reduce) { .fund-panel, .fund-toggle::after { transition: none; } }
 .fund-progress {

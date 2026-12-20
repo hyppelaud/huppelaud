@@ -12,7 +12,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
-<link rel="stylesheet" href="/styles.css?v=20270119">
+<link rel="stylesheet" href="/styles.css?v=20270120">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script src="/theme.js" defer></script>
 
@@ -270,6 +270,14 @@
                   <span class="fund-amount-match" data-i18n="fund.match100">= 200 € Skaala toel</span>
                 </a>
               </div>
+              <form class="fund-custom" id="fundCustom" novalidate>
+                <label class="fund-custom-label" for="fundCustomAmount" data-i18n="fund.customLabel">Või vali ise summa</label>
+                <div class="fund-custom-row">
+                  <div class="fund-input"><input type="number" id="fundCustomAmount" min="1" step="1" inputmode="numeric"><span aria-hidden="true">€</span></div>
+                  <button type="submit" class="btn btn-primary btn-sm" data-i18n="fund.customCta">Jätka</button>
+                </div>
+                <p class="fund-custom-match" id="fundCustomMatch" aria-live="polite"></p>
+              </form>
               <p class="fund-panel-note" data-i18n="fund.panelNote">Skaala kahekordistab iga annetuse — 100 € katab seega terve noore osaluse.</p>
             </div>
           </div>
