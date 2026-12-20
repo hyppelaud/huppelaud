@@ -111,7 +111,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 .btn-olive { background: var(--olive-badge); color: #fff; }
 .btn-donate { background: var(--green-fill); color: #fff; }
 .navbar .btn-donate,
-.menu-mobile .btn-donate { background: #E6400B; }
+.menu-mobile .btn-donate { background: #F59A23; color: #24201E; }
 .btn-ghost-green {
   background: transparent;
   color: var(--green-text);
