@@ -51,7 +51,7 @@
   --glass: rgba(255, 255, 255, 0.6);
   --glass-hi: rgba(255, 255, 255, 0.7);
   --scrim: rgba(223, 235, 247, 0.82);
-  color-scheme: light dark;
+  color-scheme: light;
   --radius-lg: 28px;
   --radius-md: 20px;
   --container: 1160px;
@@ -1241,6 +1241,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 /* ---------- Dark mode (follows the OS setting) ---------- */
 @media (prefers-color-scheme: dark) {
   :root {
+    color-scheme: dark;
     --blue: #7E9DFF;
     --blue-bright: #4DA3FF;
     --bg: #0E1319;
