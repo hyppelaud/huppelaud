@@ -44,8 +44,8 @@ var TRANSLATIONS = {
     en: "Hüppelaud has been empowering Estonia's future for 10 years. In that time, nearly 1,000 young people and 100 mentors have been through the youth hackathon. Our participants have grown into engineers, entrepreneurs, scientists and many other young people who shape Estonia's future every day."
   },
   "fund.text2": {
-    et: "Pane õlg alla ja toeta 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.",
-    en: "Lend a hand and donate by 31.01.2027, because Skaala's investment fund doubles every donation made."
+    et: "Pane õlg alla ja toeta kuni 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.",
+    en: "Lend a hand and donate until 31.01.2027, because Skaala's investment fund doubles every donation made."
   },
   "fund.donate": { et: "Toeta nüüd", en: "Donate now" },
   "fund.more": { et: "Kampaaniast lähemalt", en: "More about the campaign" },
