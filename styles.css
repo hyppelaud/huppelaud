@@ -1751,3 +1751,10 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   .fund-amount-tag { font-size: 9px; padding: 3px 7px; max-width: calc(100% + 8px); white-space: nowrap; }
   .fund-cost strong { font-size: 22px; }
 }
+@media (max-width: 480px) {
+  .tier-card { padding: 18px 4px; min-width: 0; }
+  .tier-amount { font-size: 19px; white-space: nowrap; }
+  .tier-period { font-size: 10px; margin-left: 1px; }
+  .tier-cta { font-size: 12px; overflow-wrap: anywhere; }
+  .tier-badge { font-size: 10px; padding: 3px 9px; white-space: nowrap; }
+}
