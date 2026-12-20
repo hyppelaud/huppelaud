@@ -834,7 +834,6 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   padding-right: 14px;
 }
 .mentors .text-logo { white-space: nowrap; font-size: 17px; padding: 12px 26px; }
-.mentors-marquee:hover .mentors-track { animation-play-state: paused; }
 @keyframes mentors-scroll {
   to { transform: translateX(-50%); }
 }
