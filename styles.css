@@ -1765,3 +1765,10 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 }
 .site-links { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 18px 0 8px; }
 .site-links a { color: inherit; font-weight: 600; font-size: 14px; }
+
+/* Press carousel: swipe on touch, bigger dot tap targets */
+.press-carousel { touch-action: pan-y; }
+@media (hover: none) {
+  .press-dots { gap: 2px; }
+  .press-dot { box-sizing: content-box; width: 8px; height: 8px; border: 14px solid transparent; background-clip: padding-box; margin: -6px 0; }
+}

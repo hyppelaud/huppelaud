@@ -497,8 +497,28 @@ document.addEventListener("DOMContentLoaded", function () {
           pressStart();
         });
       });
-      pressCarousel.addEventListener("mouseenter", pressStop);
-      pressCarousel.addEventListener("mouseleave", pressStart);
+      var pressFine = window.matchMedia && window.matchMedia("(hover: hover)").matches;
+      if (pressFine) {
+        pressCarousel.addEventListener("mouseenter", pressStop);
+        pressCarousel.addEventListener("mouseleave", pressStart);
+      }
+      var pressX = null, pressY = null;
+      pressCarousel.addEventListener("touchstart", function (e) {
+        pressX = e.touches[0].clientX; pressY = e.touches[0].clientY;
+        pressStop();
+      }, { passive: true });
+      pressCarousel.addEventListener("touchend", function (e) {
+        if (pressX !== null) {
+          var dx = e.changedTouches[0].clientX - pressX;
+          var dy = e.changedTouches[0].clientY - pressY;
+          if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+            pressGoTo(pressIndex + (dx < 0 ? 1 : -1));
+          }
+        }
+        pressX = null;
+        pressStart();
+      }, { passive: true });
+      pressCarousel.addEventListener("touchcancel", function () { pressX = null; pressStart(); }, { passive: true });
       pressStart();
     }
   }
