@@ -68,13 +68,13 @@ def body_toeta(l):
     tiers = ''.join('<a class="page-tier" href="%s" target="_blank" rel="noopener noreferrer"><strong>%s €</strong><span>= %d € %s</span><em>%s</em></a>\n      ' % (STRIPE[a], a, int(a) * 2, per, cta) for a in ('10', '25', '100'))
     return '<p>%s</p><p>%s</p><p>%s</p>\n    <h2>%s</h2>\n    <div class="page-tiers">\n      %s</div>\n    %s\n    %s' % (t[0], t[1], t[2], h2, tiers, more, why)
 PAGES = {
- 'meist': dict(body=body_meist, img='/assets/images/hero-huppelaud-2026.jpg',
+ 'meist': dict(body=body_meist, img='/assets/images/huppelaud-droonihakaton-fpv-prillid.jpg',
    et=('Meist – Mis on Hüppelaud? | Hüppelaud noortehäkaton', 'Mis on Hüppelaud?', 'Hüppelaud on alates 2017 toimuv noorte tehnoloogia- ja ettevõtlushäkaton: 14–19-aastased, mentorid, prototüübid. Loe meie loo ja eesmärkide kohta.'),
    en=('About us – What is Hüppelaud? | Youth hackathon in Estonia', 'What is Hüppelaud?', 'Hüppelaud is Estonia\'s youth technology and entrepreneurship hackathon since 2017: 14–19-year-olds, mentors, working prototypes. Read our story and goals.')),
  'hakatonid': dict(body=body_hakatonid, img='/assets/images/lumelaud-2027-mark.png',
    et=('Häkatonid – Hüppelaud ja Lumelaud 2017–2027', 'Häkatonid', 'Hüppelaua ja Lumelaua häkatonid 2017–2027: kuupäevad, asukohad ja järgmine Talvine Hüppelaud 25.–27. veebruaril 2027 Estonian Business Schoolis.'),
    en=('Hackathons – Hüppelaud and Lumelaud 2017–2027', 'Hackathons', 'Hüppelaud and Lumelaud hackathons 2017–2027: dates, locations and the next Winter Hüppelaud on 25–27 February 2027 at Estonian Business School.')),
- 'osale': dict(body=body_osale, img='/assets/images/hero-huppelaud-2026-2.jpg',
+ 'osale': dict(body=body_osale, img='/assets/images/huppelaud-noortehakaton-meeskonnatoo-sulearvutid.jpg',
    et=('Osale Hüppelaual – noorte tehnoloogia- ja ettevõtlushäkaton', 'Osale Hüppelaual', 'Kuidas osaleda Hüppelaual? 14–19-aastastele noortele, varasem kogemus pole vajalik. Järgmine häkaton: Talvine Hüppelaud 25.–27.02.2027.'),
    en=('Take part in Hüppelaud – youth technology & entrepreneurship hackathon', 'Take part in Hüppelaud', 'How to take part in Hüppelaud? For 14–19-year-olds, no previous experience needed. Next hackathon: Winter Hüppelaud, 25–27 February 2027.')),
  'toeta': dict(body=body_toeta, img='/assets/images/fundraiser-card.jpg',
