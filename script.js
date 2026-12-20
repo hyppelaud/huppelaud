@@ -292,7 +292,7 @@ var TRANSLATIONS = {
     en: "We're open to discussing both direct support and partnership opportunities, so we can keep running inspiring annual events for hundreds of young people."
   },
   "partners.cta": { et: "Võta ühendust", en: "Get in touch" },
-  "partners.mentorsLabel": { et: "Meie mentorid on pärit", en: "Our mentors come from" },
+  "partners.mentorsLabel": { et: "Meie mentorid on töötanud ja õppinud", en: "Our mentors have worked and studied at" },
   "partners.label2026": { et: "Partnerid 2026", en: "2026 Partners" },
   "partners.labelPast": { et: "Senised partnerid ja toetajad", en: "Past partners and supporters" },
 
