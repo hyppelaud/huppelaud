@@ -83,6 +83,7 @@ var TRANSLATIONS = {
   "events.showMore": { et: "Näita rohkem üritusi", en: "Show more events" },
   "events.showLess": { et: "Näita vähem", en: "Show less" },
 
+  "events.lumelaud2027.title": { et: "Talvine Hüppelaud 2027", en: "Winter Hüppelaud 2027" },
   "events.lumelaud2027.badge": { et: "Järgmine Hüppelaud", en: "Next Hüppelaud" },
   "events.lumelaud2027.alt": { et: "Lumelaud talvine hoosloome", en: "Lumelaud winter hackathon" },
   "events.lumelaud2027.meta": { et: "25.–27. veebruar  ✳  Tallinn", en: "25–27 February  ✳  Tallinn" },
