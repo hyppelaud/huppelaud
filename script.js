@@ -3,6 +3,36 @@
 // after changing text here or markup in index.html, run
 //   python3 tools/build_i18n.py
 var TRANSLATIONS = {
+  "fr.customAria": { et: "Sinu summa eurodes", en: "Your amount in euros" },
+  "fr.groupAria": { et: "Vali annetuse summa", en: "Choose a donation amount" },
+  "fr.barAria": { et: "Kogutud annetused eesmärgist", en: "Donations raised towards the goal" },
+  "fr.photoAlt": { et: "Hüppelaua noor Microsofti häkatonil", en: "A Hüppelaud participant at the Microsoft hackathon" },
+  "fr.storyHref": { et: "/microsoft-hakaton-2026/", en: "/en/microsoft-hakaton-2026/" },
+  "fr.label": { et: "Hüppelaud 10", en: "Hüppelaud 10" },
+  "fr.title": { et: "Aita järgmisel noorel teha oma suur hüpe.", en: "Help the next young person take their big leap." },
+  "fr.match": { et: "Kuni 31. jaanuarini kahekordistab Skaala iga sinu annetuse.", en: "Until 31 January, Skaala doubles every donation you make." },
+  "fr.other": { et: "Muu", en: "Other" },
+  "fr.bankSummary": { et: "Eelistad pangaülekannet?", en: "Prefer a bank transfer?" },
+  "fr.bankName": { et: "Saaja", en: "Recipient" },
+  "fr.bankRef": { et: "Selgitus", en: "Reference" },
+  "fr.bankTax": { et: "Tulumaksusoodustuse saamiseks asenda [isikukood] enda omaga.", en: "To claim the tax deduction, replace [isikukood] with your Estonian personal ID code." },
+  "fr.goal": { et: "eesmärk 25 000 €", en: "goal €25,000" },
+  "fr.fact1": { et: "aastat", en: "years" },
+  "fr.fact2n": { et: "Pea 1000", en: "Nearly 1,000" },
+  "fr.fact2": { et: "noort", en: "young people" },
+  "fr.fact3": { et: "mentorit", en: "mentors" },
+  "fr.story1Title": { et: "Hüppelaualt Microsofti häkatonile", en: "From Hüppelaud to the Microsoft hackathon" },
+  "fr.story1Text": { et: "Viis meie noort käisid Microsofti globaalsel häkatonil ja tõid koju kaks auhinda.", en: "Five of our young people joined Microsoft’s global hackathon and came home with two awards." },
+  "fr.read": { et: "Loe lugu →", en: "Read the story →" },
+  "fr.quote": { et: "„Hüppelaud oli koht, kus ma sain aru põhimõttest „You can just do things“. See on siiani olnud minu jaoks üks kõige väärtuslikumaid teadmisi ja kogemusi.“", en: "“Hüppelaud is where I understood the principle ‘You can just do things’. It is still one of the most valuable lessons and experiences I have had.”" },
+  "fr.quoteBy": { et: "Hüppelaua osaleja, 2017", en: "Hüppelaud participant, 2017" },
+  "fr.coversTitle": { et: "Mida sinu annetus katab?", en: "What does your donation cover?" },
+  "fr.c1": { et: "Töötoad", en: "Workshops" },
+  "fr.c2": { et: "Materjalid ja töövahendid", en: "Materials and tools" },
+  "fr.c3": { et: "Ruumid", en: "Venue" },
+  "fr.c4": { et: "Mentorite kaasamine", en: "Bringing in mentors" },
+  "fr.c5": { et: "Noorte osalemise võimaldamine", en: "Making it possible for young people to take part" },
+  "fr.sticky": { et: "Toeta Hüppelauda →", en: "Support Hüppelaud →" },
   "hero.alt": { et: "Hüppelaua noortehäkatoni osalejad töötamas oma tehnoloogiaprojektide kallal", en: "Hüppelaud hackathon participants working on their technology projects" },
   "footer.l1": { et: "Meist", en: "About us" },
   "footer.l1h": { et: "/meist/", en: "/en/meist/" },
@@ -37,33 +67,7 @@ var TRANSLATIONS = {
   "nav.openMenu": { et: "Ava menüü", en: "Open menu" },
   "nav.events": { et: "Häkatonid", en: "Hackathons" },
   "hero.donateUntil": { et: "Toeta kuni 31. jaanuarini", en: "Donate until 31 January" },
-  "fund.imgAlt": { et: "Hüppelaua osaleja Microsofti häkatonil", en: "A Hüppelaud participant at the Microsoft hackathon" },
-  "fund.costText": { et: "maksab ühe noore osalemine Hüppelaual", en: "is the cost of one participant's spot at Hüppelaud" },
-  "fund.match25": { et: "= 50 € Skaala toel", en: "= €50 with Skaala's match" },
-  "fund.match50": { et: "= 100 € Skaala toel", en: "= €100 with Skaala's match" },
-  "fund.match100": { et: "= 200 € Skaala toel", en: "= €200 with Skaala's match" },
-  "fund.fullTag": { et: "Ühe noore osalemine", en: "One participant" },
-  "fund.panelNote": { et: "Skaala kahekordistab iga annetuse — 100 € katab seega terve noore osaluse.", en: "Skaala doubles every donation — so €100 covers a whole participant's spot." },
-  "fund.customLabel": { et: "Või vali ise summa", en: "Or choose your own amount" },
-  "fund.customCta": { et: "Jätka", en: "Continue" },
-  "fund.storyHref": { et: "/microsoft-hakaton-2026/", en: "/en/microsoft-hakaton-2026/" },
-  "fund.story": { et: "Loe, kuidas meie noored Microsofti häkatonil puhta töö tegid", en: "Read how our young people nailed it at the Microsoft hackathon" },
-  "fund.badge": { et: "Talvekampaania kuni 31.01.2027", en: "Winter campaign until 31.01.2027" },
-  "fund.title": { et: "Aita järgmisel noorel teha oma suure hüppe", en: "Help the next young person take their big leap" },
-  "fund.text": {
-    et: "Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud pea 1000 noort ja 100 mentorit. Meie osalejatest on välja kasvanud insenerid, ettevõtjad, teadlased kui ka paljud teised Eesti tulevikku igapäevaselt vormivad noored.",
-    en: "Hüppelaud has been empowering Estonia's future for 10 years. In that time, nearly 1,000 young people and 100 mentors have been through the youth hackathon. Our participants have grown into engineers, entrepreneurs, scientists and many other young people who shape Estonia's future every day."
-  },
-  "fund.text2": {
-    et: "Pane õlg alla ja toeta kuni 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.",
-    en: "Lend a hand and donate until 31.01.2027, because Skaala's investment fund doubles every donation made."
-  },
-  "fund.donate": { et: "Toeta nüüd", en: "Donate now" },
-  "fund.more": { et: "Meist lähemalt", en: "More about us" },
   "fund.donateHref": { et: "#toeta", en: "#toeta" },
-  "fund.amountHref": { et: "#donate", en: "#donate" },
-  "fund.moreHref": { et: "#team", en: "#team" },
-  "fund.goal": { et: "eesmärk", en: "goal" },
   "events.title": { et: "Häkatonid", en: "Hackathons" },
   "nav.team": { et: "Meist", en: "About us" },
   "nav.support": { et: "Toeta meid", en: "Support us" },
@@ -600,90 +604,5 @@ document.addEventListener("DOMContentLoaded", function () {
     } else if (galleryModal && galleryModal.classList.contains("open") && e.key === "Escape") {
       closeGalleryModal();
     }
-  });
-  var fundRaised = document.getElementById("fundRaised");
-  if (fundRaised) {
-    var fLang = document.documentElement.lang === "en" ? "en" : "et";
-    var fund = {
-      et: { donor1: "inimene on juba toetanud", donorN: "inimest on juba toetanud", day1: "päev", dayN: "päeva", hr1: "tund", hrN: "tundi", tail: "kahekordistuseni", left: "jäänud", over: "Kampaania on lõppenud", locale: "et-EE" },
-      en: { donor1: "person has already donated", donorN: "people have already donated", day1: "day", dayN: "days", hr1: "hour", hrN: "hours", tail: "until the match ends", left: "left", over: "The campaign has ended", locale: "en-GB" }
-    }[fLang];
-    var FUND_GOAL = 25000;
-    fetch("https://huppelaud-fundraiser-stats.h-ppelaud.workers.dev/stats")
-      .then(function (r) { return r.json(); })
-      .then(function (stats) {
-        var eur = Math.round((stats.totalCents || 0) / 100);
-        fundRaised.textContent = eur.toLocaleString(fund.locale) + " €";
-        document.getElementById("fundFill").style.width = Math.min(100, Math.round(eur / FUND_GOAL * 100)) + "%";
-        document.getElementById("fundDonors").textContent = eur >= 200 ? stats.donorCount + " " + (stats.donorCount === 1 ? fund.donor1 : fund.donorN) : "";
-      })
-      .catch(function () {
-        document.getElementById("fundProgress").classList.add("fund-progress--no-stats");
-      });
-    var fundDeadline = new Date("2027-01-31T23:59:59+02:00");
-    var fundCountdown = document.getElementById("fundCountdown");
-    var tickFund = function () {
-      var diff = fundDeadline.getTime() - Date.now();
-      if (diff <= 0) { fundCountdown.textContent = fund.over; var st = document.getElementById("fundSticker"); if (st) st.hidden = true; return; }
-      var hours = Math.floor(diff / 3600000);
-      var d = Math.floor(hours / 24), h = hours % 24;
-      var stNum = document.getElementById("fundStickerNum"), stLbl = document.getElementById("fundStickerLabel");
-      if (stNum) { stNum.textContent = d; stLbl.textContent = (d === 1 ? fund.day1 : fund.dayN) + " " + fund.left; }
-      fundCountdown.innerHTML = '<strong>' + d + '</strong> ' + (d === 1 ? fund.day1 : fund.dayN) +
-        ' <strong>' + h + '</strong> ' + (h === 1 ? fund.hr1 : fund.hrN) + ' ' + fund.tail;
-    };
-    tickFund();
-    setInterval(tickFund, 60000);
-  }
-  var fundToggle = document.getElementById("fundToggle");
-  var fundPanel = document.getElementById("fundPanel");
-  if (fundToggle && fundPanel) {
-    fundToggle.addEventListener("click", function () {
-      var open = fundPanel.classList.toggle("open");
-      fundToggle.setAttribute("aria-expanded", open ? "true" : "false");
-    });
-  }
-  var fundCustom = document.getElementById("fundCustom");
-  if (fundCustom) {
-    var fcLang = document.documentElement.lang === "en" ? "en" : "et";
-    var fcInput = document.getElementById("fundCustomAmount");
-    var fcMatch = document.getElementById("fundCustomMatch");
-    var fcText = {
-      et: {
-        match: function (n) { return "= " + (n * 2) + " € Skaala toel" + (n >= 100 ? " — katab vähemalt ühe noore osaluse" : ""); },
-        go: function (n) { return "Jätkamiseks tee ülekanne " + n + " € — pangaandmed leiad allpool."; },
-        bad: "Minimaalne summa on 5 €."
-      },
-      en: {
-        match: function (n) { return "= €" + (n * 2) + " with Skaala's match" + (n >= 100 ? " — covers at least one participant's spot" : ""); },
-        go: function (n) { return "To continue, transfer €" + n + " — bank details are shown below."; },
-        bad: "The minimum amount is €5."
-      }
-    }[fcLang];
-    var fcAmount = function () {
-      var n = Math.floor(Number(fcInput.value));
-      return n >= 5 ? n : 0;
-    };
-    fcInput.addEventListener("input", function () {
-      var n = fcAmount();
-      fcMatch.textContent = n ? fcText.match(n) : "";
-    });
-    fundCustom.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var n = fcAmount();
-      if (!n) { fcMatch.textContent = fcText.bad; return; }
-      fcMatch.textContent = fcText.go(n);
-      var alt = document.getElementById("donateAlt");
-      if (alt) {
-        alt.open = true;
-        alt.scrollIntoView({ behavior: "smooth", block: "center" });
-      }
-    });
-  }
-  document.querySelectorAll('a[href="#toeta"]').forEach(function (a) {
-    a.addEventListener("click", function () {
-      var p = document.getElementById("fundPanel"), t = document.getElementById("fundToggle");
-      if (p && t && !p.classList.contains("open")) { p.classList.add("open"); t.setAttribute("aria-expanded", "true"); }
-    });
   });
 });

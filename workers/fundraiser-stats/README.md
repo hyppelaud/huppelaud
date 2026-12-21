@@ -40,3 +40,15 @@ curl -X POST https://<worker-url>/admin/add \
   -H "Content-Type: application/json" \
   -d '{"donorCount": 1, "amountEur": 50}'
 ```
+
+## Campaign setup (fundraiser.js, /10)
+
+1. Stripe: create a Payment Link with "Customers choose what to pay" (EUR) and
+   paste it into `chooseAmountLink` in `/fundraiser.js`. It serves custom
+   amounts; until then those show bank transfer details.
+2. Stripe: on every one-time donation link, set "After payment" to redirect to
+   `https://huppelaud.eu/10/aitah/?session_id={CHECKOUT_SESSION_ID}`.
+3. Redeploy this worker (`npx wrangler deploy`) to add `GET /confirmed`.
+4. Stripe: enable Apple Pay / Google Pay under Settings, Payment methods.
+
+Campaign tags reach Stripe as `utm_*` and `client_reference_id`.

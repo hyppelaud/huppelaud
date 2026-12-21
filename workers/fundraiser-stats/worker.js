@@ -9,6 +9,7 @@
 const ALLOWED_ORIGIN = "https://huppelaud.eu";
 const STATS_KEY = "stats";
 const SEEN_EVENT_PREFIX = "evt:";
+const SESSION_PREFIX = "cs:";
 
 function corsHeaders() {
   return {
@@ -71,6 +72,14 @@ export default {
       return new Response(JSON.stringify(stats), { headers: corsHeaders() });
     }
 
+    // Used by /10/aitah/ to confirm a payment before counting a conversion.
+    // Returns amount and currency only; no donor data is stored.
+    if (url.pathname === "/confirmed" && request.method === "GET") {
+      const id = url.searchParams.get("session_id") || "";
+      const raw = id.startsWith("cs_") ? await env.FUNDRAISER_KV.get(SESSION_PREFIX + id) : null;
+      return new Response(raw || "{}", { status: raw ? 200 : 404, headers: corsHeaders() });
+    }
+
     if (url.pathname === "/webhook" && request.method === "POST") {
       const rawBody = await request.text();
       const sigHeader = request.headers.get("stripe-signature");
@@ -96,6 +105,11 @@ export default {
             stats.donorCount += 1;
             stats.totalCents += session.amount_total || 0;
             await env.FUNDRAISER_KV.put(STATS_KEY, JSON.stringify(stats));
+            await env.FUNDRAISER_KV.put(
+              SESSION_PREFIX + session.id,
+              JSON.stringify({ amount: (session.amount_total || 0) / 100, currency: (session.currency || "eur").toUpperCase() }),
+              { expirationTtl: 60 * 60 * 24 * 7 }
+            );
             // Keep the dedupe marker for 30 days — plenty longer than Stripe's retry window.
             await env.FUNDRAISER_KV.put(seenKey, "1", {
               expirationTtl: 60 * 60 * 24 * 30,
