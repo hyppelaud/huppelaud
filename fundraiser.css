@@ -115,3 +115,15 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
   .fr-cta { min-height: 48px; }
 }
 @media (max-width: 899px) { body.fr-form-visible .theme-toggle, body.fr-has-sticky .theme-toggle { display: none; } }
+
+/* Intro text from the old card: below the form on phones, under the headline on desktop. */
+.fr-about { min-width: 0; color: #24201E; }
+.fr .fr-about p { margin: 0 0 10px; font-size: 15px; line-height: 1.55; }
+.fr .fr-about p:last-child { margin: 0; font-weight: 700; }
+@media (min-width: 900px) {
+  .fr-hero { grid-template-areas: "intro form" "about form"; grid-template-rows: auto 1fr; }
+  .fr-intro { grid-area: intro; align-self: end; }
+  .fr-form { grid-area: form; align-self: center; }
+  .fr-about { grid-area: about; align-self: start; margin-top: 18px; max-width: 520px; }
+  .fr .fr-about p { font-size: 16px; }
+}

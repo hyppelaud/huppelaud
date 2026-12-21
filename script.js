@@ -3,6 +3,8 @@
 // after changing text here or markup in index.html, run
 //   python3 tools/build_i18n.py
 var TRANSLATIONS = {
+  "fr.about1": { et: "Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud pea 1000 noort ja 100 mentorit. Meie osalejatest on välja kasvanud insenerid, ettevõtjad, teadlased kui ka paljud teised Eesti tulevikku igapäevaselt vormivad noored.", en: "Hüppelaud has been empowering Estonia's future for 10 years. In that time, nearly 1,000 young people and 100 mentors have been through the youth hackathon. Our participants have grown into engineers, entrepreneurs, scientists and many other young people who shape Estonia's future every day." },
+  "fr.about2": { et: "Pane õlg alla ja toeta kuni 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.", en: "Lend a hand and donate until 31.01.2027, because Skaala's investment fund doubles every donation made." },
   "fr.customAria": { et: "Sinu summa eurodes", en: "Your amount in euros" },
   "fr.groupAria": { et: "Vali toetuse summa", en: "Choose a donation amount" },
   "fr.barAria": { et: "Kogutud toetused eesmärgist", en: "Donations raised towards the goal" },
