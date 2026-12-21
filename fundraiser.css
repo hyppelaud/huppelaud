@@ -131,3 +131,11 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
 .fr-quote--2 cite { opacity: 0.75; }
 @media (min-width: 700px) { .fr-covers { grid-column: 1 / -1; } }
 .fr-quotes { display: grid; gap: 14px; align-content: start; }
+.fr-results { display: grid; gap: 8px; }
+.fr-facts--green li { background: var(--green-bg); }
+.fr-facts--green strong { color: var(--green-text); }
+.fr-facts--green span { padding: 0 6px; line-height: 1.3; }
+.fr-facts--one { grid-template-columns: minmax(0, 1fr); }
+.fr .fr-source { margin: 0 0 8px; font-size: 12px; color: var(--text-soft); }
+@media (min-width: 700px) { .fr-results { grid-column: 1 / -1; } }
+@media (max-width: 480px) { .fr-facts--green strong { font-size: clamp(20px, 6.4vw, 28px); } .fr-facts--green span { font-size: 12px; } }
