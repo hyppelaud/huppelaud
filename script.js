@@ -16,7 +16,7 @@ var TRANSLATIONS = {
   "fr.bankName": { et: "Saaja", en: "Recipient" },
   "fr.bankRef": { et: "Selgitus", en: "Reference" },
   "fr.bankTax": { et: "Tulumaksusoodustuse saamiseks asenda [isikukood] enda omaga.", en: "To claim the tax deduction, replace [isikukood] with your Estonian personal ID code." },
-  "fr.goal": { et: "eesmärk 25 000 €", en: "goal €25,000" },
+  "fr.goal": { et: "eesmärk 12 500 €", en: "goal €12,500" },
   "fr.fact1": { et: "aastat", en: "years" },
   "fr.fact2n": { et: "Pea 1000", en: "Nearly 1,000" },
   "fr.fact2": { et: "noort", en: "young people" },

@@ -1,7 +1,7 @@
 // Fundraiser used on the homepage (#toeta) and on /10. Loaded after analytics.js.
 (function () {
   var CONFIG = {
-    goal: 25000,
+    goal: 12500,
     // Skaala 1:1 match. cap: set in euros only if the agreement has one.
     match: { deadline: "2027-01-31T23:59:59+02:00", deadlineDay: "2027-01-31", cap: null },
     costPerParticipant: 200,
