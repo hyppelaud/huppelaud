@@ -3,6 +3,7 @@
 // after changing text here or markup in index.html, run
 //   python3 tools/build_i18n.py
 var TRANSLATIONS = {
+  "fr.pioneer": { et: "Eesti noortehäkatonide teerajaja", en: "Estonia's youth hackathon pioneer" },
   "fr.quote2": { et: "„Avastasin, et tegelikult tehnoloogia polegi üldse nii jube ja keeruline ning see hakkas mulle isegi huvi pakkuma. Kui Hüppelaual poleks käinud, poleks sellist muutust minu suhtumises tulnud. Peale seda hakkasin kooli kõrvalt tööle persoonibrändi turundamises ja tegin näiteks oma esimese veebilehe.“", en: "“I discovered that technology is actually not scary or complicated at all, and it even started to interest me. If I hadn’t been to Hüppelaud, that change in my attitude wouldn’t have happened. After that I started working alongside school on personal brand marketing and, for example, built my first website.”" },
   "fr.quote2By": { et: "Hüppelaua osaleja, 2024", en: "Hüppelaud participant, 2024" },
   "fr.about1": { et: "Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud pea 1000 noort ja 100 mentorit. Meie osalejatest on välja kasvanud insenerid, ettevõtjad, teadlased kui ka paljud teised Eesti tulevikku igapäevaselt vormivad noored.", en: "Hüppelaud has been empowering Estonia's future for 10 years. In that time, nearly 1,000 young people and 100 mentors have been through the youth hackathon. Our participants have grown into engineers, entrepreneurs, scientists and many other young people who shape Estonia's future every day." },
