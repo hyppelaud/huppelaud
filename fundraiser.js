@@ -13,7 +13,7 @@
     },
     // Stripe Payment Link with "Customers choose what to pay". It serves every
     // amount without its own link (custom amounts). Empty = bank transfer only.
-    chooseAmountLink: "",
+    chooseAmountLink: "https://donate.stripe.com/cNi00j2yX6vweX8djw7Zu07",
     statsUrl: "https://huppelaud-fundraiser-stats.h-ppelaud.workers.dev/stats"
   };
 
