@@ -49,7 +49,7 @@ var TRANSLATIONS = {
   "fund.storyHref": { et: "/microsoft-hakaton-2026/", en: "/en/microsoft-hakaton-2026/" },
   "fund.story": { et: "Loe, kuidas meie noored Microsofti häkatonil puhta töö tegid", en: "Read how our young people nailed it at the Microsoft hackathon" },
   "fund.badge": { et: "Talvekampaania kuni 31.01.2027", en: "Winter campaign until 31.01.2027" },
-  "fund.title": { et: "Aita järgmisel noorel teha oma suur hüpe", en: "Help the next young person take their big leap" },
+  "fund.title": { et: "Aita järgmisel noorel teha oma suure hüppe", en: "Help the next young person take their big leap" },
   "fund.text": {
     et: "Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud pea 1000 noort ja 100 mentorit. Meie osalejatest on välja kasvanud insenerid, ettevõtjad, teadlased kui ka paljud teised Eesti tulevikku igapäevaselt vormivad noored.",
     en: "Hüppelaud has been empowering Estonia's future for 10 years. In that time, nearly 1,000 young people and 100 mentors have been through the youth hackathon. Our participants have grown into engineers, entrepreneurs, scientists and many other young people who shape Estonia's future every day."
