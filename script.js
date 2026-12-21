@@ -93,7 +93,7 @@ var TRANSLATIONS = {
   },
   "hero.discord": { et: "Liitu Hüppelaua Discordiga", en: "Join the Hüppelaud Discord" },
 
-  "intro.item1.highlight": { et: "Neli päeva", en: "Four days" },
+  "intro.item1.highlight": { et: "Kolm päeva", en: "Three days" },
   "intro.item1.rest": { et: "oma toote ehitamiseks", en: "to build your own product" },
   "intro.item2.rest": { et: "Anname vajalikud", en: "Supported by the" },
   "intro.item2.highlight": { et: "tööriistad ja ekspertteadmised", en: "tools and expertise you need" },
