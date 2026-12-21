@@ -228,3 +228,7 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
 @media (min-width: 900px) { .fr-sticker { top: -26px; right: 22px; width: 148px; height: 148px; } .fr-sticker-text { font-size: 21px; } .fr-sticker-text b { font-size: 48px; } }
 @media (prefers-reduced-motion: reduce) { .fr-sticker { animation: none; } }
 @media (max-width: 899px) { .fr-confetti.c3, .fr-confetti.c5 { display: none; } }
+.fr-sticker-text { display: grid; gap: 0; line-height: 1; } .fr-sticker-text b { font-size: 36px; } @media (min-width: 900px) { .fr-sticker-text b { font-size: 60px; } }
+.fr-sticker-text { font-size: 10px; } .fr-sticker-text b { font-size: 31px; }
+@media (min-width: 900px) { .fr-sticker-text { font-size: 17px; } .fr-sticker-text b { font-size: 52px; } .fr-sticker { top: -34px; } }
+@media (max-width: 899px) { .fr-confetti.c2, .fr-confetti.c4 { display: none; } }
