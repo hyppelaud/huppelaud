@@ -213,3 +213,18 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
 .fr-mission-photos figure:nth-child(3) img { object-position: 50% 35%; }
 .fr-mission-photos figcaption { font-size: 14px; font-weight: 600; color: var(--text-soft); text-align: center; }
 @media (min-width: 700px) { .fr-mission-photos figure { flex: none; } }
+.fr-hero { position: relative; }
+.fr-sticker { position: absolute; top: -60px; right: 14px; width: 84px; height: 84px; display: grid; place-items: center; transform: rotate(12deg); z-index: 3; filter: drop-shadow(0 6px 10px rgba(0,0,0,.18)); pointer-events: none; animation: fr-sticker-wiggle 4s ease-in-out infinite; }
+.fr-sticker-burst { position: absolute; inset: 0; width: 100%; height: 100%; }
+.fr-sticker-text { position: relative; text-align: center; font: 400 12px/1.05 "Obviously", sans-serif; font-variation-settings: "wght" 850, "wdth" 100; color: #1E3A9E; }
+.fr-sticker-text b { display: block; font-weight: 400; font-size: 27px; line-height: 0.95; }
+.fr-confetti { position: absolute; width: 9px; height: 9px; border-radius: 2px; }
+.fr-confetti.c1 { top: -4px; left: 6px; background: #E8421F; transform: rotate(25deg); }
+.fr-confetti.c2 { top: 14px; right: -4px; background: #3A5FDB; border-radius: 50%; }
+.fr-confetti.c3 { bottom: 6px; left: -4px; background: #fff; transform: rotate(-20deg); }
+.fr-confetti.c4 { bottom: -6px; right: 18px; background: #E8421F; border-radius: 50%; width: 7px; height: 7px; }
+.fr-confetti.c5 { top: 40px; left: -6px; background: #3A5FDB; transform: rotate(40deg); width: 7px; height: 12px; }
+@keyframes fr-sticker-wiggle { 0%, 100% { transform: rotate(12deg); } 50% { transform: rotate(6deg) scale(1.05); } }
+@media (min-width: 900px) { .fr-sticker { top: -26px; right: 22px; width: 148px; height: 148px; } .fr-sticker-text { font-size: 21px; } .fr-sticker-text b { font-size: 48px; } }
+@media (prefers-reduced-motion: reduce) { .fr-sticker { animation: none; } }
+@media (max-width: 899px) { .fr-confetti.c3, .fr-confetti.c5 { display: none; } }

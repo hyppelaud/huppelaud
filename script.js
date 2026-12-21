@@ -52,6 +52,8 @@ var TRANSLATIONS = {
   "fr.photoAlt": { et: "Hüppelaua noor Microsofti häkatonil", en: "A Hüppelaud participant at the Microsoft hackathon" },
   "fr.storyHref": { et: "/microsoft-hakaton-2026/", en: "/en/microsoft-hakaton-2026/" },
   "fr.label": { et: "Hüppelaud 10", en: "Hüppelaud 10" },
+  "fr.sticker1": { et: "10.", en: "10th" },
+  "fr.sticker2": { et: "juubel!", en: "anniversary!" },
   "fr.title": { et: "Aita järgmisel noorel teha oma suur hüpe.", en: "Help the next young person take their big leap." },
   "fr.match": { et: "Kuni 31. jaanuarini kahekordistab Skaala iga sinu toetuse.", en: "Until 31 January, Skaala doubles every donation you make." },
   "fr.other": { et: "Muu", en: "Other" },
