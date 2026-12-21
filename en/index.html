@@ -13,8 +13,8 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
-<link rel="stylesheet" href="/styles.css?v=20270189">
-<link rel="stylesheet" href="/fundraiser.css?v=20270189">
+<link rel="stylesheet" href="/styles.css?v=20270192">
+<link rel="stylesheet" href="/fundraiser.css?v=20270192">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script src="/theme.js" defer></script>
 
@@ -57,13 +57,13 @@
     <div class="nav-pill">
       <a href="/en/hakatonid/" data-i18n-href="footer.l2h" data-i18n="nav.events">Hackathons</a>
       <a href="/en/meist/" data-i18n-href="footer.l1h" data-i18n="nav.team">About us</a>
+      <a href="/en/osale/" data-i18n-href="footer.l3h" data-i18n="nav.cta">Join</a>
       <a href="/en/toeta/" data-i18n-href="footer.l4h" data-i18n="nav.support">Support us</a>
       <a class="lang-select" href="/" data-i18n-href="nav.langHref" hreflang="et" data-i18n-hreflang="nav.langCode" lang="et" data-i18n-lang="nav.langCode" data-i18n="nav.langSwitch">Eesti keeles</a>
     </div>
 
     <div class="nav-ctas">
       <a href="#toeta" class="btn btn-donate nav-donate" data-i18n="nav.donate">Donate</a>
-      <a href="/en/osale/" data-i18n-href="footer.l3h" class="btn btn-primary nav-cta" data-i18n="nav.cta">Join</a>
     </div>
 
     <button class="hamburger" type="button" data-i18n-aria="nav.openMenu" aria-label="Open menu" aria-expanded="false">
@@ -77,8 +77,8 @@
     <a href="/en/meist/" data-i18n-href="footer.l1h" data-i18n="nav.team">About us</a>
     <a href="/en/toeta/" data-i18n-href="footer.l4h" data-i18n="nav.support">Support us</a>
     <a class="lang-select" href="/" data-i18n-href="nav.langHref" hreflang="et" data-i18n-hreflang="nav.langCode" lang="et" data-i18n-lang="nav.langCode" data-i18n="nav.langSwitch">Eesti keeles</a>
+    <a href="/en/osale/" data-i18n-href="footer.l3h" data-i18n="nav.cta">Join</a>
     <a href="#toeta" class="btn btn-donate" data-i18n="nav.donate">Donate</a>
-    <a href="/en/osale/" data-i18n-href="footer.l3h" class="btn btn-primary" data-i18n="nav.cta">Join</a>
     <div class="footer-social menu-mobile-social">
       <a href="https://www.instagram.com/huppelaud/" class="footer-social-link" target="_blank" rel="noopener noreferrer" data-i18n-aria="footer.instagramAria" aria-label="Instagram">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" fill="currentColor" stroke="none"/></svg>
@@ -115,7 +115,7 @@
       </div>
       <div class="fr-about">
         <p data-i18n="fr.about1">Hüppelaud has been empowering Estonia's future for 10 years. In that time, 700+ young people and 100 mentors have been through the youth hackathon. Our participants have grown into engineers, entrepreneurs, scientists and many other young people who shape Estonia's future every day.</p>
-        <p data-i18n="fr.about2">Help the next young person take part in Hüppelaud and take their big leap! Donate until 31.01.2027, because Skaala's investment fund doubles every donation made.</p>
+        <p data-i18n="fr.about2">Help the next young person take part in Hüppelaud and take their big leap! Donate until 31.01.2027.</p>
       </div>
       </div>
       <form class="fr-form" id="frForm" novalidate>
@@ -149,16 +149,16 @@
           </div>
         </details>
       </form>
+      <div class="fr-progress" id="frProgress">
+        <div class="fr-stats">
+          <div class="fr-numbers"><strong id="frRaised">— €</strong><span data-i18n="fr.goal">goal €30,000 (doubling included)</span></div>
+          <div class="fr-bar" id="frBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Donations raised towards the goal" data-i18n-aria="fr.barAria"><div id="frFill"></div></div>
+        </div>
+        <p class="fr-meta"><span id="frPercent" class="fr-stats"></span><span id="frDays"></span><span id="frDonors" class="fr-stats"></span></p>
+        <p class="fr-funded" id="frFunded" hidden></p>
+      </div>
     </div>
 
-    <div class="fr-progress" id="frProgress">
-      <div class="fr-stats">
-        <div class="fr-numbers"><strong id="frRaised">— €</strong><span data-i18n="fr.goal">goal €12,500 (€25,000 with Skaala)</span></div>
-        <div class="fr-bar" id="frBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Donations raised towards the goal" data-i18n-aria="fr.barAria"><div id="frFill"></div></div>
-      </div>
-      <p class="fr-meta"><span id="frPercent" class="fr-stats"></span><span id="frDays"></span><span id="frDonors" class="fr-stats"></span></p>
-      <p class="fr-funded" id="frFunded" hidden></p>
-    </div>
 
     <div class="fr-proof">
       <h3 class="fr-pioneer" data-i18n="fr.pioneer">Estonia's youth hackathon pioneer</h3>
@@ -167,18 +167,6 @@
         <li><strong data-i18n="fr.fact2n">700+</strong><span data-i18n="fr.fact2">young people took part</span></li>
         <li><strong>100</strong><span data-i18n="fr.fact3">mentors involved</span></li>
       </ul>
-      <div class="fr-results">
-        <ul class="fr-facts fr-facts--green">
-          <li><strong>34%</strong><span data-i18n="support.stat1">have founded their own company since Hüppelaud</span></li>
-          <li><strong>55%</strong><span data-i18n="support.stat2">work or have worked in a technical role</span></li>
-          <li><strong>65%</strong><span data-i18n="support.stat3">go on to study IT, STEM, or business</span></li>
-        </ul>
-        <p class="fr-source" data-i18n="support.statSource">Source: Hüppelaud alumni survey</p>
-        <ul class="fr-facts fr-facts--green fr-facts--one">
-          <li><strong>45%</strong><span data-i18n="support.statGirls">of participants are girls</span></li>
-        </ul>
-        <p class="fr-source" data-i18n="support.statGirlsSource">Source: Hüppelaud 2026</p>
-      </div>
       <a class="fr-story" href="/en/microsoft-hakaton-2026/" data-i18n-href="fr.storyHref">
         <img src="/assets/images/fundraiser-card.jpg" alt="A Hüppelaud participant at the Microsoft hackathon" data-i18n-alt="fr.photoAlt" loading="lazy" width="800" height="1000">
         <div>
@@ -193,13 +181,21 @@
         <cite data-i18n="fr.quoteBy">Hüppelaud participant, 2017</cite>
       </blockquote>
       <blockquote class="fr-quote fr-quote--2">
-        <p data-i18n="fr.quote2">“I discovered that technology is actually not scary or complicated at all, and it even started to interest me. If I hadn’t been to Hüppelaud, that change in my attitude wouldn’t have happened. After that I started working alongside school on personal brand marketing and, for example, built my first website.”</p>
+        <p data-i18n="fr.quote2">“I discovered that technology is actually not scary or complicated at all, and it even started to interest me. […] After that I started working alongside school on personal brand marketing and, for example, built my first website.”</p>
         <cite data-i18n="fr.quote2By">Hüppelaud participant, 2024</cite>
       </blockquote>
       <blockquote class="fr-quote fr-quote--3">
         <p data-i18n="fr.quote3">“I had thought about taking part for a long time, but I didn’t think I would be a suitable participant for Hüppelaud, because I don’t do coding or anything like it in my free time. […] In the end we had a working version that my team and I could present to the public. The idea got quite positive feedback from visitors and also worked nicely during the presentation.”</p>
         <cite><strong>Laura Kalmus</strong><span data-i18n="fr.quote3Role">Hüppelaud 2026 participant, Children’s Rights Ambassador of the Estonian Union for Child Welfare</span></cite>
       </blockquote>
+      </div>
+      <div class="fr-results">
+        <ul class="fr-facts fr-facts--green">
+          <li><strong>34%</strong><span data-i18n="support.stat1">have founded their own company since Hüppelaud</span></li>
+          <li><strong>55%</strong><span data-i18n="support.stat2">work or have worked in a technical role</span></li>
+          <li><strong>65%</strong><span data-i18n="support.stat3">go on to study IT, STEM, or business</span></li>
+        </ul>
+        <p class="fr-source" data-i18n="support.statSource">Source: Hüppelaud alumni survey</p>
       </div>
       <div class="pj-section" id="projektid" data-track-section="projects">
         <div class="pj-wrap">
@@ -301,6 +297,12 @@
       </div>
         </div>
       </div>
+      <div class="fr-results fr-results--one">
+        <ul class="fr-facts fr-facts--green fr-facts--one">
+          <li><strong>45%</strong><span data-i18n="support.statGirls">of participants are girls</span></li>
+        </ul>
+        <p class="fr-source" data-i18n="support.statGirlsSource">Source: Hüppelaud 2026</p>
+      </div>
       <div class="fr-covers">
         <h3 data-i18n="fr.coversTitle">Thanks to you, a young person can…</h3>
         <ul>
@@ -394,7 +396,7 @@
         <div class="press-card-body">
           <p class="press-source">Hüppelaud <span class="press-date" data-i18n="press.date7">28 September 2026</span></p>
           <h3 class="press-headline" data-i18n="press.headline7">Hüppelaud youth won two awards at Microsoft's global hackathon</h3>
-          <p class="press-desc" data-i18n="press.desc7">Five Hüppelaud 2026 participants joined Microsoft Global Hackathon 2026 at MDCE — and took home two awards.</p>
+          <p class="press-desc" data-i18n="press.desc7">Five Hüppelaud 2026 participants joined Microsoft Global Hackathon 2026 at MDCE, and took home two awards.</p>
           <a class="press-link" href="/microsoft-hakaton-2026/" data-i18n="press.cta" data-outlet="Hüppelaud">Read the story →</a>
         </div>
       </div>
@@ -414,10 +416,10 @@
           <img src="/assets/images/press-huppelaud-vabamu.jpg" data-i18n-alt="press.photoAlt1" alt="Hüppelaud 2026 participants in the Study Bites story">
         </div>
         <div class="press-card-body">
-          <p class="press-source">Study Bites — Vabamu</p>
+          <p class="press-source">Study Bites, Vabamu</p>
           <h3 class="press-headline" data-i18n="press.headline1">The tenth Hüppelaud brought together future unicorns</h3>
           <p class="press-desc" data-i18n="press.desc1">Read what Vabamu wrote about Hüppelaud 2026.</p>
-          <a class="press-link" href="https://nova.vabamu.ee/study-bites/huppelaud-2026/" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Study Bites — Vabamu">Read the story →</a>
+          <a class="press-link" href="https://nova.vabamu.ee/study-bites/huppelaud-2026/" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Study Bites, Vabamu">Read the story →</a>
         </div>
       </div>
       <div class="press-card">
@@ -436,10 +438,10 @@
           <img src="/assets/images/press-huppelaud-pm-haridus.jpg" data-i18n-alt="press.photoAlt3" alt="Hüppelaud 2022 participants at the Proto discovery centre">
         </div>
         <div class="press-card-body">
-          <p class="press-source">Haridusportaal — Postimees</p>
+          <p class="press-source">Haridusportaal, Postimees</p>
           <h3 class="press-headline" data-i18n="press.headline3">Noorte Vabamu invites 14–19-year-olds to the Hüppelaud summer school</h3>
           <p class="press-desc" data-i18n="press.desc3">Read what Postimees' Haridusportaal wrote about the 2022 Hüppelaud summer school.</p>
-          <a class="press-link" href="https://haridus.postimees.ee/7556819/noorte-vabamu-kutsub-14-19-aastaseid-noori-huppelaua-suvekooli" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Haridusportaal — Postimees">Read the story →</a>
+          <a class="press-link" href="https://haridus.postimees.ee/7556819/noorte-vabamu-kutsub-14-19-aastaseid-noori-huppelaua-suvekooli" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Haridusportaal, Postimees">Read the story →</a>
         </div>
       </div>
       <div class="press-card">
@@ -458,10 +460,10 @@
           <img src="/assets/images/press-huppelaud-geenius.jpg" data-i18n-alt="press.photoAlt5" alt="Hüppelaud 2018 participants in Telliskivi">
         </div>
         <div class="press-card-body">
-          <p class="press-source">Geenius — Delfi</p>
+          <p class="press-source">Geenius, Delfi</p>
           <h3 class="press-headline" data-i18n="press.headline5">A week-long summer school for young inventors, Hüppelaud, begins in Telliskivi Creative City</h3>
           <p class="press-desc" data-i18n="press.desc5">Read what Geenius wrote about the 2018 Hüppelaud summer school.</p>
-          <a class="press-link" href="https://geenius.delfi.ee/artikkel/120522867/telliskivi-loomelinnakus-algab-nadalane-noorte-leiutajate-suvekool-huppelaud" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Geenius — Delfi">Read the story →</a>
+          <a class="press-link" href="https://geenius.delfi.ee/artikkel/120522867/telliskivi-loomelinnakus-algab-nadalane-noorte-leiutajate-suvekool-huppelaud" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Geenius, Delfi">Read the story →</a>
         </div>
       </div>
       <div class="press-dots">
@@ -482,15 +484,12 @@
 
     <div class="event-list">
 
-      <article class="event-card event-card--featured event-card--winter" style="--card-bg:#99CCFF; --card-title:#2F5ADE;">
+      <article class="event-card event-card--upcoming" style="--card-bg:#DFEBF7; --card-title:#2F5ADE;">
         <div class="event-photo">
           <img src="/assets/images/lumelaud-2027-mark.png" data-i18n-alt="events.lumelaud2027.alt" alt="Lumelaud winter hackathon" class="event-photo-brand">
         </div>
         <div class="event-info">
-          <div class="event-tags">
-            <span class="badge badge-blue" data-i18n="events.lumelaud2027.badge">Next Hüppelaud</span>
-            <span class="edition-tag" data-i18n="events.lumelaud2027.tag">Registration opens soon</span>
-          </div>
+          <p class="event-upcoming"><span data-i18n="events.lumelaud2027.badge">Next Hüppelaud</span><span data-i18n="events.lumelaud2027.tag">Registration opens soon</span></p>
           <h3 data-i18n="events.lumelaud2027.title">Winter Hüppelaud 2027</h3>
           <p class="event-meta" data-i18n="events.lumelaud2027.meta">25–27 February  ✳  Estonian Business School</p>
           <p class="event-desc" data-i18n="events.lumelaud2027.desc">The next Hüppelaud takes place 25–27 February 2027 in Tallinn. Three days of brainstorming, teamwork and prototyping for young people who want to try out their first idea.</p>
@@ -502,7 +501,7 @@
           <img src="/assets/images/huppelaud-2026-noortehakaton-sepikoja-tallinn.jpg" data-i18n-alt="events.huppelaud2026.alt" alt="Hüppelaud 2026 participants">
         </div>
         <div class="event-info">
-          <h3>Hüppelaud 2026 <span class="edition-tag">Edition 10</span></h3>
+          <h3>Hüppelaud 2026 <span class="edition-tag">#10</span></h3>
           <p class="event-meta" data-i18n="events.huppelaud2026.meta">22–25 July  ✳  Sepikoja galerii, Tallinn</p>
           <p class="event-desc" data-i18n="events.huppelaud2026.desc">Now in its 10th year, Hüppelaud brought together nearly 60 14–19 year-olds at Sepikoja galerii in Tallinn from July 22–25, who formed 14 teams over four days and built their first working prototypes from ideas. Throughout the week, 13 mentors from industry and academia shared their experience, geneticist Lili Milani spoke as a guest speaker, and the group visited Wise's office.</p>
           <button type="button" class="btn btn-ghost-blue btn-sm" id="openGallery2026" data-i18n="events.viewPhotos">View photos</button>
@@ -525,9 +524,9 @@
           <img src="/assets/images/huppelaud-2025-noortehakaton-kuressaare.jpg" data-i18n-alt="events.huppelaud2025.alt" alt="Hüppelaud 2025 participants">
         </div>
         <div class="event-info">
-          <h3>Hüppelaud 2025 <span class="edition-tag">Edition 9</span></h3>
+          <h3>Hüppelaud 2025 <span class="edition-tag">#9</span></h3>
           <p class="event-meta" data-i18n="events.huppelaud2025.meta">3–8 August  ✳  Kuressaare Ametikool</p>
-          <p class="event-desc" data-i18n="events.huppelaud2025.desc">In Kuressaare, 13 teams turned 53 ideas into working prototypes — from a fire extinguisher that puts out fire with fire (Fyreball) to a solution for detecting underwater cable damage (CUV). Over the week, 15 mentors and guest speakers from Bolt, Modash, and Lightyear shared their experience, and participants rated the summer school a record 9.3 out of 10.</p>
+          <p class="event-desc" data-i18n="events.huppelaud2025.desc">In Kuressaare, 13 teams turned 53 ideas into working prototypes, from a fire extinguisher that puts out fire with fire (Fyreball) to a solution for detecting underwater cable damage (CUV). Over the week, 15 mentors and guest speakers from Bolt, Modash, and Lightyear shared their experience, and participants rated the summer school a record 9.3 out of 10.</p>
         </div>
       </article>
 
@@ -539,7 +538,7 @@
           <div class="event-info">
             <h3>Lumelaud 2025 ❄️</h3>
             <p class="event-meta" data-i18n="events.lumelaud2025.meta">26–28 February  ✳  Vabamu</p>
-            <p class="event-desc" data-i18n="events.lumelaud2025.desc">Vabamu hosted the three-day Lumelaud winter school, joined by guests from Finland's FinEst Future. Participants toured Ampler Bike's production plant and tried a VR workshop, before five teams demoed their finished products — the city-improvement map Citymaxxing, food-expiry tracker Rimi App Extension, virtual outfit try-on Style Snap, teen time-management tool Zzzchedule, and gentle wake-up mask LUMEA.</p>
+            <p class="event-desc" data-i18n="events.lumelaud2025.desc">Vabamu hosted the three-day Lumelaud winter school, joined by guests from Finland's FinEst Future. Participants toured Ampler Bike's production plant and tried a VR workshop, before five teams demoed their finished products, the city-improvement map Citymaxxing, food-expiry tracker Rimi App Extension, virtual outfit try-on Style Snap, teen time-management tool Zzzchedule, and gentle wake-up mask LUMEA.</p>
           </div>
         </article>
 
@@ -548,9 +547,9 @@
             <img src="/assets/images/huppelaud-2024-noortehakaton-viljandi.jpg" data-i18n-alt="events.huppelaud2024.alt" alt="Hüppelaud 2024 participants">
           </div>
           <div class="event-info">
-            <h3>Hüppelaud 2024 <span class="edition-tag">Edition 8</span></h3>
+            <h3>Hüppelaud 2024 <span class="edition-tag">#8</span></h3>
             <p class="event-meta" data-i18n="events.huppelaud2024.meta">5–9 August  ✳  Viljandi Kutseõppekeskus</p>
-            <p class="event-desc" data-i18n="events.huppelaud2024.desc">At Viljandi Vocational Training Centre, participants spent the week building — at computers, sewing machines, and lathes — and visited Clevon's autonomous delivery-robot factory and went hiking at Ennuksemäe. Every team finished their product for the final demos, where a surprise guest, Bolt founder Markus Villig, shared how he launched the company as a student with a €5,000 loan from his parents.</p>
+            <p class="event-desc" data-i18n="events.huppelaud2024.desc">At Viljandi Vocational Training Centre, participants spent the week building, at computers, sewing machines, and lathes, and visited Clevon's autonomous delivery-robot factory and went hiking at Ennuksemäe. Every team finished their product for the final demos, where a surprise guest, Bolt founder Markus Villig, shared how he launched the company as a student with a €5,000 loan from his parents.</p>
           </div>
         </article>
 
@@ -559,16 +558,16 @@
             <img src="/assets/images/huppelaud-2023-noortehakaton-johvi.jpg" data-i18n-alt="events.huppelaud2023.alt" alt="Hüppelaud 2023 participants">
           </div>
           <div class="event-info">
-            <h3>Hüppelaud 2023 <span class="edition-tag">Edition 7</span></h3>
+            <h3>Hüppelaud 2023 <span class="edition-tag">#7</span></h3>
             <p class="event-meta" data-i18n="events.huppelaud2023.meta">30 July – 4 August  ✳  kood/Jõhvi</p>
-            <p class="event-desc" data-i18n="events.huppelaud2023.desc">The 7th edition of Hüppelaud took place at kood/Jõhvi in partnership with Enter Bootcamp, bringing together over 80 young people. The week mixed serious product-building with field trips — a visit to the Jõhvi infantry battalion and a hike up Ahermäe — plus talks on startup funding with investor Kärt Siilats and on turning a science project into a billion-dollar business with Carmen Kivisild.</p>
+            <p class="event-desc" data-i18n="events.huppelaud2023.desc">The 7th edition of Hüppelaud took place at kood/Jõhvi in partnership with Enter Bootcamp, bringing together over 80 young people. The week mixed serious product-building with field trips, a visit to the Jõhvi infantry battalion and a hike up Ahermäe, plus talks on startup funding with investor Kärt Siilats and on turning a science project into a billion-dollar business with Carmen Kivisild.</p>
           </div>
         </article>
 
         <div class="event-list-archive">
           <article class="event-card event-card--compact" style="--card-bg:#D8DCE2; --card-title:#5A6672;">
             <div class="event-info">
-              <h3>Hüppelaud 2022 <span class="edition-tag">Edition 6</span></h3>
+              <h3>Hüppelaud 2022 <span class="edition-tag">#6</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2022.meta">PROTO Invention Factory, Tallinn</p>
               <p class="event-desc" data-i18n="events.huppelaud2022.desc">The 6th Hüppelaud took place at PROTO Invention Factory, bringing together 28 ideas that turned into 9 teams. The week included a factory tour at Comodule to see Tuul Ride's e-scooter production, a creativity workshop at Vivistop to finish physical products, and personal inspiration talks from Liis Narusk and Björn Koop.</p>
             </div>
@@ -576,38 +575,38 @@
 
           <article class="event-card event-card--compact" style="--card-bg:#F0F0F0; --card-title:#6B6B6B;">
             <div class="event-info">
-              <h3>Hüppelaud 2021 <span class="edition-tag">Edition 5</span></h3>
+              <h3>Hüppelaud 2021 <span class="edition-tag">#5</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2021.meta">Online</p>
-              <p class="event-desc" data-i18n="events.huppelaud2021.desc">Held entirely online, Hüppelaud 2021 saw witty, world-improving products come together in just four days. Day two brought talks on no-code tools, staying safe in the world of crypto, and anthropological methods for user research — some teams even pivoted mid-week. Mentors gave their talks from airports, mountains, and boat trips.</p>
+              <p class="event-desc" data-i18n="events.huppelaud2021.desc">Held entirely online, Hüppelaud 2021 saw witty, world-improving products come together in just four days. Day two brought talks on no-code tools, staying safe in the world of crypto, and anthropological methods for user research, some teams even pivoted mid-week. Mentors gave their talks from airports, mountains, and boat trips.</p>
             </div>
           </article>
 
           <article class="event-card event-card--compact" style="--card-bg:rgba(214,184,74,0.18); --card-title:#A8842A;">
             <div class="event-info">
-              <h3>Hüppelaud 2020 <span class="edition-tag">Edition 4</span></h3>
+              <h3>Hüppelaud 2020 <span class="edition-tag">#4</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2020.meta">Online</p>
-              <p class="event-desc" data-i18n="events.huppelaud2020.desc">The 4th Hüppelaud took place in 2020, held entirely online for the first time — everyone met remotely, but with the same energy and ambition as always.</p>
+              <p class="event-desc" data-i18n="events.huppelaud2020.desc">The 4th Hüppelaud took place in 2020, held entirely online for the first time, everyone met remotely, but with the same energy and ambition as always.</p>
             </div>
           </article>
 
           <article class="event-card event-card--compact" style="--card-bg:rgba(60,60,60,0.08); --card-title:#3A3A3A;">
             <div class="event-info">
-              <h3>Hüppelaud 2019 <span class="edition-tag">Edition 3</span></h3>
+              <h3>Hüppelaud 2019 <span class="edition-tag">#3</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2019.meta">Tehnopol, Tallinn</p>
-              <p class="event-desc" data-i18n="events.huppelaud2019.desc">Held at Tehnopol, Hüppelaud 2019 featured workshops on pitching, data analysis, AI, and blockchain with experts like Sten Tamkivi, Liis Lepik, and Rene Trisberg. By the third evening, teams already had working products like the geometry app Math 3D and the student-company platform Huub, while team SpacierX explored how to launch a rocket into orbit — the day wrapped up with an unexpected sporting twist: a cricket match at the Tallinn hippodrome.</p>
+              <p class="event-desc" data-i18n="events.huppelaud2019.desc">Held at Tehnopol, Hüppelaud 2019 featured workshops on pitching, data analysis, AI, and blockchain with experts like Sten Tamkivi, Liis Lepik, and Rene Trisberg. By the third evening, teams already had working products like the geometry app Math 3D and the student-company platform Huub, while team SpacierX explored how to launch a rocket into orbit, the day wrapped up with an unexpected sporting twist: a cricket match at the Tallinn hippodrome.</p>
             </div>
           </article>
 
           <article class="event-card event-card--compact" style="--card-bg:rgba(79,197,138,0.15); --card-title:#4FC58A;">
             <div class="event-info">
-              <h3>Hüppelaud 2018 <span class="edition-tag">Edition 2</span></h3>
+              <h3>Hüppelaud 2018 <span class="edition-tag">#2</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2018.meta">Lift99, Tallinn</p>
             </div>
           </article>
 
           <article class="event-card event-card--compact" style="--card-bg:rgba(108,33,209,0.10); --card-title:#6C21D1;">
             <div class="event-info">
-              <h3>Hüppelaud 2017 <span class="edition-tag">Edition 1</span></h3>
+              <h3>Hüppelaud 2017 <span class="edition-tag">#1</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2017.meta">Spark Makerlab, Tartu</p>
             </div>
           </article>
@@ -661,7 +660,7 @@
       <div class="support-donate" id="donate" data-track-section="donate">
         <h3 data-i18n="support.donateHeading">Together, let's grow Estonia's next generation of inventors and doers</h3>
 
-        <p class="donate-tax-note"><span class="tax-note-icon" aria-hidden="true">✓</span><span data-i18n="support.taxNote">Your donation is tax-deductible — you can claim it back on your income tax return.</span></p>
+        <p class="donate-tax-note"><span class="tax-note-icon" aria-hidden="true"></span><span data-i18n="support.taxNote">Your donation is tax-deductible, you can claim it back on your income tax return.</span></p>
 
         <div class="donate-tiers">
           <a class="tier-card" href="https://donate.stripe.com/cNi7sLb5tf2216i1AO7Zu03" target="_blank" rel="noopener noreferrer">
@@ -778,7 +777,7 @@
     <article class="team-card">
       <header class="team-card-head">
         <h2 class="section-title" data-i18n="team.title">Let's connect</h2>
-        <p class="team-intro" data-i18n="team.intro">Hüppelaud is the work of many hands — here I introduce myself, Hüppelaud's head organizer, whose own life was changed by this summer school and who now passes that same experience on to the next generation.</p>
+        <p class="team-intro" data-i18n="team.intro">Hüppelaud is the work of many hands, here I introduce myself, Hüppelaud's head organizer, whose own life was changed by this summer school and who now passes that same experience on to the next generation.</p>
       </header>
       <div class="team-person">
         <img class="team-avatar" src="/assets/images/team-mihkel-annus.jpg" alt="Mihkel Annus">
@@ -899,7 +898,7 @@
 <!-- Cloudflare lets browsers cache CSS/JS for 4 hours: bump ?v= whenever
      styles.css, analytics.js or script.js change, then run tools/build_i18n.py. -->
 <script src="/analytics.js?v=20261025"></script>
-<script src="/script.js?v=20270189"></script>
-<script src="/fundraiser.js?v=20270189"></script>
+<script src="/script.js?v=20270192"></script>
+<script src="/fundraiser.js?v=20270192"></script>
 </body>
 </html>

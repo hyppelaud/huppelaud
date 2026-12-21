@@ -26,6 +26,8 @@ L = {
         about="Meist", cookies="Küpsiste seaded",
         thanks_title="Aitäh!", thanks="Aitäh, et aitad järgmisel noorel teha oma suure sammu edasi. Küsimuste korral kirjuta tere@huppelaud.eu.",
         back="Tagasi Hüppelaua lehele",
+        social_title="Püsi meiega ühenduses", social_lead="Jälgi meid, et näha, mida Hüppelaual ehitatakse ja kuidas sinu toetus noorteni jõuab.",
+        ig_btn="Näita Instagrami postitusi", ig_note="Eelvaate laadimisel ühendub sinu brauser Instagramiga.", ig_title="Hüppelaua Instagrami postitused",
     ),
     "en": dict(
         base="/en", home="/en/", other="/10/", other_name="Eesti keeles", other_code="et",
@@ -42,6 +44,8 @@ L = {
         about="About us", cookies="Cookie settings",
         thanks_title="Thank you!", thanks="Thank you for helping the next young person take a step forward. Questions: tere@huppelaud.eu.",
         back="Back to Hüppelaud",
+        social_title="Stay in touch", social_lead="Follow us to see what is being built at Hüppelaud and how your support reaches young people.",
+        ig_btn="Show Instagram posts", ig_note="Loading the preview connects your browser to Instagram.", ig_title="Hüppelaud on Instagram",
     ),
 }
 
@@ -58,6 +62,13 @@ STYLE = """<style>
   .c-foot a, .c-foot button { display: inline-block; min-height: 44px; padding: 12px 10px; border: 0; background: none; color: inherit; font: 600 13px "Open Sauce Sans", sans-serif; text-decoration: underline; cursor: pointer; }
   .c-thanks { max-width: 560px; margin: 0 auto; padding: 60px 20px; text-align: center; }
   .c-thanks h1 { margin-bottom: 18px; }
+  .c-social { max-width: 560px; margin: 0 auto; padding: 0 20px 60px; text-align: center; }
+  .c-social h2 { margin-bottom: 10px; }
+  .c-social-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px 0 22px; }
+  .c-social-links a { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 22px; border-radius: 100px; background: var(--blue-fill); color: #fff; font-weight: 700; text-decoration: none; }
+  .c-ig { border-radius: var(--radius-md); background: var(--hero-bg); padding: 24px 18px; }
+  .c-ig small { display: block; margin-top: 10px; font-size: 13px; color: var(--text-soft); }
+  .c-ig iframe { display: block; width: 100%; height: 470px; border: 0; border-radius: 14px; background: #fff; }
   @media (max-width: 899px) { .theme-toggle { display: none; } }
   html[data-theme="dark"] .c-head img { filter: brightness(1.6); }
 </style>"""
@@ -129,10 +140,16 @@ def main():
         (out / "index.html").write_text(
             page(lang, "10/", t["title"], block, extra + sticky, '<script src="/fundraiser.js?v=VERSION"></script>'),
             encoding="utf-8")
-        thanks = f'  <section class="c-thanks">\n    <h1>{t["thanks_title"]}</h1>\n    <p>{t["thanks"]}</p>\n    <p><a class="btn btn-primary" href="{t["home"]}">{t["back"]}</a></p>\n  </section>\n'
+        ig_svg = re.search(r'<a href="https://www\.instagram\.com/huppelaud/"[^>]*>\s*(<svg.*?</svg>)', src, re.S).group(1)
+        fb_svg = re.search(r'<a href="https://www\.facebook\.com/huppelaud/"[^>]*>\s*(<svg.*?</svg>)', src, re.S).group(1)
+        social = (f'  <section class="c-social">\n    <h2>{t["social_title"]}</h2>\n    <p>{t["social_lead"]}</p>\n'
+                  f'    <div class="c-social-links">\n      <a href="https://www.instagram.com/huppelaud/" target="_blank" rel="noopener noreferrer">{ig_svg} @huppelaud</a>\n'
+                  f'      <a href="https://www.facebook.com/huppelaud/" target="_blank" rel="noopener noreferrer">{fb_svg} Facebook</a>\n    </div>\n'
+                  f'    <div class="c-ig" id="igPreview" data-title="{t["ig_title"]}">\n      <button type="button" class="btn btn-primary" id="igLoad">{t["ig_btn"]}</button>\n      <small>{t["ig_note"]}</small>\n    </div>\n  </section>\n')
+        thanks = f'  <section class="c-thanks">\n    <h1>{t["thanks_title"]}</h1>\n    <p>{t["thanks"]}</p>\n    <p><a class="btn btn-primary" href="{t["home"]}">{t["back"]}</a></p>\n  </section>\n' + social
         (out / "aitah" / "index.html").write_text(
             page(lang, "10/aitah/", t["thanks_title"] + " | Hüppelaud", thanks,
-                 scripts='<script src="/thanks.js?v=VERSION"></script>', robots="noindex"),
+                 scripts='<script src="/thanks.js?v=VERSION"></script><script src="/social-feed.js?v=VERSION"></script>', robots="noindex"),
             encoding="utf-8")
         print("wrote", out.relative_to(ROOT))
 

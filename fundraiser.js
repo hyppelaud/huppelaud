@@ -1,7 +1,9 @@
 // Fundraiser used on the homepage (#toeta) and on /10. Loaded after analytics.js.
 (function () {
   var CONFIG = {
-    goal: 12500,
+    // Goal is the TOTAL including Skaala's match; baseline = 2026 donations + Skaala match carried into this campaign.
+    goal: 30000,
+    baseline: 2000,
     // Skaala 1:1 match. cap: set in euros only if the agreement has one.
     match: { deadline: "2027-01-31T23:59:59+02:00", deadlineDay: "2027-01-31", cap: null },
     costPerParticipant: 200,
@@ -30,7 +32,7 @@
 
   var T = {
     et: {
-      sum: function (n) { return money(n) + " sinult + " + money(n) + " Skaalalt"; },
+      sum: function (n) { return money(n) + " sinult + " + money(n) + " juurde"; },
       total: function (n) { return "Kokku " + money(n); },
       solo: function (n) { return "Sinu toetus " + money(n); },
       note: function (n, total) {
@@ -50,11 +52,11 @@
       days: function (d) { return d === 0 ? "Viimane päev" : d + (d === 1 ? " päev jäänud" : " päeva jäänud"); },
       pct: function (p) { return p + "% eesmärgist"; },
       donors: function (n) { return n + (n === 1 ? " toetaja" : " toetajat"); },
-      funded: function (n) { return "Koos Skaala toega katab see juba " + n + " noore osaluse."; },
+      funded: function (n) { return "Kogutud summa katab juba " + n + " noore osaluse."; },
       over: "Kampaania on lõppenud"
     },
     en: {
-      sum: function (n) { return money(n) + " from you + " + money(n) + " from Skaala"; },
+      sum: function (n) { return money(n) + " from you + " + money(n) + " on top"; },
       total: function (n) { return money(n) + " in total"; },
       solo: function (n) { return "Your donation " + money(n); },
       note: function (n, total) {
@@ -74,7 +76,7 @@
       days: function (d) { return d === 0 ? "Last day" : d + (d === 1 ? " day left" : " days left"); },
       pct: function (p) { return p + "% of the goal"; },
       donors: function (n) { return n + (n === 1 ? " donor" : " donors"); },
-      funded: function (n) { return "With Skaala’s match this already covers " + n + " young people."; },
+      funded: function (n) { return "The total so far already covers " + n + " young people’s participation."; },
       over: "The campaign has ended"
     }
   }[lang];
@@ -219,15 +221,16 @@
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (s) {
       var eur = Math.round((s.totalCents || 0) / 100);
-      var pct = eur / CONFIG.goal * 100;
-      $("frRaised").textContent = money(eur);
+      var matched = CONFIG.match.cap ? Math.min(eur, CONFIG.match.cap) : eur;
+      var total = CONFIG.baseline + eur + matched;
+      var pct = total / CONFIG.goal * 100;
+      $("frRaised").textContent = money(total);
       $("frPercent").textContent = T.pct(pct > 0 && pct < 1 ? "<1" : Math.floor(pct));
       $("frBar").setAttribute("aria-valuenow", String(Math.min(100, Math.round(pct))));
       $("frFill").style.width = Math.min(100, pct) + "%";
       // Donor count stays hidden until the total is a couple of hundred euros.
       $("frDonors").textContent = eur >= 200 ? T.donors(s.donorCount) : "";
-      var matched = CONFIG.match.cap ? Math.min(eur, CONFIG.match.cap) : eur;
-      var people = Math.floor((eur + matched) / CONFIG.costPerParticipant);
+      var people = Math.floor(total / CONFIG.costPerParticipant);
       if (people >= 1) { $("frFunded").textContent = T.funded(people); $("frFunded").hidden = false; }
     })
     .catch(function () { $("frProgress").classList.add("fr-progress--no-stats"); });

@@ -15,8 +15,8 @@
 <meta property="og:description" content="Aita järgmisel noorel teha oma suur hüpe. Kuni 31. jaanuarini kahekordistab Skaala iga sinu toetuse.">
 <meta property="og:image" content="https://huppelaud.eu/assets/images/huppelaud-noortehakaton-fpv-prillid-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/styles.css?v=20270189">
-<link rel="stylesheet" href="/fundraiser.css?v=20270189">
+<link rel="stylesheet" href="/styles.css?v=20270192">
+<link rel="stylesheet" href="/fundraiser.css?v=20270192">
 <style>
   .c-head { display: flex; align-items: center; justify-content: space-between; max-width: var(--container); margin: 0 auto; padding: 4px 16px; }
   .c-head a { display: flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 600; }
@@ -30,6 +30,13 @@
   .c-foot a, .c-foot button { display: inline-block; min-height: 44px; padding: 12px 10px; border: 0; background: none; color: inherit; font: 600 13px "Open Sauce Sans", sans-serif; text-decoration: underline; cursor: pointer; }
   .c-thanks { max-width: 560px; margin: 0 auto; padding: 60px 20px; text-align: center; }
   .c-thanks h1 { margin-bottom: 18px; }
+  .c-social { max-width: 560px; margin: 0 auto; padding: 0 20px 60px; text-align: center; }
+  .c-social h2 { margin-bottom: 10px; }
+  .c-social-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px 0 22px; }
+  .c-social-links a { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 22px; border-radius: 100px; background: var(--blue-fill); color: #fff; font-weight: 700; text-decoration: none; }
+  .c-ig { border-radius: var(--radius-md); background: var(--hero-bg); padding: 24px 18px; }
+  .c-ig small { display: block; margin-top: 10px; font-size: 13px; color: var(--text-soft); }
+  .c-ig iframe { display: block; width: 100%; height: 470px; border: 0; border-radius: 14px; background: #fff; }
   @media (max-width: 899px) { .theme-toggle { display: none; } }
   html[data-theme="dark"] .c-head img { filter: brightness(1.6); }
 </style>
@@ -59,7 +66,7 @@
       </div>
       <div class="fr-about">
         <p data-i18n="fr.about1">Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud 700+ noort ja 100 mentorit. Meie osalejatest on välja kasvanud insenerid, ettevõtjad, teadlased kui ka paljud teised Eesti tulevikku igapäevaselt vormivad noored.</p>
-        <p data-i18n="fr.about2">Aita järgmisel noorel osaleda Hüppelaual ning teha oma suure hüppe! Toeta kuni 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.</p>
+        <p data-i18n="fr.about2">Aita järgmisel noorel osaleda Hüppelaual ning teha oma suure hüppe! Toeta kuni 31.01.2027.</p>
       </div>
       </div>
       <form class="fr-form" id="frForm" novalidate>
@@ -93,16 +100,16 @@
           </div>
         </details>
       </form>
+      <div class="fr-progress" id="frProgress">
+        <div class="fr-stats">
+          <div class="fr-numbers"><strong id="frRaised">— €</strong><span data-i18n="fr.goal">eesmärk 30 000 € (kahekordistamine arvestatud)</span></div>
+          <div class="fr-bar" id="frBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Kogutud toetused eesmärgist" data-i18n-aria="fr.barAria"><div id="frFill"></div></div>
+        </div>
+        <p class="fr-meta"><span id="frPercent" class="fr-stats"></span><span id="frDays"></span><span id="frDonors" class="fr-stats"></span></p>
+        <p class="fr-funded" id="frFunded" hidden></p>
+      </div>
     </div>
 
-    <div class="fr-progress" id="frProgress">
-      <div class="fr-stats">
-        <div class="fr-numbers"><strong id="frRaised">— €</strong><span data-i18n="fr.goal">eesmärk 12 500 € (koos Skaalaga 25 000 €)</span></div>
-        <div class="fr-bar" id="frBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Kogutud toetused eesmärgist" data-i18n-aria="fr.barAria"><div id="frFill"></div></div>
-      </div>
-      <p class="fr-meta"><span id="frPercent" class="fr-stats"></span><span id="frDays"></span><span id="frDonors" class="fr-stats"></span></p>
-      <p class="fr-funded" id="frFunded" hidden></p>
-    </div>
 
     <div class="fr-proof">
       <h3 class="fr-pioneer" data-i18n="fr.pioneer">Eesti noortehäkatonide teerajaja</h3>
@@ -111,18 +118,6 @@
         <li><strong data-i18n="fr.fact2n">700+</strong><span data-i18n="fr.fact2">noort osalenud</span></li>
         <li><strong>100</strong><span data-i18n="fr.fact3">mentorit kaasatud</span></li>
       </ul>
-      <div class="fr-results">
-        <ul class="fr-facts fr-facts--green">
-          <li><strong>34%</strong><span data-i18n="support.stat1">on Hüppelaua järel asutanud oma ettevõtte</span></li>
-          <li><strong>55%</strong><span data-i18n="support.stat2">töötab või on töötanud tehnilisel ametikohal</span></li>
-          <li><strong>65%</strong><span data-i18n="support.stat3">jätkab õpinguid IT, STEM-i või ärinduse erialal</span></li>
-        </ul>
-        <p class="fr-source" data-i18n="support.statSource">Allikas: Hüppelaua vilistlasuuring</p>
-        <ul class="fr-facts fr-facts--green fr-facts--one">
-          <li><strong>45%</strong><span data-i18n="support.statGirls">osalejatest on tüdrukud</span></li>
-        </ul>
-        <p class="fr-source" data-i18n="support.statGirlsSource">Allikas: Hüppelaud 2026</p>
-      </div>
       <a class="fr-story" href="/microsoft-hakaton-2026/" data-i18n-href="fr.storyHref">
         <img src="/assets/images/fundraiser-card.jpg" alt="Hüppelaua noor Microsofti häkatonil" data-i18n-alt="fr.photoAlt" loading="lazy" width="800" height="1000">
         <div>
@@ -137,13 +132,21 @@
         <cite data-i18n="fr.quoteBy">Hüppelaua osaleja, 2017</cite>
       </blockquote>
       <blockquote class="fr-quote fr-quote--2">
-        <p data-i18n="fr.quote2">„Avastasin, et tegelikult tehnoloogia polegi üldse nii jube ja keeruline ning see hakkas mulle isegi huvi pakkuma. Kui Hüppelaual poleks käinud, poleks sellist muutust minu suhtumises tulnud. Peale seda hakkasin kooli kõrvalt tööle persoonibrändi turundamises ja tegin näiteks oma esimese veebilehe.“</p>
+        <p data-i18n="fr.quote2">„Avastasin, et tegelikult tehnoloogia polegi üldse nii jube ja keeruline ning see hakkas mulle isegi huvi pakkuma. […] Peale seda hakkasin kooli kõrvalt tööle persoonibrändi turundamises ja tegin näiteks oma esimese veebilehe.“</p>
         <cite data-i18n="fr.quote2By">Hüppelaua osaleja, 2024</cite>
       </blockquote>
       <blockquote class="fr-quote fr-quote--3">
         <p data-i18n="fr.quote3">„Olin pikalt osalemise peale mõelnud, kuid ei arvanud, et oleksin Hüppelauale sobilik osaleja, sest ei tegele vabal ajal kodeerimise ega muu säärasega. […] Lõpuks oligi valminud töötav eksemplar, mida saime meeskonnaga rahvale esitleda. Idee sai külastajatelt üpris positiivset tagasisidet ning töötas kenasti ka esitluse ajal.“</p>
         <cite><strong>Laura Kalmus</strong><span data-i18n="fr.quote3Role">Hüppelaud 2026 osaleja, Lastekaitse Liidu lapse õiguste saadik</span></cite>
       </blockquote>
+      </div>
+      <div class="fr-results">
+        <ul class="fr-facts fr-facts--green">
+          <li><strong>34%</strong><span data-i18n="support.stat1">on Hüppelaua järel asutanud oma ettevõtte</span></li>
+          <li><strong>55%</strong><span data-i18n="support.stat2">töötab või on töötanud tehnilisel ametikohal</span></li>
+          <li><strong>65%</strong><span data-i18n="support.stat3">jätkab õpinguid IT, STEM-i või ärinduse erialal</span></li>
+        </ul>
+        <p class="fr-source" data-i18n="support.statSource">Allikas: Hüppelaua vilistlasuuring</p>
       </div>
       <div class="pj-section" id="projektid" data-track-section="projects">
         <div class="pj-wrap">
@@ -245,6 +248,12 @@
       </div>
         </div>
       </div>
+      <div class="fr-results fr-results--one">
+        <ul class="fr-facts fr-facts--green fr-facts--one">
+          <li><strong>45%</strong><span data-i18n="support.statGirls">osalejatest on tüdrukud</span></li>
+        </ul>
+        <p class="fr-source" data-i18n="support.statGirlsSource">Allikas: Hüppelaud 2026</p>
+      </div>
       <div class="fr-covers">
         <h3 data-i18n="fr.coversTitle">Tänu sinule saab noor…</h3>
         <ul>
@@ -284,7 +293,7 @@
   </div>
 </div>
 
-<script src="/analytics.js?v=20270189"></script>
-<script src="/fundraiser.js?v=20270189"></script>
+<script src="/analytics.js?v=20270192"></script>
+<script src="/fundraiser.js?v=20270192"></script>
 </body>
 </html>

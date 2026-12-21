@@ -109,10 +109,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 .btn.btn-sm { padding: 9px 18px; font-size: 13px; }
 .btn-primary { background: var(--blue-fill); color: #fff; }
 .btn-olive { background: var(--olive-badge); color: #fff; }
-.btn-donate { background: var(--green-fill); color: #fff; }
-.navbar .btn-donate,
-.menu-mobile .btn-donate,
-.hero-buttons .btn-donate { background: #F59A23; color: #24201E; }
+.btn-donate { background: var(--blue-fill); color: #fff; }
 .btn-ghost-green {
   background: transparent;
   color: var(--green-text);
@@ -337,15 +334,12 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
 }
 .event-photo img { width: 100%; height: 100%; object-fit: cover; }
 .event-photo img.event-photo-brand { object-fit: contain; background: #99CCFF; }
-.event-card--winter { background: #99CCFF !important; }
 .event-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
 .event-tags .badge { margin-bottom: 0; }
 .event-tags .edition-tag { margin-left: 0; }
-.event-card--winter .edition-tag { background: #fff !important; color: #2F5ADE !important; }
-.event-card--winter .event-info h3 { color: #2F5ADE !important; }
-.event-card--winter .event-meta,
-.event-card--winter .event-desc { color: rgba(36, 32, 30, 0.78) !important; }
-.event-card--winter .event-photo img { filter: none !important; }
+.event-upcoming { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 0 0 8px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--blue); }
+.event-upcoming span:first-child::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: #F59A23; }
+.event-upcoming span + span { color: var(--text-soft); }
 
 .event-list .event-card--compact { padding: 18px 22px; }
 .event-list .event-card--compact .event-info { padding: 0; }
@@ -800,11 +794,15 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   margin-bottom: 6px;
 }
 .ptier-benefits li::before {
-  content: "✓";
+  content: "";
   position: absolute;
   left: 0;
-  color: var(--olive-badge);
-  font-weight: 700;
+  top: 0.35em;
+  width: 14px;
+  height: 14px;
+  background: var(--olive-badge);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 .ptier-benefits li:last-child { margin-bottom: 0; }
 
@@ -903,11 +901,15 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   color: var(--text);
 }
 .buyout-features li::before {
-  content: "✓";
+  content: "";
   position: absolute;
   left: 0;
-  color: var(--blue);
-  font-weight: 700;
+  top: 0.35em;
+  width: 14px;
+  height: 14px;
+  background: var(--blue);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 .buyout-features li:last-child { margin-bottom: 0; }
 

@@ -42,10 +42,10 @@ var TRANSLATIONS = {
   "fr.quote3": { et: "„Olin pikalt osalemise peale mõelnud, kuid ei arvanud, et oleksin Hüppelauale sobilik osaleja, sest ei tegele vabal ajal kodeerimise ega muu säärasega. […] Lõpuks oligi valminud töötav eksemplar, mida saime meeskonnaga rahvale esitleda. Idee sai külastajatelt üpris positiivset tagasisidet ning töötas kenasti ka esitluse ajal.“", en: "“I had thought about taking part for a long time, but I didn’t think I would be a suitable participant for Hüppelaud, because I don’t do coding or anything like it in my free time. […] In the end we had a working version that my team and I could present to the public. The idea got quite positive feedback from visitors and also worked nicely during the presentation.”" },
   "fr.quote3Role": { et: "Hüppelaud 2026 osaleja, Lastekaitse Liidu lapse õiguste saadik", en: "Hüppelaud 2026 participant, Children’s Rights Ambassador of the Estonian Union for Child Welfare" },
   "fr.pioneer": { et: "Eesti noortehäkatonide teerajaja", en: "Estonia's youth hackathon pioneer" },
-  "fr.quote2": { et: "„Avastasin, et tegelikult tehnoloogia polegi üldse nii jube ja keeruline ning see hakkas mulle isegi huvi pakkuma. Kui Hüppelaual poleks käinud, poleks sellist muutust minu suhtumises tulnud. Peale seda hakkasin kooli kõrvalt tööle persoonibrändi turundamises ja tegin näiteks oma esimese veebilehe.“", en: "“I discovered that technology is actually not scary or complicated at all, and it even started to interest me. If I hadn’t been to Hüppelaud, that change in my attitude wouldn’t have happened. After that I started working alongside school on personal brand marketing and, for example, built my first website.”" },
+  "fr.quote2": { et: "„Avastasin, et tegelikult tehnoloogia polegi üldse nii jube ja keeruline ning see hakkas mulle isegi huvi pakkuma. […] Peale seda hakkasin kooli kõrvalt tööle persoonibrändi turundamises ja tegin näiteks oma esimese veebilehe.“", en: "“I discovered that technology is actually not scary or complicated at all, and it even started to interest me. […] After that I started working alongside school on personal brand marketing and, for example, built my first website.”" },
   "fr.quote2By": { et: "Hüppelaua osaleja, 2024", en: "Hüppelaud participant, 2024" },
   "fr.about1": { et: "Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud 700+ noort ja 100 mentorit. Meie osalejatest on välja kasvanud insenerid, ettevõtjad, teadlased kui ka paljud teised Eesti tulevikku igapäevaselt vormivad noored.", en: "Hüppelaud has been empowering Estonia's future for 10 years. In that time, 700+ young people and 100 mentors have been through the youth hackathon. Our participants have grown into engineers, entrepreneurs, scientists and many other young people who shape Estonia's future every day." },
-  "fr.about2": { et: "Aita järgmisel noorel osaleda Hüppelaual ning teha oma suure hüppe! Toeta kuni 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.", en: "Help the next young person take part in Hüppelaud and take their big leap! Donate until 31.01.2027, because Skaala's investment fund doubles every donation made." },
+  "fr.about2": { et: "Aita järgmisel noorel osaleda Hüppelaual ning teha oma suure hüppe! Toeta kuni 31.01.2027.", en: "Help the next young person take part in Hüppelaud and take their big leap! Donate until 31.01.2027." },
   "fr.customAria": { et: "Sinu summa eurodes", en: "Your amount in euros" },
   "fr.groupAria": { et: "Vali toetuse summa", en: "Choose a donation amount" },
   "fr.barAria": { et: "Kogutud toetused eesmärgist", en: "Donations raised towards the goal" },
@@ -59,7 +59,7 @@ var TRANSLATIONS = {
   "fr.bankName": { et: "Saaja", en: "Recipient" },
   "fr.bankRef": { et: "Selgitus", en: "Reference" },
   "fr.bankTax": { et: "Tulumaksusoodustuse saamiseks asenda [isikukood] enda omaga.", en: "To claim the tax deduction, replace [isikukood] with your Estonian personal ID code." },
-  "fr.goal": { et: "eesmärk 12 500 € (koos Skaalaga 25 000 €)", en: "goal €12,500 (€25,000 with Skaala)" },
+  "fr.goal": { et: "eesmärk 30 000 € (kahekordistamine arvestatud)", en: "goal €30,000 (doubling included)" },
   "fr.fact1": { et: "aastat tegutsemist", en: "years of activity" },
   "fr.fact2n": { et: "700+", en: "700+" },
   "fr.fact2": { et: "noort osalenud", en: "young people took part" },
@@ -176,29 +176,29 @@ var TRANSLATIONS = {
 
   "events.huppelaud2025.alt": { et: "Hüppelaud 2025 osalejad", en: "Hüppelaud 2025 participants" },
   "events.huppelaud2025.desc": {
-    et: "Kuressaares kogunes 13 meeskonda, kes ehitasid 53 ideest välja põnevaid prototüüpe — alates tulega tuld kustutavast seadmest (Fyreball) kuni merekaablite vigastusi tuvastava lahenduseni (CUV). Nädala jooksul jagasid kogemusi 15 mentorit ja külalisesinejad Boltist, Modashist ja Lightyearist, ning osalejad hindasid suvekooli rekordiliste 9,3 punktiga kümnest.",
-    en: "In Kuressaare, 13 teams turned 53 ideas into working prototypes — from a fire extinguisher that puts out fire with fire (Fyreball) to a solution for detecting underwater cable damage (CUV). Over the week, 15 mentors and guest speakers from Bolt, Modash, and Lightyear shared their experience, and participants rated the summer school a record 9.3 out of 10."
+    et: "Kuressaares kogunes 13 meeskonda, kes ehitasid 53 ideest välja põnevaid prototüüpe, alates tulega tuld kustutavast seadmest (Fyreball) kuni merekaablite vigastusi tuvastava lahenduseni (CUV). Nädala jooksul jagasid kogemusi 15 mentorit ja külalisesinejad Boltist, Modashist ja Lightyearist, ning osalejad hindasid suvekooli rekordiliste 9,3 punktiga kümnest.",
+    en: "In Kuressaare, 13 teams turned 53 ideas into working prototypes, from a fire extinguisher that puts out fire with fire (Fyreball) to a solution for detecting underwater cable damage (CUV). Over the week, 15 mentors and guest speakers from Bolt, Modash, and Lightyear shared their experience, and participants rated the summer school a record 9.3 out of 10."
   },
   "events.huppelaud2025.meta": { et: "3.–8. august  ✳  Kuressaare Ametikool", en: "3–8 August  ✳  Kuressaare Ametikool" },
 
   "events.lumelaud2025.alt": { et: "Lumelaud 2025 osalejad", en: "Lumelaud 2025 participants" },
   "events.lumelaud2025.desc": {
-    et: "Kolmepäevasele Lumelaudale Vabamus tulid külla ka Soome organisatsiooni FinEst Future esindajad. Osalejad tutvusid Ampler Bike'i tootmisega ja said proovida VR-töötuba, enne kui viis meeskonda esitlesid oma valmis tooted — linnaruumi parandava kaardirakenduse Citymaxxing, toidu aegumist jälgiva Rimi laienduse, virtuaalse riietuse proovimise rakenduse Style Snap, teismeliste ajaplaneerimise abilise Zzzchedule ja õrnalt äratava unimaski LUMEA.",
-    en: "Vabamu hosted the three-day Lumelaud winter school, joined by guests from Finland's FinEst Future. Participants toured Ampler Bike's production plant and tried a VR workshop, before five teams demoed their finished products — the city-improvement map Citymaxxing, food-expiry tracker Rimi App Extension, virtual outfit try-on Style Snap, teen time-management tool Zzzchedule, and gentle wake-up mask LUMEA."
+    et: "Kolmepäevasele Lumelaudale Vabamus tulid külla ka Soome organisatsiooni FinEst Future esindajad. Osalejad tutvusid Ampler Bike'i tootmisega ja said proovida VR-töötuba, enne kui viis meeskonda esitlesid oma valmis tooted, linnaruumi parandava kaardirakenduse Citymaxxing, toidu aegumist jälgiva Rimi laienduse, virtuaalse riietuse proovimise rakenduse Style Snap, teismeliste ajaplaneerimise abilise Zzzchedule ja õrnalt äratava unimaski LUMEA.",
+    en: "Vabamu hosted the three-day Lumelaud winter school, joined by guests from Finland's FinEst Future. Participants toured Ampler Bike's production plant and tried a VR workshop, before five teams demoed their finished products, the city-improvement map Citymaxxing, food-expiry tracker Rimi App Extension, virtual outfit try-on Style Snap, teen time-management tool Zzzchedule, and gentle wake-up mask LUMEA."
   },
   "events.lumelaud2025.meta": { et: "26.–28. veebruar  ✳  Vabamu", en: "26–28 February  ✳  Vabamu" },
 
   "events.huppelaud2024.alt": { et: "Hüppelaud 2024 osalejad", en: "Hüppelaud 2024 participants" },
   "events.huppelaud2024.desc": {
-    et: "Viljandi Kutseõppekeskuses veetsid osalejad nädala ehitades — arvuti, õmblusmasina ja treipingi taga — ning käisid õppimas Clevoni autonoomsete pakiautode tehases ja matkamas Ennuksemäel. Lõpuesitlustel said kõik kooskonnad oma tooted valmis, kui üllatuskülalisena jagas Bolti asutaja Markus Villig lugu, kuidas ta ettevõtte veel kooliõpilasena 5000-eurose laenuga käima lükkas.",
-    en: "At Viljandi Vocational Training Centre, participants spent the week building — at computers, sewing machines, and lathes — and visited Clevon's autonomous delivery-robot factory and went hiking at Ennuksemäe. Every team finished their product for the final demos, where a surprise guest, Bolt founder Markus Villig, shared how he launched the company as a student with a €5,000 loan from his parents."
+    et: "Viljandi Kutseõppekeskuses veetsid osalejad nädala ehitades, arvuti, õmblusmasina ja treipingi taga, ning käisid õppimas Clevoni autonoomsete pakiautode tehases ja matkamas Ennuksemäel. Lõpuesitlustel said kõik kooskonnad oma tooted valmis, kui üllatuskülalisena jagas Bolti asutaja Markus Villig lugu, kuidas ta ettevõtte veel kooliõpilasena 5000-eurose laenuga käima lükkas.",
+    en: "At Viljandi Vocational Training Centre, participants spent the week building, at computers, sewing machines, and lathes, and visited Clevon's autonomous delivery-robot factory and went hiking at Ennuksemäe. Every team finished their product for the final demos, where a surprise guest, Bolt founder Markus Villig, shared how he launched the company as a student with a €5,000 loan from his parents."
   },
   "events.huppelaud2024.meta": { et: "5.–9. august  ✳  Viljandi Kutseõppekeskus", en: "5–9 August  ✳  Viljandi Kutseõppekeskus" },
 
   "events.huppelaud2023.alt": { et: "Hüppelaud 2023 osalejad", en: "Hüppelaud 2023 participants" },
   "events.huppelaud2023.desc": {
-    et: "kood/Jõhvis toimunud seitsmes Hüppelaud toodi ellu koostöös Enter Bootcampiga ning kokku osales üle 80 noore. Nädalasse mahtus nii tõsine tootearendus kui ka väljasõidud — külastati Jõhvi jalaväepataljoni ja rühiti Ahermäele —, samuti ettekanded start-up'i rahastamisest investor Kärt Siilatsiga ja sellest, kuidas teadusprojektist miljardiäri teha (Carmen Kivisild).",
-    en: "The 7th edition of Hüppelaud took place at kood/Jõhvi in partnership with Enter Bootcamp, bringing together over 80 young people. The week mixed serious product-building with field trips — a visit to the Jõhvi infantry battalion and a hike up Ahermäe — plus talks on startup funding with investor Kärt Siilats and on turning a science project into a billion-dollar business with Carmen Kivisild."
+    et: "kood/Jõhvis toimunud seitsmes Hüppelaud toodi ellu koostöös Enter Bootcampiga ning kokku osales üle 80 noore. Nädalasse mahtus nii tõsine tootearendus kui ka väljasõidud, külastati Jõhvi jalaväepataljoni ja rühiti Ahermäele —, samuti ettekanded start-up'i rahastamisest investor Kärt Siilatsiga ja sellest, kuidas teadusprojektist miljardiäri teha (Carmen Kivisild).",
+    en: "The 7th edition of Hüppelaud took place at kood/Jõhvi in partnership with Enter Bootcamp, bringing together over 80 young people. The week mixed serious product-building with field trips, a visit to the Jõhvi infantry battalion and a hike up Ahermäe, plus talks on startup funding with investor Kärt Siilats and on turning a science project into a billion-dollar business with Carmen Kivisild."
   },
   "events.huppelaud2022.meta": { et: "PROTO Avastustehas, Tallinn", en: "PROTO Invention Factory, Tallinn" },
   "events.huppelaud2022.desc": {
@@ -208,17 +208,17 @@ var TRANSLATIONS = {
   "events.huppelaud2021.meta": { et: "Virtuaalne", en: "Online" },
   "events.huppelaud2021.desc": {
     et: "Veebis toimunud Hüppelaud 2021 nägi nelja päevaga sündimas vaimukaid maailma paremaks muutvaid tooteid. Teisel päeval jagati teadmisi no-code tööriistadest, krüptomaailma turvalisusest ja kasutajauuringute antropoloogilistest meetoditest, mõned tiimid tegid koguni pivoti. Mentorid pidasid kõnesid lausa lennujaamast, mägedest ja paadiretkelt.",
-    en: "Held entirely online, Hüppelaud 2021 saw witty, world-improving products come together in just four days. Day two brought talks on no-code tools, staying safe in the world of crypto, and anthropological methods for user research — some teams even pivoted mid-week. Mentors gave their talks from airports, mountains, and boat trips."
+    en: "Held entirely online, Hüppelaud 2021 saw witty, world-improving products come together in just four days. Day two brought talks on no-code tools, staying safe in the world of crypto, and anthropological methods for user research, some teams even pivoted mid-week. Mentors gave their talks from airports, mountains, and boat trips."
   },
   "events.huppelaud2020.meta": { et: "Virtuaalne", en: "Online" },
   "events.huppelaud2020.desc": {
-    et: "2020. aastal toimus juba neljas Hüppelaud, seekord esimest korda täielikult virtuaalselt — kõik said kokku distantsilt, ent seda sama suure innu ja ideega kui alati.",
-    en: "The 4th Hüppelaud took place in 2020, held entirely online for the first time — everyone met remotely, but with the same energy and ambition as always."
+    et: "2020. aastal toimus juba neljas Hüppelaud, seekord esimest korda täielikult virtuaalselt, kõik said kokku distantsilt, ent seda sama suure innu ja ideega kui alati.",
+    en: "The 4th Hüppelaud took place in 2020, held entirely online for the first time, everyone met remotely, but with the same energy and ambition as always."
   },
   "events.huppelaud2019.meta": { et: "Tehnopol, Tallinn", en: "Tehnopol, Tallinn" },
   "events.huppelaud2019.desc": {
-    et: "Tehnopolis toimunud Hüppelaud 2019 pakkus töötubasid esitlusoskustest, andmeanalüüsist, tehisintellektist ja blockchainist ekspertidega nagu Sten Tamkivi, Liis Lepik ja Rene Trisberg. Kolmandaks õhtuks olid valmis juba sellised tooted nagu geomeetriaõpe Math 3D ja õpilasfirmade platvorm Huub, ning SpacierX tiim uuris koguni, kuidas oma raketti orbiidile lennutada — päeva lõpetas ootamatu sportlik vaheldus: kriketimäng Tallinna hipodroomil.",
-    en: "Held at Tehnopol, Hüppelaud 2019 featured workshops on pitching, data analysis, AI, and blockchain with experts like Sten Tamkivi, Liis Lepik, and Rene Trisberg. By the third evening, teams already had working products like the geometry app Math 3D and the student-company platform Huub, while team SpacierX explored how to launch a rocket into orbit — the day wrapped up with an unexpected sporting twist: a cricket match at the Tallinn hippodrome."
+    et: "Tehnopolis toimunud Hüppelaud 2019 pakkus töötubasid esitlusoskustest, andmeanalüüsist, tehisintellektist ja blockchainist ekspertidega nagu Sten Tamkivi, Liis Lepik ja Rene Trisberg. Kolmandaks õhtuks olid valmis juba sellised tooted nagu geomeetriaõpe Math 3D ja õpilasfirmade platvorm Huub, ning SpacierX tiim uuris koguni, kuidas oma raketti orbiidile lennutada, päeva lõpetas ootamatu sportlik vaheldus: kriketimäng Tallinna hipodroomil.",
+    en: "Held at Tehnopol, Hüppelaud 2019 featured workshops on pitching, data analysis, AI, and blockchain with experts like Sten Tamkivi, Liis Lepik, and Rene Trisberg. By the third evening, teams already had working products like the geometry app Math 3D and the student-company platform Huub, while team SpacierX explored how to launch a rocket into orbit, the day wrapped up with an unexpected sporting twist: a cricket match at the Tallinn hippodrome."
   },
   "events.huppelaud2018.meta": { et: "Lift99, Tallinn", en: "Lift99, Tallinn" },
   "events.huppelaud2017.meta": { et: "Spark Makerlab, Tartu", en: "Spark Makerlab, Tartu" },
@@ -233,8 +233,8 @@ var TRANSLATIONS = {
   "about.p6": { et: "Hüppelaual osalemiseks ei ole vaja varasemat tehnoloogia- ega ettevõtluskogemust, oma meeskonda või valmis ideed. Piisab uudishimust, pealehakkamisest ja soovist midagi ise ära teha.", en: "No previous technology or business experience, team or ready-made idea is needed to take part. Curiosity, initiative and the wish to make something yourself are enough." },
   "team.title": { et: "Suhtleme", en: "Let's connect" },
   "team.intro": {
-    et: "Hüppelaud on paljude inimeste ühine töö — siin tutvustan end mina, Hüppelaua peakorraldaja, kelle elu see suvekool kunagi muutis ja kes nüüd annab sama kogemuse edasi järgmisele põlvkonnale.",
-    en: "Hüppelaud is the work of many hands — here I introduce myself, Hüppelaud's head organizer, whose own life was changed by this summer school and who now passes that same experience on to the next generation."
+    et: "Hüppelaud on paljude inimeste ühine töö, siin tutvustan end mina, Hüppelaua peakorraldaja, kelle elu see suvekool kunagi muutis ja kes nüüd annab sama kogemuse edasi järgmisele põlvkonnale.",
+    en: "Hüppelaud is the work of many hands, here I introduce myself, Hüppelaud's head organizer, whose own life was changed by this summer school and who now passes that same experience on to the next generation."
   },
   "team.mihkel.role": { et: "Peakorraldaja", en: "Head Organizer" },
   "team.mihkel.tag1": { et: "Osaleja 2018–2019", en: "Participant 2018–2019" },
@@ -262,8 +262,8 @@ var TRANSLATIONS = {
 
   "press.headline7": { et: "Hüppelaua noored võitsid Microsofti globaalsel häkatonil kaks auhinda", en: "Hüppelaud youth won two awards at Microsoft's global hackathon" },
   "press.desc7": {
-    et: "Viis Hüppelaud 2026 osalejat said osa Microsoft Global Hackathon 2026-st MDCE-s — ja võtsid koju kaks auhinda.",
-    en: "Five Hüppelaud 2026 participants joined Microsoft Global Hackathon 2026 at MDCE — and took home two awards."
+    et: "Viis Hüppelaud 2026 osalejat said osa Microsoft Global Hackathon 2026-st MDCE-s, ja võtsid koju kaks auhinda.",
+    en: "Five Hüppelaud 2026 participants joined Microsoft Global Hackathon 2026 at MDCE, and took home two awards."
   },
   "press.photoAlt7": { et: "Hüppelaua noored koos Microsofti meeskonnaga häkatoni lõpetamise tähistamisel", en: "Hüppelaud youth celebrating with the Microsoft team at the end of the hackathon" },
   "press.date7": { et: "28.09.2026", en: "28 September 2026" },
@@ -334,8 +334,8 @@ var TRANSLATIONS = {
     en: "Together, let's grow Estonia's next generation of inventors and doers"
   },
   "support.taxNote": {
-    et: "Sinu toetus on tulumaksusoodustusega — saad selle oma tuludeklaratsioonis maha arvata.",
-    en: "Your donation is tax-deductible — you can claim it back on your income tax return."
+    et: "Sinu toetus on tulumaksusoodustusega, saad selle oma tuludeklaratsioonis maha arvata.",
+    en: "Your donation is tax-deductible, you can claim it back on your income tax return."
   },
   "support.recommended": { et: "Soovitatud", en: "Recommended" },
   "support.donateNow": { et: "Toeta nüüd", en: "Donate now" },

@@ -12,8 +12,8 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
-<link rel="stylesheet" href="/styles.css?v=20270189">
-<link rel="stylesheet" href="/fundraiser.css?v=20270189">
+<link rel="stylesheet" href="/styles.css?v=20270192">
+<link rel="stylesheet" href="/fundraiser.css?v=20270192">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script src="/theme.js" defer></script>
 
@@ -198,13 +198,13 @@
     <div class="nav-pill">
       <a href="/hakatonid/" data-i18n-href="footer.l2h" data-i18n="nav.events">Häkatonid</a>
       <a href="/meist/" data-i18n-href="footer.l1h" data-i18n="nav.team">Meist</a>
+      <a href="/osale/" data-i18n-href="footer.l3h" data-i18n="nav.cta">Osale</a>
       <a href="/toeta/" data-i18n-href="footer.l4h" data-i18n="nav.support">Toeta meid</a>
       <a class="lang-select" href="/en/" data-i18n-href="nav.langHref" hreflang="en" data-i18n-hreflang="nav.langCode" lang="en" data-i18n-lang="nav.langCode" data-i18n="nav.langSwitch">In English</a>
     </div>
 
     <div class="nav-ctas">
       <a href="#toeta" class="btn btn-donate nav-donate" data-i18n="nav.donate">Toeta</a>
-      <a href="/osale/" data-i18n-href="footer.l3h" class="btn btn-primary nav-cta" data-i18n="nav.cta">Osale</a>
     </div>
 
     <button class="hamburger" type="button" data-i18n-aria="nav.openMenu" aria-label="Ava menüü" aria-expanded="false">
@@ -218,8 +218,8 @@
     <a href="/meist/" data-i18n-href="footer.l1h" data-i18n="nav.team">Meist</a>
     <a href="/toeta/" data-i18n-href="footer.l4h" data-i18n="nav.support">Toeta meid</a>
     <a class="lang-select" href="/en/" data-i18n-href="nav.langHref" hreflang="en" data-i18n-hreflang="nav.langCode" lang="en" data-i18n-lang="nav.langCode" data-i18n="nav.langSwitch">In English</a>
+    <a href="/osale/" data-i18n-href="footer.l3h" data-i18n="nav.cta">Osale</a>
     <a href="#toeta" class="btn btn-donate" data-i18n="nav.donate">Toeta</a>
-    <a href="/osale/" data-i18n-href="footer.l3h" class="btn btn-primary" data-i18n="nav.cta">Osale</a>
     <div class="footer-social menu-mobile-social">
       <a href="https://www.instagram.com/huppelaud/" class="footer-social-link" target="_blank" rel="noopener noreferrer" data-i18n-aria="footer.instagramAria" aria-label="Instagram">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" fill="currentColor" stroke="none"/></svg>
@@ -256,7 +256,7 @@
       </div>
       <div class="fr-about">
         <p data-i18n="fr.about1">Hüppelaud on Eesti tulevikku võimestanud juba 10 aastat. Selle aja jooksul on noortehäkatonilt läbi käinud 700+ noort ja 100 mentorit. Meie osalejatest on välja kasvanud insenerid, ettevõtjad, teadlased kui ka paljud teised Eesti tulevikku igapäevaselt vormivad noored.</p>
-        <p data-i18n="fr.about2">Aita järgmisel noorel osaleda Hüppelaual ning teha oma suure hüppe! Toeta kuni 31.01.2027, sest iga tehtud toetuse kahekordistab Skaala investeerimisfond.</p>
+        <p data-i18n="fr.about2">Aita järgmisel noorel osaleda Hüppelaual ning teha oma suure hüppe! Toeta kuni 31.01.2027.</p>
       </div>
       </div>
       <form class="fr-form" id="frForm" novalidate>
@@ -290,16 +290,16 @@
           </div>
         </details>
       </form>
+      <div class="fr-progress" id="frProgress">
+        <div class="fr-stats">
+          <div class="fr-numbers"><strong id="frRaised">— €</strong><span data-i18n="fr.goal">eesmärk 30 000 € (kahekordistamine arvestatud)</span></div>
+          <div class="fr-bar" id="frBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Kogutud toetused eesmärgist" data-i18n-aria="fr.barAria"><div id="frFill"></div></div>
+        </div>
+        <p class="fr-meta"><span id="frPercent" class="fr-stats"></span><span id="frDays"></span><span id="frDonors" class="fr-stats"></span></p>
+        <p class="fr-funded" id="frFunded" hidden></p>
+      </div>
     </div>
 
-    <div class="fr-progress" id="frProgress">
-      <div class="fr-stats">
-        <div class="fr-numbers"><strong id="frRaised">— €</strong><span data-i18n="fr.goal">eesmärk 12 500 € (koos Skaalaga 25 000 €)</span></div>
-        <div class="fr-bar" id="frBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Kogutud toetused eesmärgist" data-i18n-aria="fr.barAria"><div id="frFill"></div></div>
-      </div>
-      <p class="fr-meta"><span id="frPercent" class="fr-stats"></span><span id="frDays"></span><span id="frDonors" class="fr-stats"></span></p>
-      <p class="fr-funded" id="frFunded" hidden></p>
-    </div>
 
     <div class="fr-proof">
       <h3 class="fr-pioneer" data-i18n="fr.pioneer">Eesti noortehäkatonide teerajaja</h3>
@@ -308,18 +308,6 @@
         <li><strong data-i18n="fr.fact2n">700+</strong><span data-i18n="fr.fact2">noort osalenud</span></li>
         <li><strong>100</strong><span data-i18n="fr.fact3">mentorit kaasatud</span></li>
       </ul>
-      <div class="fr-results">
-        <ul class="fr-facts fr-facts--green">
-          <li><strong>34%</strong><span data-i18n="support.stat1">on Hüppelaua järel asutanud oma ettevõtte</span></li>
-          <li><strong>55%</strong><span data-i18n="support.stat2">töötab või on töötanud tehnilisel ametikohal</span></li>
-          <li><strong>65%</strong><span data-i18n="support.stat3">jätkab õpinguid IT, STEM-i või ärinduse erialal</span></li>
-        </ul>
-        <p class="fr-source" data-i18n="support.statSource">Allikas: Hüppelaua vilistlasuuring</p>
-        <ul class="fr-facts fr-facts--green fr-facts--one">
-          <li><strong>45%</strong><span data-i18n="support.statGirls">osalejatest on tüdrukud</span></li>
-        </ul>
-        <p class="fr-source" data-i18n="support.statGirlsSource">Allikas: Hüppelaud 2026</p>
-      </div>
       <a class="fr-story" href="/microsoft-hakaton-2026/" data-i18n-href="fr.storyHref">
         <img src="/assets/images/fundraiser-card.jpg" alt="Hüppelaua noor Microsofti häkatonil" data-i18n-alt="fr.photoAlt" loading="lazy" width="800" height="1000">
         <div>
@@ -334,13 +322,21 @@
         <cite data-i18n="fr.quoteBy">Hüppelaua osaleja, 2017</cite>
       </blockquote>
       <blockquote class="fr-quote fr-quote--2">
-        <p data-i18n="fr.quote2">„Avastasin, et tegelikult tehnoloogia polegi üldse nii jube ja keeruline ning see hakkas mulle isegi huvi pakkuma. Kui Hüppelaual poleks käinud, poleks sellist muutust minu suhtumises tulnud. Peale seda hakkasin kooli kõrvalt tööle persoonibrändi turundamises ja tegin näiteks oma esimese veebilehe.“</p>
+        <p data-i18n="fr.quote2">„Avastasin, et tegelikult tehnoloogia polegi üldse nii jube ja keeruline ning see hakkas mulle isegi huvi pakkuma. […] Peale seda hakkasin kooli kõrvalt tööle persoonibrändi turundamises ja tegin näiteks oma esimese veebilehe.“</p>
         <cite data-i18n="fr.quote2By">Hüppelaua osaleja, 2024</cite>
       </blockquote>
       <blockquote class="fr-quote fr-quote--3">
         <p data-i18n="fr.quote3">„Olin pikalt osalemise peale mõelnud, kuid ei arvanud, et oleksin Hüppelauale sobilik osaleja, sest ei tegele vabal ajal kodeerimise ega muu säärasega. […] Lõpuks oligi valminud töötav eksemplar, mida saime meeskonnaga rahvale esitleda. Idee sai külastajatelt üpris positiivset tagasisidet ning töötas kenasti ka esitluse ajal.“</p>
         <cite><strong>Laura Kalmus</strong><span data-i18n="fr.quote3Role">Hüppelaud 2026 osaleja, Lastekaitse Liidu lapse õiguste saadik</span></cite>
       </blockquote>
+      </div>
+      <div class="fr-results">
+        <ul class="fr-facts fr-facts--green">
+          <li><strong>34%</strong><span data-i18n="support.stat1">on Hüppelaua järel asutanud oma ettevõtte</span></li>
+          <li><strong>55%</strong><span data-i18n="support.stat2">töötab või on töötanud tehnilisel ametikohal</span></li>
+          <li><strong>65%</strong><span data-i18n="support.stat3">jätkab õpinguid IT, STEM-i või ärinduse erialal</span></li>
+        </ul>
+        <p class="fr-source" data-i18n="support.statSource">Allikas: Hüppelaua vilistlasuuring</p>
       </div>
       <div class="pj-section" id="projektid" data-track-section="projects">
         <div class="pj-wrap">
@@ -442,6 +438,12 @@
       </div>
         </div>
       </div>
+      <div class="fr-results fr-results--one">
+        <ul class="fr-facts fr-facts--green fr-facts--one">
+          <li><strong>45%</strong><span data-i18n="support.statGirls">osalejatest on tüdrukud</span></li>
+        </ul>
+        <p class="fr-source" data-i18n="support.statGirlsSource">Allikas: Hüppelaud 2026</p>
+      </div>
       <div class="fr-covers">
         <h3 data-i18n="fr.coversTitle">Tänu sinule saab noor…</h3>
         <ul>
@@ -535,7 +537,7 @@
         <div class="press-card-body">
           <p class="press-source">Hüppelaud <span class="press-date" data-i18n="press.date7">28.09.2026</span></p>
           <h3 class="press-headline" data-i18n="press.headline7">Hüppelaua noored võitsid Microsofti globaalsel häkatonil kaks auhinda</h3>
-          <p class="press-desc" data-i18n="press.desc7">Viis Hüppelaud 2026 osalejat said osa Microsoft Global Hackathon 2026-st MDCE-s — ja võtsid koju kaks auhinda.</p>
+          <p class="press-desc" data-i18n="press.desc7">Viis Hüppelaud 2026 osalejat said osa Microsoft Global Hackathon 2026-st MDCE-s, ja võtsid koju kaks auhinda.</p>
           <a class="press-link" href="/microsoft-hakaton-2026/" data-i18n="press.cta" data-outlet="Hüppelaud">Loe lugu →</a>
         </div>
       </div>
@@ -555,10 +557,10 @@
           <img src="/assets/images/press-huppelaud-vabamu.jpg" data-i18n-alt="press.photoAlt1" alt="Hüppelaud 2026 osalejad Study Bites loos">
         </div>
         <div class="press-card-body">
-          <p class="press-source">Study Bites — Vabamu</p>
+          <p class="press-source">Study Bites, Vabamu</p>
           <h3 class="press-headline" data-i18n="press.headline1">Kümnes Hüppelaud tõi kokku tulevased ükssarvikud</h3>
           <p class="press-desc" data-i18n="press.desc1">Loe, mida kirjutab Vabamu 2026. aasta Hüppelaua kohta.</p>
-          <a class="press-link" href="https://nova.vabamu.ee/study-bites/huppelaud-2026/" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Study Bites — Vabamu">Loe lugu →</a>
+          <a class="press-link" href="https://nova.vabamu.ee/study-bites/huppelaud-2026/" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Study Bites, Vabamu">Loe lugu →</a>
         </div>
       </div>
       <div class="press-card">
@@ -577,10 +579,10 @@
           <img src="/assets/images/press-huppelaud-pm-haridus.jpg" data-i18n-alt="press.photoAlt3" alt="Hüppelaud 2022 osalejad Proto avastuskeskuses">
         </div>
         <div class="press-card-body">
-          <p class="press-source">Haridusportaal — Postimees</p>
+          <p class="press-source">Haridusportaal, Postimees</p>
           <h3 class="press-headline" data-i18n="press.headline3">Noorte Vabamu kutsub 14-19-aastaseid noori Hüppelaua suvekooli</h3>
           <p class="press-desc" data-i18n="press.desc3">Loe, mida kirjutab Postimehe Haridusportaal 2022. aasta Hüppelaua suvekooli kohta.</p>
-          <a class="press-link" href="https://haridus.postimees.ee/7556819/noorte-vabamu-kutsub-14-19-aastaseid-noori-huppelaua-suvekooli" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Haridusportaal — Postimees">Loe lugu →</a>
+          <a class="press-link" href="https://haridus.postimees.ee/7556819/noorte-vabamu-kutsub-14-19-aastaseid-noori-huppelaua-suvekooli" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Haridusportaal, Postimees">Loe lugu →</a>
         </div>
       </div>
       <div class="press-card">
@@ -599,10 +601,10 @@
           <img src="/assets/images/press-huppelaud-geenius.jpg" data-i18n-alt="press.photoAlt5" alt="Hüppelaud 2018 osalejad Telliskivis">
         </div>
         <div class="press-card-body">
-          <p class="press-source">Geenius — Delfi</p>
+          <p class="press-source">Geenius, Delfi</p>
           <h3 class="press-headline" data-i18n="press.headline5">Telliskivi loomelinnakus algab nädalane noorte leiutajate suvekool Hüppelaud</h3>
           <p class="press-desc" data-i18n="press.desc5">Loe, mida kirjutab Geenius 2018. aasta Hüppelaua suvekooli kohta.</p>
-          <a class="press-link" href="https://geenius.delfi.ee/artikkel/120522867/telliskivi-loomelinnakus-algab-nadalane-noorte-leiutajate-suvekool-huppelaud" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Geenius — Delfi">Loe lugu →</a>
+          <a class="press-link" href="https://geenius.delfi.ee/artikkel/120522867/telliskivi-loomelinnakus-algab-nadalane-noorte-leiutajate-suvekool-huppelaud" target="_blank" rel="noopener" data-i18n="press.cta" data-outlet="Geenius, Delfi">Loe lugu →</a>
         </div>
       </div>
       <div class="press-dots">
@@ -623,15 +625,12 @@
 
     <div class="event-list">
 
-      <article class="event-card event-card--featured event-card--winter" style="--card-bg:#99CCFF; --card-title:#2F5ADE;">
+      <article class="event-card event-card--upcoming" style="--card-bg:#DFEBF7; --card-title:#2F5ADE;">
         <div class="event-photo">
           <img src="/assets/images/lumelaud-2027-mark.png" data-i18n-alt="events.lumelaud2027.alt" alt="Lumelaud talvine hoosloome" class="event-photo-brand">
         </div>
         <div class="event-info">
-          <div class="event-tags">
-            <span class="badge badge-blue" data-i18n="events.lumelaud2027.badge">Järgmine Hüppelaud</span>
-            <span class="edition-tag" data-i18n="events.lumelaud2027.tag">Registreerimine algab varsti</span>
-          </div>
+          <p class="event-upcoming"><span data-i18n="events.lumelaud2027.badge">Järgmine Hüppelaud</span><span data-i18n="events.lumelaud2027.tag">Registreerimine algab varsti</span></p>
           <h3 data-i18n="events.lumelaud2027.title">Talvine Hüppelaud 2027</h3>
           <p class="event-meta" data-i18n="events.lumelaud2027.meta">25.–27. veebruar  ✳  Estonian Business School</p>
           <p class="event-desc" data-i18n="events.lumelaud2027.desc">Järgmine Hüppelaud toimub 25.–27. veebruaril 2027 Tallinnas. Kolm päeva ajurünnakuid, meeskonnatööd ja prototüüpimist noortele, kes tahavad proovile panna oma esimese idee.</p>
@@ -643,7 +642,7 @@
           <img src="/assets/images/huppelaud-2026-noortehakaton-sepikoja-tallinn.jpg" data-i18n-alt="events.huppelaud2026.alt" alt="Hüppelaud 2026 osalejad">
         </div>
         <div class="event-info">
-          <h3>Hüppelaud 2026 <span class="edition-tag">Edition 10</span></h3>
+          <h3>Hüppelaud 2026 <span class="edition-tag">#10</span></h3>
           <p class="event-meta" data-i18n="events.huppelaud2026.meta">22.–25. juuli  ✳  Sepikoja galerii, Tallinn</p>
           <p class="event-desc" data-i18n="events.huppelaud2026.desc">Juba kümnendat korda toimunud Hüppelaud kogus 22.–25. juulini Tallinna Sepikoja galeriisse ligi 60 14–19-aastast noort, kes moodustasid nelja päevaga 14 meeskonda ja ehitasid ideedest esimesed töötavad prototüübid. Nädala jooksul jagasid kogemusi 13 mentorit tööstusest ja teadusest, külalisesinejana astus üles geneetik Lili Milani ning külastati ka Wise'i kontorit.</p>
           <button type="button" class="btn btn-ghost-blue btn-sm" id="openGallery2026" data-i18n="events.viewPhotos">Vaata pilte</button>
@@ -666,9 +665,9 @@
           <img src="/assets/images/huppelaud-2025-noortehakaton-kuressaare.jpg" data-i18n-alt="events.huppelaud2025.alt" alt="Hüppelaud 2025 osalejad">
         </div>
         <div class="event-info">
-          <h3>Hüppelaud 2025 <span class="edition-tag">Edition 9</span></h3>
+          <h3>Hüppelaud 2025 <span class="edition-tag">#9</span></h3>
           <p class="event-meta" data-i18n="events.huppelaud2025.meta">3.–8. august  ✳  Kuressaare Ametikool</p>
-          <p class="event-desc" data-i18n="events.huppelaud2025.desc">Kuressaares kogunes 13 meeskonda, kes ehitasid 53 ideest välja põnevaid prototüüpe — alates tulega tuld kustutavast seadmest (Fyreball) kuni merekaablite vigastusi tuvastava lahenduseni (CUV). Nädala jooksul jagasid kogemusi 15 mentorit ja külalisesinejad Boltist, Modashist ja Lightyearist, ning osalejad hindasid suvekooli rekordiliste 9,3 punktiga kümnest.</p>
+          <p class="event-desc" data-i18n="events.huppelaud2025.desc">Kuressaares kogunes 13 meeskonda, kes ehitasid 53 ideest välja põnevaid prototüüpe, alates tulega tuld kustutavast seadmest (Fyreball) kuni merekaablite vigastusi tuvastava lahenduseni (CUV). Nädala jooksul jagasid kogemusi 15 mentorit ja külalisesinejad Boltist, Modashist ja Lightyearist, ning osalejad hindasid suvekooli rekordiliste 9,3 punktiga kümnest.</p>
         </div>
       </article>
 
@@ -680,7 +679,7 @@
           <div class="event-info">
             <h3>Lumelaud 2025 ❄️</h3>
             <p class="event-meta" data-i18n="events.lumelaud2025.meta">26.–28. veebruar  ✳  Vabamu</p>
-            <p class="event-desc" data-i18n="events.lumelaud2025.desc">Kolmepäevasele Lumelaudale Vabamus tulid külla ka Soome organisatsiooni FinEst Future esindajad. Osalejad tutvusid Ampler Bike'i tootmisega ja said proovida VR-töötuba, enne kui viis meeskonda esitlesid oma valmis tooted — linnaruumi parandava kaardirakenduse Citymaxxing, toidu aegumist jälgiva Rimi laienduse, virtuaalse riietuse proovimise rakenduse Style Snap, teismeliste ajaplaneerimise abilise Zzzchedule ja õrnalt äratava unimaski LUMEA.</p>
+            <p class="event-desc" data-i18n="events.lumelaud2025.desc">Kolmepäevasele Lumelaudale Vabamus tulid külla ka Soome organisatsiooni FinEst Future esindajad. Osalejad tutvusid Ampler Bike'i tootmisega ja said proovida VR-töötuba, enne kui viis meeskonda esitlesid oma valmis tooted, linnaruumi parandava kaardirakenduse Citymaxxing, toidu aegumist jälgiva Rimi laienduse, virtuaalse riietuse proovimise rakenduse Style Snap, teismeliste ajaplaneerimise abilise Zzzchedule ja õrnalt äratava unimaski LUMEA.</p>
           </div>
         </article>
 
@@ -689,9 +688,9 @@
             <img src="/assets/images/huppelaud-2024-noortehakaton-viljandi.jpg" data-i18n-alt="events.huppelaud2024.alt" alt="Hüppelaud 2024 osalejad">
           </div>
           <div class="event-info">
-            <h3>Hüppelaud 2024 <span class="edition-tag">Edition 8</span></h3>
+            <h3>Hüppelaud 2024 <span class="edition-tag">#8</span></h3>
             <p class="event-meta" data-i18n="events.huppelaud2024.meta">5.–9. august  ✳  Viljandi Kutseõppekeskus</p>
-            <p class="event-desc" data-i18n="events.huppelaud2024.desc">Viljandi Kutseõppekeskuses veetsid osalejad nädala ehitades — arvuti, õmblusmasina ja treipingi taga — ning käisid õppimas Clevoni autonoomsete pakiautode tehases ja matkamas Ennuksemäel. Lõpuesitlustel said kõik kooskonnad oma tooted valmis, kui üllatuskülalisena jagas Bolti asutaja Markus Villig lugu, kuidas ta ettevõtte veel kooliõpilasena 5000-eurose laenuga käima lükkas.</p>
+            <p class="event-desc" data-i18n="events.huppelaud2024.desc">Viljandi Kutseõppekeskuses veetsid osalejad nädala ehitades, arvuti, õmblusmasina ja treipingi taga, ning käisid õppimas Clevoni autonoomsete pakiautode tehases ja matkamas Ennuksemäel. Lõpuesitlustel said kõik kooskonnad oma tooted valmis, kui üllatuskülalisena jagas Bolti asutaja Markus Villig lugu, kuidas ta ettevõtte veel kooliõpilasena 5000-eurose laenuga käima lükkas.</p>
           </div>
         </article>
 
@@ -700,16 +699,16 @@
             <img src="/assets/images/huppelaud-2023-noortehakaton-johvi.jpg" data-i18n-alt="events.huppelaud2023.alt" alt="Hüppelaud 2023 osalejad">
           </div>
           <div class="event-info">
-            <h3>Hüppelaud 2023 <span class="edition-tag">Edition 7</span></h3>
+            <h3>Hüppelaud 2023 <span class="edition-tag">#7</span></h3>
             <p class="event-meta" data-i18n="events.huppelaud2023.meta">30. juuli – 4. august  ✳  kood/Jõhvi</p>
-            <p class="event-desc" data-i18n="events.huppelaud2023.desc">kood/Jõhvis toimunud seitsmes Hüppelaud toodi ellu koostöös Enter Bootcampiga ning kokku osales üle 80 noore. Nädalasse mahtus nii tõsine tootearendus kui ka väljasõidud — külastati Jõhvi jalaväepataljoni ja rühiti Ahermäele —, samuti ettekanded start-up'i rahastamisest investor Kärt Siilatsiga ja sellest, kuidas teadusprojektist miljardiäri teha (Carmen Kivisild).</p>
+            <p class="event-desc" data-i18n="events.huppelaud2023.desc">kood/Jõhvis toimunud seitsmes Hüppelaud toodi ellu koostöös Enter Bootcampiga ning kokku osales üle 80 noore. Nädalasse mahtus nii tõsine tootearendus kui ka väljasõidud, külastati Jõhvi jalaväepataljoni ja rühiti Ahermäele —, samuti ettekanded start-up'i rahastamisest investor Kärt Siilatsiga ja sellest, kuidas teadusprojektist miljardiäri teha (Carmen Kivisild).</p>
           </div>
         </article>
 
         <div class="event-list-archive">
           <article class="event-card event-card--compact" style="--card-bg:#D8DCE2; --card-title:#5A6672;">
             <div class="event-info">
-              <h3>Hüppelaud 2022 <span class="edition-tag">Edition 6</span></h3>
+              <h3>Hüppelaud 2022 <span class="edition-tag">#6</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2022.meta">PROTO Avastustehas, Tallinn</p>
               <p class="event-desc" data-i18n="events.huppelaud2022.desc">PROTO Avastustehases toimunud kuues Hüppelaud tõi kokku 28 ideed, millest moodustati 9 tiimi. Nädala sisse mahtusid ekskursioon Comodule tehasesse tutvumaks Tuul Ride'i e-tõukerataste tootmisega, Vivistopi loovtöötuba toodete viimistlemiseks ning isiklikud inspiratsioonilood Liis Naruskilt ja Björn Koopilt.</p>
             </div>
@@ -717,7 +716,7 @@
 
           <article class="event-card event-card--compact" style="--card-bg:#F0F0F0; --card-title:#6B6B6B;">
             <div class="event-info">
-              <h3>Hüppelaud 2021 <span class="edition-tag">Edition 5</span></h3>
+              <h3>Hüppelaud 2021 <span class="edition-tag">#5</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2021.meta">Virtuaalne</p>
               <p class="event-desc" data-i18n="events.huppelaud2021.desc">Veebis toimunud Hüppelaud 2021 nägi nelja päevaga sündimas vaimukaid maailma paremaks muutvaid tooteid. Teisel päeval jagati teadmisi no-code tööriistadest, krüptomaailma turvalisusest ja kasutajauuringute antropoloogilistest meetoditest, mõned tiimid tegid koguni pivoti. Mentorid pidasid kõnesid lausa lennujaamast, mägedest ja paadiretkelt.</p>
             </div>
@@ -725,30 +724,30 @@
 
           <article class="event-card event-card--compact" style="--card-bg:rgba(214,184,74,0.18); --card-title:#A8842A;">
             <div class="event-info">
-              <h3>Hüppelaud 2020 <span class="edition-tag">Edition 4</span></h3>
+              <h3>Hüppelaud 2020 <span class="edition-tag">#4</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2020.meta">Virtuaalne</p>
-              <p class="event-desc" data-i18n="events.huppelaud2020.desc">2020. aastal toimus juba neljas Hüppelaud, seekord esimest korda täielikult virtuaalselt — kõik said kokku distantsilt, ent seda sama suure innu ja ideega kui alati.</p>
+              <p class="event-desc" data-i18n="events.huppelaud2020.desc">2020. aastal toimus juba neljas Hüppelaud, seekord esimest korda täielikult virtuaalselt, kõik said kokku distantsilt, ent seda sama suure innu ja ideega kui alati.</p>
             </div>
           </article>
 
           <article class="event-card event-card--compact" style="--card-bg:rgba(60,60,60,0.08); --card-title:#3A3A3A;">
             <div class="event-info">
-              <h3>Hüppelaud 2019 <span class="edition-tag">Edition 3</span></h3>
+              <h3>Hüppelaud 2019 <span class="edition-tag">#3</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2019.meta">Tehnopol, Tallinn</p>
-              <p class="event-desc" data-i18n="events.huppelaud2019.desc">Tehnopolis toimunud Hüppelaud 2019 pakkus töötubasid esitlusoskustest, andmeanalüüsist, tehisintellektist ja blockchainist ekspertidega nagu Sten Tamkivi, Liis Lepik ja Rene Trisberg. Kolmandaks õhtuks olid valmis juba sellised tooted nagu geomeetriaõpe Math 3D ja õpilasfirmade platvorm Huub, ning SpacierX tiim uuris koguni, kuidas oma raketti orbiidile lennutada — päeva lõpetas ootamatu sportlik vaheldus: kriketimäng Tallinna hipodroomil.</p>
+              <p class="event-desc" data-i18n="events.huppelaud2019.desc">Tehnopolis toimunud Hüppelaud 2019 pakkus töötubasid esitlusoskustest, andmeanalüüsist, tehisintellektist ja blockchainist ekspertidega nagu Sten Tamkivi, Liis Lepik ja Rene Trisberg. Kolmandaks õhtuks olid valmis juba sellised tooted nagu geomeetriaõpe Math 3D ja õpilasfirmade platvorm Huub, ning SpacierX tiim uuris koguni, kuidas oma raketti orbiidile lennutada, päeva lõpetas ootamatu sportlik vaheldus: kriketimäng Tallinna hipodroomil.</p>
             </div>
           </article>
 
           <article class="event-card event-card--compact" style="--card-bg:rgba(79,197,138,0.15); --card-title:#4FC58A;">
             <div class="event-info">
-              <h3>Hüppelaud 2018 <span class="edition-tag">Edition 2</span></h3>
+              <h3>Hüppelaud 2018 <span class="edition-tag">#2</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2018.meta">Lift99, Tallinn</p>
             </div>
           </article>
 
           <article class="event-card event-card--compact" style="--card-bg:rgba(108,33,209,0.10); --card-title:#6C21D1;">
             <div class="event-info">
-              <h3>Hüppelaud 2017 <span class="edition-tag">Edition 1</span></h3>
+              <h3>Hüppelaud 2017 <span class="edition-tag">#1</span></h3>
               <p class="event-meta" data-i18n="events.huppelaud2017.meta">Spark Makerlab, Tartu</p>
             </div>
           </article>
@@ -802,7 +801,7 @@
       <div class="support-donate" id="donate" data-track-section="donate">
         <h3 data-i18n="support.donateHeading">Kasvatame koos Eesti järgmise põlvkonna leiutajaid ja tegijaid</h3>
 
-        <p class="donate-tax-note"><span class="tax-note-icon" aria-hidden="true">✓</span><span data-i18n="support.taxNote">Sinu toetus on tulumaksusoodustusega — saad selle oma tuludeklaratsioonis maha arvata.</span></p>
+        <p class="donate-tax-note"><span class="tax-note-icon" aria-hidden="true"></span><span data-i18n="support.taxNote">Sinu toetus on tulumaksusoodustusega, saad selle oma tuludeklaratsioonis maha arvata.</span></p>
 
         <div class="donate-tiers">
           <a class="tier-card" href="https://donate.stripe.com/cNi7sLb5tf2216i1AO7Zu03" target="_blank" rel="noopener noreferrer">
@@ -919,7 +918,7 @@
     <article class="team-card">
       <header class="team-card-head">
         <h2 class="section-title" data-i18n="team.title">Suhtleme</h2>
-        <p class="team-intro" data-i18n="team.intro">Hüppelaud on paljude inimeste ühine töö — siin tutvustan end mina, Hüppelaua peakorraldaja, kelle elu see suvekool kunagi muutis ja kes nüüd annab sama kogemuse edasi järgmisele põlvkonnale.</p>
+        <p class="team-intro" data-i18n="team.intro">Hüppelaud on paljude inimeste ühine töö, siin tutvustan end mina, Hüppelaua peakorraldaja, kelle elu see suvekool kunagi muutis ja kes nüüd annab sama kogemuse edasi järgmisele põlvkonnale.</p>
       </header>
       <div class="team-person">
         <img class="team-avatar" src="/assets/images/team-mihkel-annus.jpg" alt="Mihkel Annus">
@@ -1040,7 +1039,7 @@
 <!-- Cloudflare lets browsers cache CSS/JS for 4 hours: bump ?v= whenever
      styles.css, analytics.js or script.js change, then run tools/build_i18n.py. -->
 <script src="/analytics.js?v=20261025"></script>
-<script src="/script.js?v=20270189"></script>
-<script src="/fundraiser.js?v=20270189"></script>
+<script src="/script.js?v=20270192"></script>
+<script src="/fundraiser.js?v=20270192"></script>
 </body>
 </html>
