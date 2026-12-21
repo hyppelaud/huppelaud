@@ -25,7 +25,7 @@ var TRANSLATIONS = {
   "fr.fact1": { et: "aastat tegutsemist", en: "years of activity" },
   "fr.fact2n": { et: "Pea 1000", en: "Nearly 1,000" },
   "fr.fact2": { et: "noort osalenud", en: "young people took part" },
-  "fr.fact3": { et: "mentorit juhendanud", en: "mentors guided" },
+  "fr.fact3": { et: "mentorit kaasatud", en: "mentors involved" },
   "fr.story1Title": { et: "Hüppelaualt Microsofti häkatonile", en: "From Hüppelaud to the Microsoft hackathon" },
   "fr.story1Text": { et: "Viis meie noort käisid Microsofti globaalsel häkatonil ja tõid koju kaks auhinda.", en: "Five of our young people joined Microsoft’s global hackathon and came home with two awards." },
   "fr.read": { et: "Loe lugu →", en: "Read the story →" },
