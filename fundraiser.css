@@ -194,3 +194,7 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
 .fr .fr-mission-text { margin: 0; text-align: center; font: 400 clamp(22px, 5.4vw, 34px) "Obviously", sans-serif; font-variation-settings: "wght" 800, "wdth" 108; line-height: 1.2; color: var(--blue); }
 @media (min-width: 900px) { .fr-mission-photos img { aspect-ratio: 3 / 2; } .fr-mission-photos img:nth-child(2) { margin-top: 0; } .fr .fr-mission-text { max-width: 760px; margin: 0 auto; } }
 @media (min-width: 700px) { .fr-mission { grid-column: 1 / -1; } }
+@media (min-width: 900px) {
+  .fr-quotes { grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+  .fr-quote { display: flex; flex-direction: column; justify-content: space-between; }
+}
