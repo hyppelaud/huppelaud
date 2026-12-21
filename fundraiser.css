@@ -207,3 +207,9 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
 .fr-mission { gap: 0; margin-bottom: 0; }
 .fr .fr-mission-text { margin: clamp(48px, 9vw, 96px) auto clamp(56px, 10vw, 112px); font-size: clamp(26px, 6.4vw, 46px); line-height: 1.18; }
 @media (min-width: 900px) { .fr .fr-mission-text { max-width: 880px; } }
+.fr-mission-photos figure { margin: 0; flex: 0 0 82%; scroll-snap-align: center; display: grid; gap: 8px; }
+.fr-mission-photos figure img, .fr-mission-photos figure img:nth-child(n) { flex: none; width: 100%; scroll-snap-align: none; }
+.fr-mission-photos figure:nth-child(1) img { object-position: 50% 70%; }
+.fr-mission-photos figure:nth-child(3) img { object-position: 50% 35%; }
+.fr-mission-photos figcaption { font-size: 14px; font-weight: 600; color: var(--text-soft); text-align: center; }
+@media (min-width: 700px) { .fr-mission-photos figure { flex: none; } }
