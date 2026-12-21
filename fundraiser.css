@@ -198,3 +198,12 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
   .fr-quotes { grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
   .fr-quote { display: flex; flex-direction: column; justify-content: space-between; }
 }
+.fr-mission-photos { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.fr-mission-photos::-webkit-scrollbar { display: none; }
+.fr-mission-photos img, .fr-mission-photos img:nth-child(2) { flex: 0 0 82%; width: 82%; aspect-ratio: 4 / 3; margin-top: 0; object-fit: cover; scroll-snap-align: center; border-radius: 18px; }
+.fr-mission-photos img:nth-child(1) { object-position: 50% 70%; }
+.fr-mission-photos img:nth-child(3) { object-position: 50% 35%; }
+@media (min-width: 700px) { .fr-mission-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; } .fr-mission-photos img, .fr-mission-photos img:nth-child(2) { width: 100%; } }
+.fr-mission { gap: 0; margin-bottom: 0; }
+.fr .fr-mission-text { margin: clamp(48px, 9vw, 96px) auto clamp(56px, 10vw, 112px); font-size: clamp(26px, 6.4vw, 46px); line-height: 1.18; }
+@media (min-width: 900px) { .fr .fr-mission-text { max-width: 880px; } }
