@@ -4,6 +4,7 @@
 //   python3 tools/build_i18n.py
 var TRANSLATIONS = {
   "projects.title": { et: "Hüppelaual loodud projektid", en: "Projects built at Hüppelaud" },
+  "projects.desc": { et: "Meie häkatonidel on kümne aastaga loodud üle 200 projekti. Siin on mõned näited.", en: "Over 200 projects have been created at our hackathons in ten years. Here are some examples." },
   "proj.1": { et: "Sõrmejäljega avanev seljakott", en: "Fingerprint-unlocking backpack" },
   "proj.2": { et: "Turvaliste rattateede kaart", en: "Map of safe cycling routes" },
   "proj.3": { et: "Geomeetria õppimine 3D-s", en: "Learning geometry in 3D" },
