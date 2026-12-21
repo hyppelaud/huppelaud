@@ -186,3 +186,11 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
   .fr-story div { padding: 24px 32px; }
   .fr-story strong { font-size: 24px; }
 }
+.fr .fr-purpose { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid rgba(var(--ink), 0.1); font-size: 15px; font-weight: 600; line-height: 1.4; }
+.fr-mission { display: grid; gap: 18px; margin-bottom: 8px; }
+.fr-mission-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.fr-mission-photos img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px; }
+.fr-mission-photos img:nth-child(2) { margin-top: 18px; }
+.fr .fr-mission-text { margin: 0; text-align: center; font: 400 clamp(22px, 5.4vw, 34px) "Obviously", sans-serif; font-variation-settings: "wght" 800, "wdth" 108; line-height: 1.2; color: var(--blue); }
+@media (min-width: 900px) { .fr-mission-photos img { aspect-ratio: 3 / 2; } .fr-mission-photos img:nth-child(2) { margin-top: 0; } .fr .fr-mission-text { max-width: 760px; margin: 0 auto; } }
+@media (min-width: 700px) { .fr-mission { grid-column: 1 / -1; } }
