@@ -127,3 +127,7 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
   .fr-about { grid-area: about; align-self: start; margin-top: 18px; max-width: 520px; }
   .fr .fr-about p { font-size: 16px; }
 }
+.fr-quote--2 { background: var(--hero-bg); color: var(--text); }
+.fr-quote--2 cite { opacity: 0.75; }
+@media (min-width: 700px) { .fr-covers { grid-column: 1 / -1; } }
+.fr-quotes { display: grid; gap: 14px; align-content: start; }
