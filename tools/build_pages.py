@@ -56,9 +56,9 @@ def body_osale(l):
             '\n    <p><a href="/en/hakatonid/">All hackathons</a> · <a href="/en/meist/">What is Hüppelaud?</a></p>')
 def body_toeta(l):
     if l == 'et':
-        t = ['Kuni 31. jaanuarini 2027 kahekordistab Skaala investeerimisfond iga annetuse.', 'Ühe noore osalemine Hüppelaual maksab 200 €.', 'Sinu toetus on tulumaksusoodustusega — saad selle oma tuludeklaratsioonis maha arvata.']
+        t = ['Kuni 31. jaanuarini 2027 kahekordistab Skaala investeerimisfond iga toetuse.', 'Ühe noore osalemine Hüppelaual maksab 200 €.', 'Sinu toetus on tulumaksusoodustusega — saad selle oma tuludeklaratsioonis maha arvata.']
         h2 = 'Vali summa'; per = 'Skaala toel'; cta = 'Toeta'
-        more = '<p>Soovid anda muu summa või teha makse käsitsi? <a href="/#toeta">Ava annetuse kaart</a>. Küsimuste korral kirjuta <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>.</p>'
+        more = '<p>Soovid anda muu summa või teha makse käsitsi? <a href="/#toeta">Ava toetuse kaart</a>. Küsimuste korral kirjuta <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>.</p>'
         why = '<h2>Mida sinu toetus võimaldab?</h2>' + '<p>%s</p>' % tr('support.p2', 'et')
     else:
         t = ['Until 31 January 2027, the Skaala investment fund doubles every donation.', 'One participant\'s spot at Hüppelaud costs €200.', 'Your donation is tax-deductible — you can deduct it in your income tax return.']
@@ -78,7 +78,7 @@ PAGES = {
    et=('Osale Hüppelaual – noorte tehnoloogia- ja ettevõtlushäkaton', 'Osale Hüppelaual', 'Kuidas osaleda Hüppelaual? 14–19-aastastele noortele, varasem kogemus pole vajalik. Järgmine häkaton: Talvine Hüppelaud 25.–27.02.2027.'),
    en=('Take part in Hüppelaud – youth technology & entrepreneurship hackathon', 'Take part in Hüppelaud', 'How to take part in Hüppelaud? For 14–19-year-olds, no previous experience needed. Next hackathon: Winter Hüppelaud, 25–27 February 2027.')),
  'toeta': dict(body=body_toeta, img='/assets/images/fundraiser-card.jpg',
-   et=('Toeta Hüppelauda – Skaala kahekordistab iga annetuse', 'Toeta Hüppelauda', 'Toeta Hüppelauda 31.01.2027 -ni: Skaala investeerimisfond kahekordistab iga annetuse. Ühe noore osalemine maksab 200 €. Annetus on tulumaksusoodustusega.'),
+   et=('Toeta Hüppelauda – Skaala kahekordistab iga toetuse', 'Toeta Hüppelauda', 'Toeta Hüppelauda 31.01.2027 -ni: Skaala investeerimisfond kahekordistab iga toetuse. Ühe noore osalemine maksab 200 €. Toetus on tulumaksusoodustusega.'),
    en=('Support Hüppelaud – Skaala matches every donation', 'Support Hüppelaud', 'Support Hüppelaud until 31 January 2027: the Skaala investment fund doubles every donation. One participant\'s spot costs €200. Donations are tax-deductible.')),
 }
 STYLE = '''<style>

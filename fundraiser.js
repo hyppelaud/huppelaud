@@ -32,7 +32,7 @@
     et: {
       sum: function (n) { return money(n) + " sinult + " + money(n) + " Skaalalt"; },
       total: function (n) { return "Kokku " + money(n); },
-      solo: function (n) { return "Sinu annetus " + money(n); },
+      solo: function (n) { return "Sinu toetus " + money(n); },
       note: function (n, total) {
         var cost = CONFIG.costPerParticipant;
         if (total >= cost * 2) return "Katab " + Math.floor(total / cost) + " noore osaluse!";
@@ -41,15 +41,15 @@
         if (total === cost / 2) return "See katab poole ühe noore osaluskulust.";
         return "See katab " + Math.round(total / cost * 100) + "% ühe noore osaluskulust.";
       },
-      cta: function (n) { return "Anneta " + money(n) + " →"; },
+      cta: function (n) { return "Toeta " + money(n) + " →"; },
       ctaEmpty: "Sisesta summa",
       emptyNote: "Skaala lisab sama palju juurde.",
-      trust: "Turvaline ühekordne annetus Stripe’i kaudu",
-      trustBank: "Selle summa saad praegu annetada pangaülekandega.",
+      trust: "Turvaline ühekordne toetus Stripe’i kaudu",
+      trustBank: "Selle summa saad praegu toetada pangaülekandega.",
       bad: "Sisesta vähemalt " + CONFIG.minAmount + " € (näiteks 12,50).",
       days: function (d) { return d === 0 ? "Viimane päev" : d + (d === 1 ? " päev jäänud" : " päeva jäänud"); },
       pct: function (p) { return p + "% eesmärgist"; },
-      donors: function (n) { return n + (n === 1 ? " annetaja" : " annetajat"); },
+      donors: function (n) { return n + (n === 1 ? " toetaja" : " toetajat"); },
       funded: function (n) { return "Koos Skaala toega katab see juba " + n + " noore osaluse."; },
       over: "Kampaania on lõppenud"
     },

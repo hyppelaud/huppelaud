@@ -13,14 +13,14 @@ ROOT = Path(__file__).resolve().parent.parent
 L = {
     "et": dict(
         base="", home="/", other="/en/10/", other_name="In English", other_code="en",
-        title="Hüppelaud 10 – anneta, Skaala kahekordistab",
-        desc="Aita järgmisel noorel teha oma suur hüpe. Kuni 31. jaanuarini kahekordistab Skaala iga sinu annetuse.",
+        title="Hüppelaud 10 – toeta, Skaala kahekordistab",
+        desc="Aita järgmisel noorel teha oma suur hüpe. Kuni 31. jaanuarini kahekordistab Skaala iga sinu toetuse.",
         faq_title="Korduma kippuvad küsimused",
         faq=[
-            ("Kuidas annetuse kahekordistamine käib?", "Kuni 31. jaanuarini 2027 paneb Skaala investeerimisfond sinu annetatud summale juurde sama palju."),
-            ("Kui palju maksab ühe noore osalemine?", "Ühe noore osalemine Hüppelaual maksab 200 €. 100 € suurune annetus koos Skaala toega katab selle täielikult."),
-            ("Kas saan annetada ka pangaülekandega?", "Jah. Konto andmed leiad annetusvormi alt lingilt „Eelistad pangaülekannet?“."),
-            ("Kas annetus on tulumaksusoodustusega?", "Jah. Ülekande puhul lisa selgitusse oma isikukood. Küsimuste korral kirjuta tere@huppelaud.eu."),
+            ("Kuidas toetuse kahekordistamine käib?", "Kuni 31. jaanuarini 2027 paneb Skaala investeerimisfond sinu toetatud summale juurde sama palju."),
+            ("Kui palju maksab ühe noore osalemine?", "Ühe noore osalemine Hüppelaual maksab 200 €. 100 € suurune toetus koos Skaala toega katab selle täielikult."),
+            ("Kas saan toetada ka pangaülekandega?", "Jah. Konto andmed leiad toetusvormi alt lingilt „Eelistad pangaülekannet?“."),
+            ("Kas toetus on tulumaksusoodustusega?", "Jah. Ülekande puhul lisa selgitusse oma isikukood. Küsimuste korral kirjuta tere@huppelaud.eu."),
             ("Mis on Hüppelaud?", "Alates 2017. aastast toimuv tehnoloogia- ja ettevõtlushäkaton 14–19-aastastele noortele."),
         ],
         about="Meist", cookies="Küpsiste seaded",
