@@ -519,7 +519,15 @@ document.addEventListener("DOMContentLoaded", function () {
         pressStart();
       }, { passive: true });
       pressCarousel.addEventListener("touchcancel", function () { pressX = null; pressStart(); }, { passive: true });
-      pressStart();
+      // On mobile, autoplay runs only while the news cards are on screen.
+      if (window.matchMedia("(max-width: 899px)").matches && "IntersectionObserver" in window) {
+        new IntersectionObserver(function (entries) {
+          if (entries[entries.length - 1].isIntersecting) pressStart();
+          else pressStop();
+        }, { threshold: 0.5 }).observe(pressCarousel);
+      } else {
+        pressStart();
+      }
     }
   }
 
