@@ -234,3 +234,10 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
 @media (max-width: 899px) { .fr-confetti.c2, .fr-confetti.c4 { display: none; } }
 .fr-left > .fr-match, .fr-hero > .fr-match { order: 1; }
 @media (min-width: 900px) { .fr-left > .fr-match { order: 0; } }
+@media (max-width: 899px) {
+  .fr-intro { order: 1; }
+  .fr-about { order: 2; }
+  .fr-left > .fr-match { order: 3; }
+  .fr-form { order: 4; }
+  .fr-hero > .fr-progress { order: 5; }
+}
