@@ -131,7 +131,7 @@ def main():
     for lang, t in L.items():
         src = (ROOT / ("en/index.html" if lang == "en" else "index.html")).read_text(encoding="utf-8")
         block = re.search(r"[ \t]*<!-- fund:start.*?<!-- fund:end -->\n", src, re.S).group(0)
-        block = block.replace('<h2 class="fr-title"', '<h1 class="fr-title"').replace("</h2>\n        <p class=\"fr-match\"", "</h1>\n        <p class=\"fr-match\"")
+        block = block.replace('<h2 class="fr-title"', '<h1 class="fr-title"').replace("</h2>\n      </div>\n      <div class=\"fr-about\"", "</h1>\n      </div>\n      <div class=\"fr-about\"")
         sticky = re.search(r'<a class="fr-sticky".*?</a>\n', src).group(0)
         faq = "".join(f"    <details><summary>{q}</summary><p>{a}</p></details>\n" for q, a in t["faq"])
         extra = f'\n  <section class="c-faq">\n    <h2>{t["faq_title"]}</h2>\n{faq}  </section>\n'

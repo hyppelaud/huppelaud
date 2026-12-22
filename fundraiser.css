@@ -232,3 +232,5 @@ body.fr-has-sticky { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px
 .fr-sticker-text { font-size: 10px; } .fr-sticker-text b { font-size: 31px; }
 @media (min-width: 900px) { .fr-sticker-text { font-size: 17px; } .fr-sticker-text b { font-size: 52px; } .fr-sticker { top: -34px; } }
 @media (max-width: 899px) { .fr-confetti.c2, .fr-confetti.c4 { display: none; } }
+.fr-left > .fr-match, .fr-hero > .fr-match { order: 1; }
+@media (min-width: 900px) { .fr-left > .fr-match { order: 0; } }
