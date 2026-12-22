@@ -56,7 +56,7 @@ var TRANSLATIONS = {
   "fr.sticker1": { et: "10", en: "10" },
   "fr.sticker2": { et: "aastat!", en: "years!" },
   "fr.title": { et: "Aita järgmisel noorel teha oma suur hüpe.", en: "Help the next young person take their big leap." },
-  "fr.match": { et: "Kuni 31. jaanuarini kahekordistab Skaala iga sinu toetuse.", en: "Until 31 January, Skaala doubles every donation you make." },
+  "fr.match": { et: "Anna meile hoogu! Kuni 31. jaanuarini kahekordistab Skaala iga sinu toetuse.", en: "Give us a boost! Until 31 January, Skaala doubles every donation you make." },
   "fr.other": { et: "Muu", en: "Other" },
   "fr.bankSummary": { et: "Eelistad pangaülekannet?", en: "Prefer a bank transfer?" },
   "fr.bankName": { et: "Saaja", en: "Recipient" },

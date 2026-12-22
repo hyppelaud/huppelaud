@@ -43,7 +43,7 @@
         if (total === cost / 2) return "See katab poole ühe noore osaluskulust.";
         return "See katab " + Math.round(total / cost * 100) + "% ühe noore osaluskulust.";
       },
-      cta: function (n) { return "Toeta " + money(n) + " →"; },
+      cta: function () { return "Anna meile hoogu →"; },
       ctaEmpty: "Sisesta summa",
       emptyNote: "Skaala lisab sama palju juurde.",
       trust: "Turvaline ühekordne toetus Stripe’i kaudu",
@@ -67,7 +67,7 @@
         if (total === cost / 2) return "That covers half of one young person’s place.";
         return "That covers " + Math.round(total / cost * 100) + "% of one young person’s place.";
       },
-      cta: function (n) { return "Donate " + money(n) + " →"; },
+      cta: function () { return "Give us a boost →"; },
       ctaEmpty: "Enter an amount",
       emptyNote: "Skaala adds the same amount.",
       trust: "Secure one-time donation via Stripe",
