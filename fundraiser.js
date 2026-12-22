@@ -37,7 +37,7 @@
       solo: function (n) { return "Sinu toetus " + money(n); },
       note: function (n, total) {
         var cost = CONFIG.costPerParticipant;
-        if (total >= cost * 2) return "Katab " + Math.floor(total / cost) + " noore osaluse!";
+        if (total >= cost * 2) return "Katab " + Math.floor(total / cost) + " noore osalemise!";
         if (total >= cost) return "Ühe noore osalemine on täielikult kaetud!";
         if (total === cost / 4) return "See katab veerandi ühe noore osaluskulust.";
         if (total === cost / 2) return "See katab poole ühe noore osaluskulust.";
@@ -52,7 +52,7 @@
       days: function (d) { return d === 0 ? "Viimane päev" : d + (d === 1 ? " päev jäänud" : " päeva jäänud"); },
       pct: function (p) { return p + "% eesmärgist"; },
       donors: function (n) { return n + (n === 1 ? " toetaja" : " toetajat"); },
-      funded: function (n) { return "Kogutud summa katab juba " + n + " noore osaluse."; },
+      funded: function (n) { return "Kogutud summa katab juba " + n + " noore osalemise."; },
       over: "Kampaania on lõppenud"
     },
     en: {
