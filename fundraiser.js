@@ -1,9 +1,9 @@
 // Fundraiser used on the homepage (#toeta) and on /10. Loaded after analytics.js.
 (function () {
   var CONFIG = {
-    // Goal is the TOTAL including Skaala's match; baseline = 2026 donations + Skaala match carried into this campaign.
+    // Goal is the TOTAL including Skaala's match; baseline = 1955 € received in 2026 (donations + Skaala grant); the last 2 x 10 € (Nov, Dec) are counted once, not yet doubled by Skaala.
     goal: 30000,
-    baseline: 2000,
+    baseline: 1955,
     // Skaala 1:1 match. cap: set in euros only if the agreement has one.
     match: { deadline: "2027-01-31T23:59:59+02:00", deadlineDay: "2027-01-31", cap: null },
     costPerParticipant: 200,
