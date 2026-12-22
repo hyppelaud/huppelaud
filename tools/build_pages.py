@@ -12,13 +12,13 @@ STRIPE = {'10': 'https://donate.stripe.com/cNi7sLb5tf2216i1AO7Zu03', '25': 'http
 NAV = {'et': [('/meist/', 'Meist'), ('/hakatonid/', 'Häkatonid'), ('/osale/', 'Osale'), ('/toeta/', 'Toeta')],
        'en': [('/en/meist/', 'About us'), ('/en/hakatonid/', 'Hackathons'), ('/en/osale/', 'Take part'), ('/en/toeta/', 'Donate')]}
 EVENTS = [
- ('Talvine Hüppelaud 2027', 'Winter Hüppelaud 2027', '25.–27. veebruar 2027', '25–27 February 2027', 'Estonian Business School, Tallinn', 'Estonian Business School, Tallinn'),
- ('Hüppelaud 2026 (10. kord)', 'Hüppelaud 2026 (10th edition)', '22.–25. juuli 2026', '22–25 July 2026', 'Sepikoja galerii, Tallinn', 'Sepikoja gallery, Tallinn'),
- ('Lumelaud 2026', 'Lumelaud 2026', '26.–28. veebruar 2026', '26–28 February 2026', 'Tallinn', 'Tallinn'),
- ('Hüppelaud 2025', 'Hüppelaud 2025', '3.–8. august 2025', '3–8 August 2025', 'Kuressaare Ametikool', 'Kuressaare Vocational School'),
- ('Lumelaud 2025', 'Lumelaud 2025', '26.–28. veebruar 2025', '26–28 February 2025', 'Vabamu, Tallinn', 'Vabamu, Tallinn'),
- ('Hüppelaud 2024', 'Hüppelaud 2024', '5.–9. august 2024', '5–9 August 2024', 'Viljandi Kutseõppekeskus', 'Viljandi Vocational Education Centre'),
- ('Hüppelaud 2023', 'Hüppelaud 2023', '30. juuli – 4. august 2023', '30 July – 4 August 2023', 'kood/Jõhvi', 'kood/Jõhvi'),
+ ('Talvine Hüppelaud 2027', 'Winter Hüppelaud 2027', '25.-27. veebruar 2027', '25-27 February 2027', 'Estonian Business School, Tallinn', 'Estonian Business School, Tallinn'),
+ ('Hüppelaud 2026 (10. kord)', 'Hüppelaud 2026 (10th edition)', '22.-25. juuli 2026', '22-25 July 2026', 'Sepikoja galerii, Tallinn', 'Sepikoja gallery, Tallinn'),
+ ('Lumelaud 2026', 'Lumelaud 2026', '26.-28. veebruar 2026', '26-28 February 2026', 'Tallinn', 'Tallinn'),
+ ('Hüppelaud 2025', 'Hüppelaud 2025', '3.-8. august 2025', '3-8 August 2025', 'Kuressaare Ametikool', 'Kuressaare Vocational School'),
+ ('Lumelaud 2025', 'Lumelaud 2025', '26.-28. veebruar 2025', '26-28 February 2025', 'Vabamu, Tallinn', 'Vabamu, Tallinn'),
+ ('Hüppelaud 2024', 'Hüppelaud 2024', '5.-9. august 2024', '5-9 August 2024', 'Viljandi Kutseõppekeskus', 'Viljandi Vocational Education Centre'),
+ ('Hüppelaud 2023', 'Hüppelaud 2023', '30. juuli - 4. august 2023', '30 July - 4 August 2023', 'kood/Jõhvi', 'kood/Jõhvi'),
  ('Hüppelaud 2022', 'Hüppelaud 2022', '2022', '2022', 'PROTO Avastustehas, Tallinn', 'PROTO Discovery Factory, Tallinn'),
  ('Hüppelaud 2021', 'Hüppelaud 2021', '2021', '2021', 'Virtuaalne', 'Virtual'),
  ('Hüppelaud 2020', 'Hüppelaud 2020', '2020', '2020', 'Virtuaalne', 'Virtual'),
@@ -45,14 +45,14 @@ def body_hakatonid(l):
 def body_osale(l):
     if l == 'et':
         return ('<p>Hüppelaual osalemiseks ei ole vaja varasemat tehnoloogia- ega ettevõtluskogemust, oma meeskonda või valmis ideed. Piisab uudishimust, pealehakkamisest ja soovist midagi ise ära teha.</p>'
-                '\n    <h2>Kes saab osaleda?</h2><p>Hüppelaual osalevad 14–19-aastased noored üle Eesti.</p>'
+                '\n    <h2>Kes saab osaleda?</h2><p>Hüppelaual osalevad 14-19-aastased noored üle Eesti.</p>'
                 '\n    <h2>Mis toimub?</h2><p>Mõne päeva jooksul moodustavad noored meeskonnad, mõtlevad välja uusi tooteid ja ehitavad mentorite toel oma ideedest esimesed töötavad prototüübid.</p>'
-                '\n    <h2>Järgmine häkaton</h2><p><strong>Talvine Hüppelaud 2027</strong>, 25.–27. veebruar 2027, Estonian Business School, Tallinn. Registreerimine algab varsti — jälgi meid <a href="https://www.instagram.com/huppelaud/" rel="noopener">Instagramis</a> või kirjuta <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>.</p>'
+                '\n    <h2>Järgmine häkaton</h2><p><strong>Talvine Hüppelaud 2027</strong>, 25.-27. veebruar 2027, Estonian Business School, Tallinn. Registreerimine algab varsti — jälgi meid <a href="https://www.instagram.com/huppelaud/" rel="noopener">Instagramis</a> või kirjuta <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>.</p>'
                 '\n    <p><a href="/hakatonid/">Kõik häkatonid</a> · <a href="/meist/">Mis on Hüppelaud?</a></p>')
     return ('<p>No previous technology or business experience, team or ready-made idea is needed to take part in Hüppelaud. Curiosity, initiative and the wish to make something yourself are enough.</p>'
-            '\n    <h2>Who can take part?</h2><p>Hüppelaud is for 14–19-year-olds from all over Estonia.</p>'
+            '\n    <h2>Who can take part?</h2><p>Hüppelaud is for 14-19-year-olds from all over Estonia.</p>'
             '\n    <h2>What happens?</h2><p>Over a few days, young people form teams, come up with new products and, with the help of mentors, build the first working prototypes of their ideas.</p>'
-            '\n    <h2>Next hackathon</h2><p><strong>Winter Hüppelaud 2027</strong>, 25–27 February 2027, Estonian Business School, Tallinn. Registration opens soon — follow us on <a href="https://www.instagram.com/huppelaud/" rel="noopener">Instagram</a> or write to <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>.</p>'
+            '\n    <h2>Next hackathon</h2><p><strong>Winter Hüppelaud 2027</strong>, 25-27 February 2027, Estonian Business School, Tallinn. Registration opens soon — follow us on <a href="https://www.instagram.com/huppelaud/" rel="noopener">Instagram</a> or write to <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>.</p>'
             '\n    <p><a href="/en/hakatonid/">All hackathons</a> · <a href="/en/meist/">What is Hüppelaud?</a></p>')
 def body_toeta(l):
     if l == 'et':
@@ -69,17 +69,17 @@ def body_toeta(l):
     return '<p>%s</p><p>%s</p><p>%s</p>\n    <h2>%s</h2>\n    <div class="page-tiers">\n      %s</div>\n    %s\n    %s' % (t[0], t[1], t[2], h2, tiers, more, why)
 PAGES = {
  'meist': dict(body=body_meist, img='/assets/images/huppelaud-droonihakaton-fpv-prillid.jpg',
-   et=('Meist – Mis on Hüppelaud? | Hüppelaud noortehäkaton', 'Mis on Hüppelaud?', 'Hüppelaud on alates 2017 toimuv noorte tehnoloogia- ja ettevõtlushäkaton: 14–19-aastased, mentorid, prototüübid. Loe meie loo ja eesmärkide kohta.'),
-   en=('About us – What is Hüppelaud? | Youth hackathon in Estonia', 'What is Hüppelaud?', 'Hüppelaud is Estonia\'s youth technology and entrepreneurship hackathon since 2017: 14–19-year-olds, mentors, working prototypes. Read our story and goals.')),
+   et=('Meist: Mis on Hüppelaud? | Hüppelaud noortehäkaton', 'Mis on Hüppelaud?', 'Hüppelaud on alates 2017 toimuv noorte tehnoloogia- ja ettevõtlushäkaton: 14-19-aastased, mentorid, prototüübid. Loe meie loo ja eesmärkide kohta.'),
+   en=('About us: What is Hüppelaud? | Youth hackathon in Estonia', 'What is Hüppelaud?', 'Hüppelaud is Estonia\'s youth technology and entrepreneurship hackathon since 2017: 14-19-year-olds, mentors, working prototypes. Read our story and goals.')),
  'hakatonid': dict(body=body_hakatonid, img='/assets/images/lumelaud-2027-mark.png',
-   et=('Häkatonid – Hüppelaud ja Lumelaud 2017–2027', 'Häkatonid', 'Hüppelaua ja Lumelaua häkatonid 2017–2027: kuupäevad, asukohad ja järgmine Talvine Hüppelaud 25.–27. veebruaril 2027 Estonian Business Schoolis.'),
-   en=('Hackathons – Hüppelaud and Lumelaud 2017–2027', 'Hackathons', 'Hüppelaud and Lumelaud hackathons 2017–2027: dates, locations and the next Winter Hüppelaud on 25–27 February 2027 at Estonian Business School.')),
+   et=('Häkatonid: Hüppelaud ja Lumelaud 2017-2027', 'Häkatonid', 'Hüppelaua ja Lumelaua häkatonid 2017-2027: kuupäevad, asukohad ja järgmine Talvine Hüppelaud 25.-27. veebruaril 2027 Estonian Business Schoolis.'),
+   en=('Hackathons: Hüppelaud and Lumelaud 2017-2027', 'Hackathons', 'Hüppelaud and Lumelaud hackathons 2017-2027: dates, locations and the next Winter Hüppelaud on 25-27 February 2027 at Estonian Business School.')),
  'osale': dict(body=body_osale, img='/assets/images/huppelaud-noortehakaton-meeskonnatoo-sulearvutid.jpg',
-   et=('Osale Hüppelaual – noorte tehnoloogia- ja ettevõtlushäkaton', 'Osale Hüppelaual', 'Kuidas osaleda Hüppelaual? 14–19-aastastele noortele, varasem kogemus pole vajalik. Järgmine häkaton: Talvine Hüppelaud 25.–27.02.2027.'),
-   en=('Take part in Hüppelaud – youth technology & entrepreneurship hackathon', 'Take part in Hüppelaud', 'How to take part in Hüppelaud? For 14–19-year-olds, no previous experience needed. Next hackathon: Winter Hüppelaud, 25–27 February 2027.')),
+   et=('Osale Hüppelaual: noorte tehnoloogia- ja ettevõtlushäkaton', 'Osale Hüppelaual', 'Kuidas osaleda Hüppelaual? 14-19-aastastele noortele, varasem kogemus pole vajalik. Järgmine häkaton: Talvine Hüppelaud 25.-27.02.2027.'),
+   en=('Take part in Hüppelaud: youth technology & entrepreneurship hackathon', 'Take part in Hüppelaud', 'How to take part in Hüppelaud? For 14-19-year-olds, no previous experience needed. Next hackathon: Winter Hüppelaud, 25-27 February 2027.')),
  'toeta': dict(body=body_toeta, img='/assets/images/fundraiser-card.jpg',
-   et=('Toeta Hüppelauda – Skaala kahekordistab iga toetuse', 'Toeta Hüppelauda', 'Toeta Hüppelauda 31.01.2027 -ni: Skaala investeerimisfond kahekordistab iga toetuse. Ühe noore osalemine maksab 200 €. Toetus on tulumaksusoodustusega.'),
-   en=('Support Hüppelaud – Skaala matches every donation', 'Support Hüppelaud', 'Support Hüppelaud until 31 January 2027: the Skaala investment fund doubles every donation. One participant\'s spot costs €200. Donations are tax-deductible.')),
+   et=('Toeta Hüppelauda: Skaala kahekordistab iga toetuse', 'Toeta Hüppelauda', 'Toeta Hüppelauda 31.01.2027 -ni: Skaala investeerimisfond kahekordistab iga toetuse. Ühe noore osalemine maksab 200 €. Toetus on tulumaksusoodustusega.'),
+   en=('Support Hüppelaud: Skaala matches every donation', 'Support Hüppelaud', 'Support Hüppelaud until 31 January 2027: the Skaala investment fund doubles every donation. One participant\'s spot costs €200. Donations are tax-deductible.')),
 }
 STYLE = '''<style>
   .news-section { max-width: 720px; margin: 0 auto; padding: 90px 20px 60px; }

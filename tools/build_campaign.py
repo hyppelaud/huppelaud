@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 L = {
     "et": dict(
         base="", home="/", other="/en/10/", other_name="In English", other_code="en",
-        title="Hüppelaud 10 – toeta, Skaala kahekordistab",
+        title="Hüppelaud 10: toeta, Skaala kahekordistab",
         desc="Aita järgmisel noorel teha oma suur hüpe. Kuni 31. jaanuarini kahekordistab Skaala iga sinu toetuse.",
         faq_title="Korduma kippuvad küsimused",
         faq=[
@@ -21,7 +21,7 @@ L = {
             ("Kui palju maksab ühe noore osalemine?", "Ühe noore osalemine Hüppelaual maksab 200 €. 100 € suurune toetus koos Skaala toega katab selle täielikult."),
             ("Kas saan toetada ka pangaülekandega?", "Jah. Konto andmed leiad toetusvormi alt lingilt „Eelistad pangaülekannet?“."),
             ("Kas toetus on tulumaksusoodustusega?", "Jah. Ülekande puhul lisa selgitusse oma isikukood. Küsimuste korral kirjuta tere@huppelaud.eu."),
-            ("Mis on Hüppelaud?", "Alates 2017. aastast toimuv tehnoloogia- ja ettevõtlushäkaton 14–19-aastastele noortele."),
+            ("Mis on Hüppelaud?", "Alates 2017. aastast toimuv tehnoloogia- ja ettevõtlushäkaton 14-19-aastastele noortele."),
         ],
         about="Meist", cookies="Küpsiste seaded",
         thanks_title="Aitäh!", thanks="Aitäh, et aitad järgmisel noorel teha oma suure sammu edasi. Küsimuste korral kirjuta tere@huppelaud.eu.",
@@ -31,7 +31,7 @@ L = {
     ),
     "en": dict(
         base="/en", home="/en/", other="/10/", other_name="Eesti keeles", other_code="et",
-        title="Hüppelaud 10 – donate and Skaala matches it",
+        title="Hüppelaud 10: donate and Skaala matches it",
         desc="Help the next young person take their big leap. Until 31 January, Skaala doubles every donation you make.",
         faq_title="Frequently asked questions",
         faq=[
@@ -39,7 +39,7 @@ L = {
             ("What does one participant’s place cost?", "One young person’s place at Hüppelaud costs €200. A €100 donation with Skaala’s match covers it fully."),
             ("Can I donate by bank transfer?", "Yes. The account details are under “Prefer a bank transfer?” below the donation form."),
             ("Is the donation tax-deductible?", "Yes. For a transfer, add your Estonian personal ID code to the reference. Questions: tere@huppelaud.eu."),
-            ("What is Hüppelaud?", "A technology and entrepreneurship hackathon for 14–19-year-olds, running since 2017."),
+            ("What is Hüppelaud?", "A technology and entrepreneurship hackathon for 14-19-year-olds, running since 2017."),
         ],
         about="About us", cookies="Cookie settings",
         thanks_title="Thank you!", thanks="Thank you for helping the next young person take a step forward. Questions: tere@huppelaud.eu.",
