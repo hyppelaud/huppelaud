@@ -4,6 +4,12 @@ Run: python3 tools/build_pages.py   (then python3 tools/build_i18n.py is NOT nee
 import re, json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 js = open(os.path.join(ROOT, 'script.js'), encoding='utf-8').read()
+COOKIE_BANNER = {
+    'et': '<div class="cookie-consent" id="cookieConsent" role="dialog" aria-live="polite" aria-label="Küpsiste nõusolek" hidden>\n  <p>Küpsised aitavad meil saiti parandada ja kampaaniat tulemuslikumalt korraldada. Vali ise, mida lubad. Valiku saad igal ajal muuta jaluse lingist Küpsiste seaded.</p>\n  <label class="cookie-opt"><input type="checkbox" id="cookieAnalytics"><span class="cookie-opt-text"><strong>Analüütika</strong><span>Google Analytics näitab meile, kui palju külastajaid meil käib ja mis neid huvitab.</span></span></label>\n  <label class="cookie-opt"><input type="checkbox" id="cookieMarketing"><span class="cookie-opt-text"><strong>Turundus</strong><span>Meta (Facebook ja Instagram) piksel mõõdab, kui hästi meie reklaamid toimivad, ja aitab neid õigetele inimestele näidata. Meta saab andmeid sinu külastuse ja toetussumma kohta, aga mitte nime ega muid isikuandmeid.</span></span></label>\n  <div class="cookie-consent-actions">\n    <button type="button" class="btn btn-ghost-blue" id="cookieDecline">Keeldun kõigest</button>\n    <button type="button" class="btn btn-ghost-blue" id="cookieSave">Salvesta valik</button>\n    <button type="button" class="btn btn-primary" id="cookieAccept">Nõustun kõigega</button>\n  </div>\n</div>\n',
+    'en': '<div class="cookie-consent" id="cookieConsent" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>\n  <p>Cookies help us improve the site and run the campaign more effectively. Choose what you allow. You can change your choice any time with the Cookie settings link in the footer.</p>\n  <label class="cookie-opt"><input type="checkbox" id="cookieAnalytics"><span class="cookie-opt-text"><strong>Analytics</strong><span>Google Analytics shows us how many visitors we get and what interests them.</span></span></label>\n  <label class="cookie-opt"><input type="checkbox" id="cookieMarketing"><span class="cookie-opt-text"><strong>Marketing</strong><span>The Meta (Facebook and Instagram) pixel measures how well our ads work and helps show them to the right people. Meta receives data about your visit and donation amount, but not your name or other personal details.</span></span></label>\n  <div class="cookie-consent-actions">\n    <button type="button" class="btn btn-ghost-blue" id="cookieDecline">Decline all</button>\n    <button type="button" class="btn btn-ghost-blue" id="cookieSave">Save choice</button>\n    <button type="button" class="btn btn-primary" id="cookieAccept">Accept all</button>\n  </div>\n</div>\n',
+}
+
+
 def tr(key, lang):
     m = re.search(r'"%s": \{\s*et: "((?:[^"\\]|\\.)*)",\s*en: "((?:[^"\\]|\\.)*)"' % re.escape(key), js)
     return json.loads('"%s"' % m.group(1 if lang == 'et' else 2))
@@ -108,7 +114,8 @@ def build(slug, l):
     lang_href, lang_name, lang_code = (('/en/%s/' % slug), 'In English', 'en') if l == 'et' else (('/%s/' % slug), 'Eesti keeles', 'et')
     home = '/' if l == 'et' else '/en/'
     footer_copy = '© 2026 Hüppelaud'
-    cookie = ('Kasutame Google Analyticsit, et mõista, kui palju külastajaid meil käib ja millised leheküljed neid huvitavad. Kas lubad seda?', 'Keeldun', 'Nõustun', 'Küpsiste nõusolek') if l == 'et' else ('We use Google Analytics to understand how many visitors we have and which pages interest them. Do you allow this?', 'Decline', 'Accept', 'Cookie consent')
+    cookie_html = COOKIE_BANNER[l]
+    cookie_settings = 'Küpsiste seaded' if l == 'et' else 'Cookie settings'
     return f'''<!DOCTYPE html>
 <html lang="{l}">
 <head>
@@ -170,19 +177,12 @@ def build(slug, l):
       <p><a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a></p>
     </div>
   </div>
-  <nav class="site-links" aria-label="Hüppelaud">{nav}</nav>
+  <nav class="site-links" aria-label="Hüppelaud">{nav} <button type="button" class="link-btn" data-cookie-settings>{cookie_settings}</button></nav>
   <p class="footer-copy">{footer_copy}</p>
 </footer>
 
-<div class="cookie-consent" id="cookieConsent" role="dialog" aria-live="polite" aria-label="{cookie[3]}" hidden>
-  <p>{cookie[0]}</p>
-  <div class="cookie-consent-actions">
-    <button type="button" class="btn btn-ghost-blue" id="cookieDecline">{cookie[1]}</button>
-    <button type="button" class="btn btn-primary" id="cookieAccept">{cookie[2]}</button>
-  </div>
-</div>
-
-<script src="/analytics.js?v=20261025"></script>
+{cookie_html}
+<script src="/analytics.js?v=20270217"></script>
 </body>
 </html>
 '''

@@ -116,7 +116,7 @@ def page(lang, path, title, main, extra="", scripts="", robots="index, follow"):
 <footer class="c-foot">
   <p>Hüppelaud MTÜ · Reg nr. 80651415 · Narva mnt 26, Tallinn<br><a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a></p>
   <a href="{t['base']}/meist/">{t['about']}</a>
-  <button type="button" onclick="try{{localStorage.removeItem('huppelaud_analytics_consent')}}catch(e){{}}location.reload()">{t['cookies']}</button>
+  <button type="button" data-cookie-settings>{t['cookies']}</button>
 </footer>
 
 {cookie}

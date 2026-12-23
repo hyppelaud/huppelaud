@@ -128,12 +128,15 @@ var TRANSLATIONS = {
   "nav.cta": { et: "Osale", en: "Join" },
   "nav.donate": { et: "Toeta", en: "Donate" },
 
-  "cookie.text": {
-    et: "Kasutame Google Analyticsit, et mõista, kui palju külastajaid meil käib ja millised leheküljed neid huvitavad. Kas lubad seda?",
-    en: "We use Google Analytics to understand how many visitors we get and which pages interest them. Is that okay with you?"
-  },
-  "cookie.accept": { et: "Nõustun", en: "Accept" },
-  "cookie.decline": { et: "Keeldun", en: "Decline" },
+  "cookie.text": { et: "Küpsised aitavad meil saiti parandada ja kampaaniat tulemuslikumalt korraldada. Vali ise, mida lubad. Valiku saad igal ajal muuta jaluse lingist Küpsiste seaded.", en: "Cookies help us improve the site and run the campaign more effectively. Choose what you allow. You can change your choice any time with the Cookie settings link in the footer." },
+  "cookie.analyticsTitle": { et: "Analüütika", en: "Analytics" },
+  "cookie.analyticsText": { et: "Google Analytics näitab meile, kui palju külastajaid meil käib ja mis neid huvitab.", en: "Google Analytics shows us how many visitors we get and what interests them." },
+  "cookie.marketingTitle": { et: "Turundus", en: "Marketing" },
+  "cookie.marketingText": { et: "Meta (Facebook ja Instagram) piksel mõõdab, kui hästi meie reklaamid toimivad, ja aitab neid õigetele inimestele näidata. Meta saab andmeid sinu külastuse ja toetussumma kohta, aga mitte nime ega muid isikuandmeid.", en: "The Meta (Facebook and Instagram) pixel measures how well our ads work and helps show them to the right people. Meta receives data about your visit and donation amount, but not your name or other personal details." },
+  "cookie.decline": { et: "Keeldun kõigest", en: "Decline all" },
+  "cookie.save": { et: "Salvesta valik", en: "Save choice" },
+  "cookie.accept": { et: "Nõustun kõigega", en: "Accept all" },
+  "footer.cookies": { et: "Küpsiste seaded", en: "Cookie settings" },
   "cookie.aria": { et: "Küpsiste nõusolek", en: "Cookie consent" },
 
   "hero.title": { et: "Hoosloomed noortele", en: "Build sprints for young talent" },

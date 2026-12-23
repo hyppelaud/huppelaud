@@ -188,6 +188,10 @@
     }
     // Same tab on purpose: in-app browsers often break new windows.
     track("begin_checkout", { value: n, currency: "EUR" });
+    // Meta InitiateCheckout: sent when the visitor proceeds to Stripe (not a completed donation).
+    if (window.hlMetaTrack && Date.now() - (window.__lastCheckoutAt || 0) > 3000) {
+      if (window.hlMetaTrack("InitiateCheckout", { value: n, currency: "EUR", content_name: "Donation" }, "ic_" + Date.now())) window.__lastCheckoutAt = Date.now();
+    }
   }
   cta.addEventListener("click", go);
   $("frForm").addEventListener("submit", function (e) { e.preventDefault(); cta.click(); });

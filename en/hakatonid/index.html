@@ -12,7 +12,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="icon" type="image/png" href="/assets/images/favicon.png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
-<link rel="stylesheet" href="/styles.css?v=20270216">
+<link rel="stylesheet" href="/styles.css?v=20270217">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script src="/theme.js" defer></script>
 <meta property="og:type" content="website">
@@ -105,18 +105,21 @@
       <p><a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a></p>
     </div>
   </div>
-  <nav class="site-links" aria-label="Hüppelaud"><a href="/en/meist/">About us</a> <a href="/en/hakatonid/">Hackathons</a> <a href="/en/osale/">Take part</a> <a href="/en/toeta/">Donate</a></nav>
+  <nav class="site-links" aria-label="Hüppelaud"><a href="/en/meist/">About us</a> <a href="/en/hakatonid/">Hackathons</a> <a href="/en/osale/">Take part</a> <a href="/en/toeta/">Donate</a> <button type="button" class="link-btn" data-cookie-settings>Cookie settings</button></nav>
   <p class="footer-copy">© 2026 Hüppelaud</p>
 </footer>
 
 <div class="cookie-consent" id="cookieConsent" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
-  <p>We use Google Analytics to understand how many visitors we have and which pages interest them. Do you allow this?</p>
+  <p>Cookies help us improve the site and run the campaign more effectively. Choose what you allow. You can change your choice any time with the Cookie settings link in the footer.</p>
+  <label class="cookie-opt"><input type="checkbox" id="cookieAnalytics"><span class="cookie-opt-text"><strong>Analytics</strong><span>Google Analytics shows us how many visitors we get and what interests them.</span></span></label>
+  <label class="cookie-opt"><input type="checkbox" id="cookieMarketing"><span class="cookie-opt-text"><strong>Marketing</strong><span>The Meta (Facebook and Instagram) pixel measures how well our ads work and helps show them to the right people. Meta receives data about your visit and donation amount, but not your name or other personal details.</span></span></label>
   <div class="cookie-consent-actions">
-    <button type="button" class="btn btn-ghost-blue" id="cookieDecline">Decline</button>
-    <button type="button" class="btn btn-primary" id="cookieAccept">Accept</button>
+    <button type="button" class="btn btn-ghost-blue" id="cookieDecline">Decline all</button>
+    <button type="button" class="btn btn-ghost-blue" id="cookieSave">Save choice</button>
+    <button type="button" class="btn btn-primary" id="cookieAccept">Accept all</button>
   </div>
 </div>
 
-<script src="/analytics.js?v=20261025"></script>
+<script src="/analytics.js?v=20270217"></script>
 </body>
 </html>
