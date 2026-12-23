@@ -1286,6 +1286,7 @@ h3 { font-variation-settings: "wght" 700, "wdth" 120; }
   gap: 14px;
 }
 .cookie-consent[hidden] { display: none; }
+.cookie-consent p a { color: var(--blue); font-weight: 600; text-decoration: underline; white-space: nowrap; }
 .cookie-consent p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--text-soft); }
 .cookie-consent-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
 .cookie-opt { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.45; cursor: pointer; }
