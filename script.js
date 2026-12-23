@@ -136,6 +136,8 @@ var TRANSLATIONS = {
   "cookie.decline": { et: "Keeldun kõigest", en: "Decline all" },
   "cookie.save": { et: "Salvesta valik", en: "Save choice" },
   "cookie.accept": { et: "Nõustun kõigega", en: "Accept all" },
+  "footer.priv": { et: "Privaatsuspoliitika", en: "Privacy policy" },
+  "footer.privh": { et: "/privaatsus/", en: "/en/privaatsus/" },
   "footer.cookies": { et: "Küpsiste seaded", en: "Cookie settings" },
   "cookie.aria": { et: "Küpsiste nõusolek", en: "Cookie consent" },
 

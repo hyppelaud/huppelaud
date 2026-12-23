@@ -73,6 +73,38 @@ def body_toeta(l):
         why = '<h2>What your donation makes possible</h2>' + '<p>%s</p>' % tr('support.p2', 'en')
     tiers = ''.join('<a class="page-tier" href="%s" target="_blank" rel="noopener noreferrer"><strong>%s €</strong><span>= %d € %s</span><em>%s</em></a>\n      ' % (STRIPE[a], a, int(a) * 2, per, cta) for a in ('10', '25', '100'))
     return '<p>%s</p><p>%s</p><p>%s</p>\n    <h2>%s</h2>\n    <div class="page-tiers">\n      %s</div>\n    %s\n    %s' % (t[0], t[1], t[2], h2, tiers, more, why)
+def body_privaatsus(l):
+    if l == 'et':
+        return (
+ '<p>Viimati uuendatud: 23. detsember 2026.</p>'
+ '\n    <h2>Kes me oleme</h2><p>Isikuandmete vastutav töötleja on <strong>Hüppelaud MTÜ</strong> (registrikood 80651415, Narva mnt 26, Tallinn). Küsimustega kirjuta <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>.</p>'
+ '\n    <h2>Milliseid andmeid me kogume</h2>'
+ '<p><strong>Toetus.</strong> Kaarte- ja pangalingi makseid töötleb Stripe. Kaardiandmeid me ei näe ega salvesta. Stripe annab meile toetaja nime, e-posti aadressi (kui ta selle sisestab) ja summa. Pangaülekande korral näeme pangakontol ülekandja nime ja summat. Kasutame neid andmeid toetuse kinnitamiseks, aruandluseks ja tänamiseks.</p>'
+ '<p><strong>Kampaania statistika.</strong> Meie server loendab toetajate arvu ja kogutud summat. Seal hoitakse ainult summasid ja maksete tehnilisi tunnuseid, mitte toetajate nimesid ega kontaktandmeid.</p>'
+ '<p><strong>Kontakt.</strong> Kui kirjutad meile e-kirja, kasutame sinu aadressi ja sõnumit ainult vastamiseks.</p>'
+ '\n    <h2>Küpsised ja jälgimine</h2><p>Ilma sinu nõusolekuta ei lae me ühtegi analüütika- ega turundusvahendit. Esimesel külastusel saad valida eraldi kaks asja ja valiku igal ajal jaluse lingist <strong>Küpsiste seaded</strong> muuta või tagasi võtta.</p>'
+ '<ul class="page-list"><li><strong>Analüütika (Google Analytics).</strong> Näitab, kui palju külastajaid meil käib ja milliseid lehti vaadatakse. Andmeid töötleb Google, IP-aadressid anonüümistatakse.</li>'
+ '<li><strong>Turundus (Meta piksel).</strong> Mõõdab, kui hästi meie Facebooki ja Instagrami reklaamid toimivad, ja aitab neid õigetele inimestele näidata. Meta saab teada lehe vaatamise, toetusvormi avamise, Stripe\'i makselehele liikumise ja lõpetatud toetuse summa (eurodes). Meta ei saa sinu nime, e-posti ega muid toetaja andmeid.</li>'
+ '<li><strong>Instagrami eelvaade.</strong> Instagrami postitused laetakse alles siis, kui vajutad vastavale nupule. Siis ühendub sinu brauser Instagramiga.</li></ul>'
+ '\n    <h2>Kellega me andmeid jagame</h2><p>Andmeid töötlevad meie nimel Stripe (maksed), Cloudflare (veebileht ja statistika) ning sinu nõusolekul Google (analüütika) ja Meta (turundus). Osa neist töötleb andmeid väljaspool Euroopa Majanduspiirkonda, kus kasutatakse Euroopa Komisjoni standardlepingu klausleid või samaväärset kaitset. Andmeid ei müü me kellelegi.</p>'
+ '\n    <h2>Kui kaua me andmeid hoiame</h2><p>Raamatupidamisandmeid, sh toetuste kirjeid, hoiame seaduses nõutud aja (Eestis 7 aastat). Kirjavahetust hoiame niikaua, kuni see on vajalik. Analüütika- ja turundusandmete säilitamise tähtaja määravad Google ja Meta oma seadete järgi.</p>'
+ '\n    <h2>Sinu õigused</h2><p>Sul on õigus saada ülevaade oma andmetest, nõuda nende parandamist või kustutamist, piirata töötlemist, esitada vastuväide ja võtta nõusolek igal ajal tagasi. Kirjuta meile <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>. Kui leiad, et töötleme sinu andmeid valesti, võid pöörduda Andmekaitse Inspektsiooni poole (<a href="https://www.aki.ee" rel="noopener">aki.ee</a>).</p>'
+ '\n    <p><a href="/">Tagasi avalehele</a></p>')
+    return (
+ '<p>Last updated: 23 December 2026.</p>'
+ '\n    <h2>Who we are</h2><p>The data controller is <strong>Hüppelaud MTÜ</strong> (registry code 80651415, Narva mnt 26, Tallinn, Estonia). Questions: <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>.</p>'
+ '\n    <h2>What data we collect</h2>'
+ '<p><strong>Donations.</strong> Card and bank-link payments are processed by Stripe. We never see or store card details. Stripe gives us the donor\'s name, email address (if entered) and the amount. For bank transfers we see the sender\'s name and the amount on our bank account. We use this to confirm the donation, for accounting and to thank you.</p>'
+ '<p><strong>Campaign statistics.</strong> Our server counts donors and the total raised. It stores only amounts and technical payment identifiers, not donors\' names or contact details.</p>'
+ '<p><strong>Contact.</strong> If you email us, we use your address and message only to reply.</p>'
+ '\n    <h2>Cookies and tracking</h2><p>We load no analytics or marketing tool without your consent. On your first visit you can choose two things separately, and you can change or withdraw your choice at any time with the <strong>Cookie settings</strong> link in the footer.</p>'
+ '<ul class="page-list"><li><strong>Analytics (Google Analytics).</strong> Shows how many visitors we have and which pages are viewed. Data is processed by Google, and IP addresses are anonymised.</li>'
+ '<li><strong>Marketing (Meta pixel).</strong> Measures how well our Facebook and Instagram ads perform and helps show them to the right people. Meta learns about page views, opening the donation form, going to Stripe\'s payment page and the amount (in euros) of a completed donation. Meta does not receive your name, email or other donor details.</li>'
+ '<li><strong>Instagram preview.</strong> Instagram posts load only after you press the button. Your browser then connects to Instagram.</li></ul>'
+ '\n    <h2>Who we share data with</h2><p>Stripe (payments), Cloudflare (website and statistics) and, with your consent, Google (analytics) and Meta (marketing) process data on our behalf. Some of them process data outside the European Economic Area, relying on the European Commission\'s standard contractual clauses or equivalent safeguards. We do not sell data.</p>'
+ '\n    <h2>How long we keep data</h2><p>We keep accounting records, including donation records, for the period required by law (7 years in Estonia). We keep correspondence as long as needed. Retention of analytics and marketing data is set by Google and Meta under their own settings.</p>'
+ '\n    <h2>Your rights</h2><p>You have the right to access your data, have it corrected or deleted, restrict processing, object, and withdraw consent at any time. Write to <a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a>. If you believe we process your data unlawfully, you can contact the Estonian Data Protection Inspectorate (<a href="https://www.aki.ee" rel="noopener">aki.ee</a>).</p>'
+ '\n    <p><a href="/en/">Back to home</a></p>')
 PAGES = {
  'meist': dict(body=body_meist, img='/assets/images/huppelaud-droonihakaton-fpv-prillid.jpg',
    et=('Meist: Mis on Hüppelaud? | Hüppelaud noortehäkaton', 'Mis on Hüppelaud?', 'Hüppelaud on alates 2017 toimuv noorte tehnoloogia- ja ettevõtlushäkaton: 14-19-aastased, mentorid, prototüübid. Loe meie loo ja eesmärkide kohta.'),
@@ -83,6 +115,9 @@ PAGES = {
  'osale': dict(body=body_osale, img='/assets/images/huppelaud-noortehakaton-meeskonnatoo-sulearvutid.jpg',
    et=('Osale Hüppelaual: noorte tehnoloogia- ja ettevõtlushäkaton', 'Osale Hüppelaual', 'Kuidas osaleda Hüppelaual? 14-19-aastastele noortele, varasem kogemus pole vajalik. Järgmine häkaton: Talvine Hüppelaud 25.-27.02.2027.'),
    en=('Take part in Hüppelaud: youth technology & entrepreneurship hackathon', 'Take part in Hüppelaud', 'How to take part in Hüppelaud? For 14-19-year-olds, no previous experience needed. Next hackathon: Winter Hüppelaud, 25-27 February 2027.')),
+ 'privaatsus': dict(body=body_privaatsus, img='/assets/images/fundraiser-card.jpg',
+   et=('Privaatsuspoliitika: Hüppelaud', 'Privaatsuspoliitika', 'Kuidas Hüppelaud MTÜ töötleb isikuandmeid ja küpsiseid: toetused, Stripe, Google Analytics ja Meta piksel. Sinu õigused ja kontakt.'),
+   en=('Privacy policy: Hüppelaud', 'Privacy policy', 'How Hüppelaud MTÜ handles personal data and cookies: donations, Stripe, Google Analytics and the Meta pixel. Your rights and contact.')),
  'toeta': dict(body=body_toeta, img='/assets/images/fundraiser-card.jpg',
    et=('Toeta Hüppelauda: Skaala kahekordistab iga toetuse', 'Toeta Hüppelauda', 'Toeta Hüppelauda 31.01.2027 -ni: Skaala investeerimisfond kahekordistab iga toetuse. Ühe noore osalemine maksab 200 €. Toetus on tulumaksusoodustusega.'),
    en=('Support Hüppelaud: Skaala matches every donation', 'Support Hüppelaud', 'Support Hüppelaud until 31 January 2027: the Skaala investment fund doubles every donation. One participant\'s spot costs €200. Donations are tax-deductible.')),
@@ -115,6 +150,8 @@ def build(slug, l):
     home = '/' if l == 'et' else '/en/'
     footer_copy = '© 2026 Hüppelaud'
     cookie_html = COOKIE_BANNER[l]
+    privacy_href = '/privaatsus/' if l == 'et' else '/en/privaatsus/'
+    privacy_label = 'Privaatsuspoliitika' if l == 'et' else 'Privacy policy'
     cookie_settings = 'Küpsiste seaded' if l == 'et' else 'Cookie settings'
     return f'''<!DOCTYPE html>
 <html lang="{l}">
@@ -177,12 +214,12 @@ def build(slug, l):
       <p><a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a></p>
     </div>
   </div>
-  <nav class="site-links" aria-label="Hüppelaud">{nav} <button type="button" class="link-btn" data-cookie-settings>{cookie_settings}</button></nav>
+  <nav class="site-links" aria-label="Hüppelaud">{nav} <a href="{privacy_href}">{privacy_label}</a> <button type="button" class="link-btn" data-cookie-settings>{cookie_settings}</button></nav>
   <p class="footer-copy">{footer_copy}</p>
 </footer>
 
 {cookie_html}
-<script src="/analytics.js?v=20270217"></script>
+<script src="/analytics.js?v=20270218"></script>
 </body>
 </html>
 '''

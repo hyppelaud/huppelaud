@@ -146,4 +146,18 @@
   </url>
   <url><loc>https://huppelaud.eu/10/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://huppelaud.eu/en/10/</loc><lastmod>2026-12-21</lastmod></url>
+  <url>
+    <loc>https://huppelaud.eu/privaatsus/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="et" href="https://huppelaud.eu/privaatsus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://huppelaud.eu/en/privaatsus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://huppelaud.eu/en/privaatsus/"/>
+  </url>
+  <url>
+    <loc>https://huppelaud.eu/en/privaatsus/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="et" href="https://huppelaud.eu/privaatsus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://huppelaud.eu/en/privaatsus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://huppelaud.eu/en/privaatsus/"/>
+  </url>
 </urlset>

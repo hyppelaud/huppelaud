@@ -23,7 +23,7 @@ L = {
             ("Kas toetus on tulumaksusoodustusega?", "Jah. Ülekande puhul lisa selgitusse oma isikukood. Küsimuste korral kirjuta tere@huppelaud.eu."),
             ("Mis on Hüppelaud?", "Alates 2017. aastast toimuv tehnoloogia- ja ettevõtlushäkaton 14-19-aastastele noortele."),
         ],
-        about="Meist", cookies="Küpsiste seaded",
+        about="Meist", cookies="Küpsiste seaded", priv="Privaatsuspoliitika",
         thanks_title="Aitäh!", thanks="Aitäh, et aitad järgmisel noorel teha oma suure sammu edasi. Küsimuste korral kirjuta tere@huppelaud.eu.",
         back="Tagasi Hüppelaua lehele",
         social_title="Püsi meiega ühenduses", social_lead="Jälgi meid, et näha, mida Hüppelaual ehitatakse ja kuidas sinu toetus noorteni jõuab.",
@@ -41,7 +41,7 @@ L = {
             ("Is the donation tax-deductible?", "Yes. For a transfer, add your Estonian personal ID code to the reference. Questions: tere@huppelaud.eu."),
             ("What is Hüppelaud?", "A technology and entrepreneurship hackathon for 14-19-year-olds, running since 2017."),
         ],
-        about="About us", cookies="Cookie settings",
+        about="About us", cookies="Cookie settings", priv="Privacy policy",
         thanks_title="Thank you!", thanks="Thank you for helping the next young person take a step forward. Questions: tere@huppelaud.eu.",
         back="Back to Hüppelaud",
         social_title="Stay in touch", social_lead="Follow us to see what is being built at Hüppelaud and how your support reaches young people.",
@@ -116,6 +116,7 @@ def page(lang, path, title, main, extra="", scripts="", robots="index, follow"):
 <footer class="c-foot">
   <p>Hüppelaud MTÜ · Reg nr. 80651415 · Narva mnt 26, Tallinn<br><a href="mailto:tere@huppelaud.eu">tere@huppelaud.eu</a></p>
   <a href="{t['base']}/meist/">{t['about']}</a>
+  <a href="{t['base']}/privaatsus/">{t['priv']}</a>
   <button type="button" data-cookie-settings>{t['cookies']}</button>
 </footer>
 
