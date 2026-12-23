@@ -170,7 +170,7 @@ var TRANSLATIONS = {
   "events.lumelaud2027.tag": { et: "Registreerimine algab varsti", en: "Registration opens soon" },
   "events.lumelaud2027.badge": { et: "Järgmine Hüppelaud", en: "Next Hüppelaud" },
   "events.lumelaud2027.alt": { et: "Lumelaud talvine hoosloome", en: "Lumelaud winter hackathon" },
-  "events.lumelaud2027.meta": { et: "25.-27. veebruar  ✳  Estonian Business School", en: "25-27 February  ✳  Estonian Business School" },
+  "events.lumelaud2027.meta": { et: "25.-27. veebruar · Estonian Business School", en: "25-27 February · Estonian Business School" },
   "events.lumelaud2027.desc": {
     et: "Järgmine Hüppelaud toimub 25.-27. veebruaril 2027 Tallinnas. Kolm päeva ajurünnakuid, meeskonnatööd ja prototüüpimist noortele, kes tahavad proovile panna oma esimese idee.",
     en: "The next Hüppelaud takes place 25-27 February 2027 in Tallinn. Three days of brainstorming, teamwork and prototyping for young people who want to try out their first idea."
@@ -261,8 +261,8 @@ var TRANSLATIONS = {
     en: "Hüppelaud changed my life and got me into startups. I took part myself in 2018 and 2019, mentored in 2024 and 2025, and have led the organizing team since 2026. I studied at TUM in Germany and TU Delft in the Netherlands, have helped build multiple startups, and am a Wise 20 Under 20 (2020) alumnus. I currently work at SYNLAB."
   },
   "team.mihkel.credentials": {
-    et: "TUM & TU Delft  ✳  Wise 20 Under 20 (2020)",
-    en: "TUM & TU Delft  ✳  Wise 20 Under 20 (2020)  ✳  Currently at SYNLAB"
+    et: "TUM & TU Delft · Wise 20 Under 20 (2020)",
+    en: "TUM & TU Delft · Wise 20 Under 20 (2020) · Currently at SYNLAB"
   },
 
   "press.badge": { et: "Meedias", en: "In the news" },
