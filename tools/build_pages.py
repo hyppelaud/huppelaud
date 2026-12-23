@@ -242,7 +242,7 @@ def build(slug, l):
 </footer>
 
 {cookie_html}
-<script src="/analytics.js?v=20270222"></script>
+<script src="/analytics.js?v=20270223"></script>
 </body>
 </html>
 '''

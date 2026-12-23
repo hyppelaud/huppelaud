@@ -177,7 +177,7 @@ var TRANSLATIONS = {
   },
 
   "events.huppelaud2026.alt": { et: "Hüppelaud 2026 osalejad", en: "Hüppelaud 2026 participants" },
-  "events.huppelaud2026.meta": { et: "22.-25. juuli  ✳  Sepikoja galerii, Tallinn", en: "22-25 July  ✳  Sepikoja galerii, Tallinn" },
+  "events.huppelaud2026.meta": { et: "22.-25. juuli · Sepikoja galerii, Tallinn", en: "22-25 July · Sepikoja galerii, Tallinn" },
   "events.huppelaud2026.desc": {
     et: "Juba kümnendat korda toimunud Hüppelaud kogus 22.-25. juulini Tallinna Sepikoja galeriisse ligi 60 14-19-aastast noort, kes moodustasid nelja päevaga 14 meeskonda ja ehitasid ideedest esimesed töötavad prototüübid. Nädala jooksul jagasid kogemusi 13 mentorit tööstusest ja teadusest, külalisesinejana astus üles geneetik Lili Milani ning külastati ka Wise'i kontorit.",
     en: "Now in its 10th year, Hüppelaud brought together nearly 60 14-19 year-olds at Sepikoja galerii in Tallinn from July 22-25, who formed 14 teams over four days and built their first working prototypes from ideas. Throughout the week, 13 mentors from industry and academia shared their experience, geneticist Lili Milani spoke as a guest speaker, and the group visited Wise's office."
@@ -188,28 +188,28 @@ var TRANSLATIONS = {
     et: "Lumelaud 2026 tõi kokku 25 õpilast, kes lõid ajurünnakul 20 ideed ja moodustasid neist 7 meeskonda. Kolme päeva jooksul jagasid oma kogemusi külalisesinejad Karl Kiilaspää (bilt.me) ja Anastasia Pjatakova (Unsume), enne kui meeskonnad esitlesid oma valminud prototüüpe.",
     en: "Lumelaud 2026 brought together 25 students, who brainstormed 20 ideas and formed 7 teams. Over three days, guest speakers Karl Kiilaspää (bilt.me) and Anastasia Pjatakova (Unsume) shared their experience, before teams presented their finished prototypes."
   },
-  "events.lumelaud2026.meta": { et: "26.-28. veebruar  ✳  ruum Tallinn", en: "26-28 February  ✳  ruum Tallinn" },
+  "events.lumelaud2026.meta": { et: "26.-28. veebruar · ruum Tallinn", en: "26-28 February · ruum Tallinn" },
 
   "events.huppelaud2025.alt": { et: "Hüppelaud 2025 osalejad", en: "Hüppelaud 2025 participants" },
   "events.huppelaud2025.desc": {
     et: "Kuressaares kogunes 13 meeskonda, kes ehitasid 53 ideest välja põnevaid prototüüpe, alates tulega tuld kustutavast seadmest (Fyreball) kuni merekaablite vigastusi tuvastava lahenduseni (CUV). Nädala jooksul jagasid kogemusi 15 mentorit ja külalisesinejad Boltist, Modashist ja Lightyearist, ning osalejad hindasid suvekooli rekordiliste 9,3 punktiga kümnest.",
     en: "In Kuressaare, 13 teams turned 53 ideas into working prototypes, from a fire extinguisher that puts out fire with fire (Fyreball) to a solution for detecting underwater cable damage (CUV). Over the week, 15 mentors and guest speakers from Bolt, Modash, and Lightyear shared their experience, and participants rated the summer school a record 9.3 out of 10."
   },
-  "events.huppelaud2025.meta": { et: "3.-8. august  ✳  Kuressaare Ametikool", en: "3-8 August  ✳  Kuressaare Ametikool" },
+  "events.huppelaud2025.meta": { et: "3.-8. august · Kuressaare Ametikool", en: "3-8 August · Kuressaare Ametikool" },
 
   "events.lumelaud2025.alt": { et: "Lumelaud 2025 osalejad", en: "Lumelaud 2025 participants" },
   "events.lumelaud2025.desc": {
     et: "Kolmepäevasele Lumelaudale Vabamus tulid külla ka Soome organisatsiooni FinEst Future esindajad. Osalejad tutvusid Ampler Bike'i tootmisega ja said proovida VR-töötuba, enne kui viis meeskonda esitlesid oma valmis tooted, linnaruumi parandava kaardirakenduse Citymaxxing, toidu aegumist jälgiva Rimi laienduse, virtuaalse riietuse proovimise rakenduse Style Snap, teismeliste ajaplaneerimise abilise Zzzchedule ja õrnalt äratava unimaski LUMEA.",
     en: "Vabamu hosted the three-day Lumelaud winter school, joined by guests from Finland's FinEst Future. Participants toured Ampler Bike's production plant and tried a VR workshop, before five teams demoed their finished products, the city-improvement map Citymaxxing, food-expiry tracker Rimi App Extension, virtual outfit try-on Style Snap, teen time-management tool Zzzchedule, and gentle wake-up mask LUMEA."
   },
-  "events.lumelaud2025.meta": { et: "26.-28. veebruar  ✳  Vabamu", en: "26-28 February  ✳  Vabamu" },
+  "events.lumelaud2025.meta": { et: "26.-28. veebruar · Vabamu", en: "26-28 February · Vabamu" },
 
   "events.huppelaud2024.alt": { et: "Hüppelaud 2024 osalejad", en: "Hüppelaud 2024 participants" },
   "events.huppelaud2024.desc": {
     et: "Viljandi Kutseõppekeskuses veetsid osalejad nädala ehitades, arvuti, õmblusmasina ja treipingi taga, ning käisid õppimas Clevoni autonoomsete pakiautode tehases ja matkamas Ennuksemäel. Lõpuesitlustel said kõik kooskonnad oma tooted valmis, kui üllatuskülalisena jagas Bolti asutaja Markus Villig lugu, kuidas ta ettevõtte veel kooliõpilasena 5000-eurose laenuga käima lükkas.",
     en: "At Viljandi Vocational Training Centre, participants spent the week building, at computers, sewing machines, and lathes, and visited Clevon's autonomous delivery-robot factory and went hiking at Ennuksemäe. Every team finished their product for the final demos, where a surprise guest, Bolt founder Markus Villig, shared how he launched the company as a student with a €5,000 loan from his parents."
   },
-  "events.huppelaud2024.meta": { et: "5.-9. august  ✳  Viljandi Kutseõppekeskus", en: "5-9 August  ✳  Viljandi Kutseõppekeskus" },
+  "events.huppelaud2024.meta": { et: "5.-9. august · Viljandi Kutseõppekeskus", en: "5-9 August · Viljandi Kutseõppekeskus" },
 
   "events.huppelaud2023.alt": { et: "Hüppelaud 2023 osalejad", en: "Hüppelaud 2023 participants" },
   "events.huppelaud2023.desc": {
@@ -238,7 +238,7 @@ var TRANSLATIONS = {
   },
   "events.huppelaud2018.meta": { et: "Lift99, Tallinn", en: "Lift99, Tallinn" },
   "events.huppelaud2017.meta": { et: "Spark Makerlab, Tartu", en: "Spark Makerlab, Tartu" },
-  "events.huppelaud2023.meta": { et: "30. juuli - 4. august  ✳  kood/Jõhvi", en: "30 July - 4 August  ✳  kood/Jõhvi" },
+  "events.huppelaud2023.meta": { et: "30. juuli - 4. august · kood/Jõhvi", en: "30 July - 4 August · kood/Jõhvi" },
 
   "about.title": { et: "Mis on Hüppelaud?", en: "What is Hüppelaud?" },
   "about.p1": { et: "Hüppelaud on alates 2017. aastast toimuv tehnoloogia- ja ettevõtlushäkaton, mis toob kokku 14-19-aastased noored üle Eesti, et anda neile võimalus avastada tehnoloogia- ja ettevõtlusmaailma ise tegutsedes.", en: "Hüppelaud has been a technology and entrepreneurship hackathon since 2017, bringing together 14-19-year-olds from all over Estonia to give them the chance to discover the world of technology and business by doing." },
